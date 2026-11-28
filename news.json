@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T11:31:28+00:00",
+  "generated_at": "2026-11-28T19:48:27+00:00",
   "sources_ok": [
     "BBC News",
     "BBC Business",
@@ -32,21 +32,21 @@
   ],
   "australia": [
     {
-      "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
-      "description": "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter.",
-      "link": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
+      "title": "Argentina's bid to stop Falklands oil drilling rejected",
+      "description": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+      "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
-      "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-      "description": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
-      "link": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
+      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+      "description": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+      "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
-      "title": "Rare turtles found inside baggage at Amsterdam airport",
-      "description": "The endangered reptiles were bound with duct tape to prevent them moving, officials say.",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y1380q3vgo?at_medium=RSS&at_campaign=rss",
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "description": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+      "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ],
@@ -75,7 +75,7 @@
       "name": "Australia",
       "lat": -25.0,
       "lon": 133.0,
-      "count": 15,
+      "count": 11,
       "story": {
         "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
         "description": "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter.",
@@ -84,38 +84,26 @@
       }
     },
     {
+      "name": "Iran",
+      "lat": 32.0,
+      "lon": 53.0,
+      "count": 8,
+      "story": {
+        "title": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
+        "description": "Italy and Kuwait say an Iranian drone was involved, but Tehran says the US and Israel may be looking to escalate war.",
+        "link": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
       "name": "Ukraine",
       "lat": 49.0,
       "lon": 31.0,
-      "count": 8,
+      "count": 7,
       "story": {
         "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
         "description": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
         "link": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Gaza",
-      "lat": 31.5,
-      "lon": 34.47,
-      "count": 7,
-      "story": {
-        "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-        "description": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-        "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "India",
-      "lat": 21.0,
-      "lon": 78.0,
-      "count": 7,
-      "story": {
-        "title": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
-        "description": "A new Bollywood flim spotlights the remarkable life of dancer and singer Vithabhai Narayangaonkar.",
-        "link": "https://www.bbc.co.uk/news/articles/cj20q9pw0116o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -125,9 +113,9 @@
       "lon": 34.75,
       "count": 6,
       "story": {
-        "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-        "description": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-        "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+        "title": "Argentina's bid to stop Falklands oil drilling rejected",
+        "description": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+        "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -144,6 +132,18 @@
       }
     },
     {
+      "name": "Myanmar",
+      "lat": 21.9,
+      "lon": 95.96,
+      "count": 5,
+      "story": {
+        "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+        "description": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+        "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
       "name": "Russia",
       "lat": 61.5,
       "lon": 90.0,
@@ -156,10 +156,22 @@
       }
     },
     {
+      "name": "Afghanistan",
+      "lat": 33.9,
+      "lon": 67.7,
+      "count": 4,
+      "story": {
+        "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+        "description": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
+        "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
       "name": "Spain",
       "lat": 40.46,
       "lon": -3.7,
-      "count": 5,
+      "count": 4,
       "story": {
         "title": "'It's impossible': Spain's young people on housing ahead of Sunday's election",
         "description": "Europe correspondent Nick Beake speaks to one couple kept apart by high rents in Valencia.",
@@ -168,15 +180,27 @@
       }
     },
     {
-      "name": "Afghanistan",
-      "lat": 33.9,
-      "lon": 67.7,
+      "name": "India",
+      "lat": 21.0,
+      "lon": 78.0,
       "count": 4,
       "story": {
-        "title": "Ten students killed and over 100 injured in explosion in Afghanistan, official says",
-        "description": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
-        "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+        "title": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
+        "description": "A new Bollywood flim spotlights the remarkable life of dancer and singer Vithabhai Narayangaonkar.",
+        "link": "https://www.bbc.co.uk/news/articles/cj20q9pw0116o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
+      }
+    },
+    {
+      "name": "Taipei",
+      "lat": 25.03,
+      "lon": 121.56,
+      "count": 4,
+      "story": {
+        "title": "Taiwan opposition party wins re-election in Taipei mayoral race",
+        "description": "Voters across Taiwan have cast ballots for mayors, council members and other local leaders.",
+        "link": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race?traffic_source=rss",
+        "source": "Al Jazeera"
       }
     },
     {
@@ -185,22 +209,34 @@
       "lon": 10.4,
       "count": 4,
       "story": {
-        "title": "Germany news: Job market unlikely to recover before summer",
-        "description": "The head of Germany's employment agency said employment would remain at its current level for a while. Meanwhile, electric vehicle sales are expected to pass 1 million next year. DW has more.",
-        "link": "https://www.dw.com/en/germany-news-job-market-unlikely-to-recover-before-summer/live-80084280?maca=en-rss-en-all-1573-rdf",
+        "title": "Germany news: Leftist BSW rules out limiting ties with far-right AfD",
+        "description": "A motion had been filed by senior BSW leaders to reject any \"de facto\" support of a far-right government. Party founder Sahra Wagenknecht has said limited cooperation could provide a \"window of opportunity.\" More on DW.",
+        "link": "https://www.dw.com/en/germany-news-leftist-bsw-rules-out-limiting-ties-with-far-right-afd/live-80084280?maca=en-rss-en-all-1573-rdf",
         "source": "DW"
       }
     },
     {
-      "name": "Iran",
-      "lat": 32.0,
-      "lon": 53.0,
-      "count": 4,
+      "name": "Argentina",
+      "lat": -38.4,
+      "lon": -63.6,
+      "count": 3,
       "story": {
-        "title": "US disables ship in Gulf of Oman under Iran blockade",
-        "description": "The United States said it was continuing \"to strictly enforce the blockade\" of Iran's ports. Meanwhile, Kuwait summoned Iran's ambassador over a strike that killed two Italian technicians.",
-        "link": "https://www.dw.com/en/us-disables-ship-in-gulf-of-oman-under-iran-blockade/a-80082950?maca=en-rss-en-all-1573-rdf",
-        "source": "DW"
+        "title": "Argentina's bid to stop Falklands oil drilling rejected",
+        "description": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+        "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Gaza",
+      "lat": 31.5,
+      "lon": 34.47,
+      "count": 3,
+      "story": {
+        "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+        "description": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+        "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
       }
     },
     {
@@ -212,30 +248,6 @@
         "title": "Canada's top court largely upholds Quebec ban on religious symbols for public servants",
         "description": "The law faced legal challenges from a range of groups, including female Muslim, Sikh and Catholic teachers, who argued it violated their fundamental rights.",
         "link": "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Kenya",
-      "lat": -0.02,
-      "lon": 37.9,
-      "count": 3,
-      "story": {
-        "title": "Kenyan doomsday cult leader convicted over further 123 deaths",
-        "description": "Paul Mackenzie is found guilty of killing his followers, weeks after being jailed for the mass murder of children.",
-        "link": "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "United States",
-      "lat": 39.8,
-      "lon": -98.5,
-      "count": 3,
-      "story": {
-        "title": "Severe Thanksgiving storms leave roads flooded and trees fallen",
-        "description": "Hundreds of thousands of people were without power after severe weather hit both coasts of the United States during the Thanksgiving holiday.",
-        "link": "https://www.bbc.co.uk/news/videos/ckvg20y511p4o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -252,15 +264,15 @@
       }
     },
     {
-      "name": "Melbourne",
-      "lat": -37.81,
-      "lon": 144.96,
+      "name": "Taiwan",
+      "lat": 23.7,
+      "lon": 121.0,
       "count": 3,
       "story": {
-        "title": "What's the result in your electorate? Take a look at the map of your seat",
-        "description": "Explore the results across Melbourne and regional Victoria with these maps.",
-        "link": "https://www.abc.net.au/news/2026-11-28/victoria-election-results-by-electorate/107436184",
-        "source": "ABC News AU"
+        "title": "Taiwan opposition party wins re-election in Taipei mayoral race",
+        "description": "Voters across Taiwan have cast ballots for mayors, council members and other local leaders.",
+        "link": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race?traffic_source=rss",
+        "source": "Al Jazeera"
       }
     },
     {
@@ -288,51 +300,27 @@
       }
     },
     {
-      "name": "Taipei",
-      "lat": 25.03,
-      "lon": 121.56,
+      "name": "United States",
+      "lat": 39.8,
+      "lon": -98.5,
       "count": 2,
       "story": {
-        "title": "Taiwan votes in local elections to choose mayors, other leaders",
-        "description": "Key mayoral race in Taipei, a stronghold of the opposition Kuomintang, tests the governing Democratic Progressive Party.",
-        "link": "https://www.aljazeera.com/news/2026/11/28/taiwan-votes-in-local-elections-to-choose-mayors-other-leaders?traffic_source=rss",
+        "title": "Severe Thanksgiving storms leave roads flooded and trees fallen",
+        "description": "Hundreds of thousands of people were without power after severe weather hit both coasts of the United States during the Thanksgiving holiday.",
+        "link": "https://www.bbc.co.uk/news/videos/ckvg20y511p4o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Kuwait",
+      "lat": 29.31,
+      "lon": 47.48,
+      "count": 2,
+      "story": {
+        "title": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
+        "description": "Italy and Kuwait say an Iranian drone was involved, but Tehran says the US and Israel may be looking to escalate war.",
+        "link": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss",
         "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Taiwan",
-      "lat": 23.7,
-      "lon": 121.0,
-      "count": 2,
-      "story": {
-        "title": "Taiwan votes in local elections to choose mayors, other leaders",
-        "description": "Key mayoral race in Taipei, a stronghold of the opposition Kuomintang, tests the governing Democratic Progressive Party.",
-        "link": "https://www.aljazeera.com/news/2026/11/28/taiwan-votes-in-local-elections-to-choose-mayors-other-leaders?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Serbia",
-      "lat": 44.02,
-      "lon": 21.01,
-      "count": 2,
-      "story": {
-        "title": "Serbia's Student List runs chemistry professor Radomir Saicic for president",
-        "description": "After ousting strongman Aleksandar Vucic, Serbia's student movement has now nominated academic Radomir Saicic for the upcoming presidential vote. Saicic accused the \"outgoing regime\" of trying to collapse the state.",
-        "link": "https://www.dw.com/en/serbia-s-student-list-runs-chemistry-professor-radomir-saicic-for-president/a-80078700?maca=en-rss-en-all-1573-rdf",
-        "source": "DW"
-      }
-    },
-    {
-      "name": "Malaysia",
-      "lat": 4.21,
-      "lon": 101.98,
-      "count": 2,
-      "story": {
-        "title": "Sarawak state election: GPS wins record 29 seats uncontested on nomination day, as major Peninsular Malaysia parties sit out polls",
-        "description": "Incumbent coalition Gabungan Parti Sarawak (GPS) needs to win just 13 of the remaining 53 contested seats to secure a majority, with analysts describing the scale of the walkovers as “unprecedented”.",
-        "link": "https://www.channelnewsasia.com/asia/malaysia-sarawak-state-election-gps-abang-johari-openg-uncontested-6586651",
-        "source": "CNA"
       }
     },
     {
@@ -341,21 +329,57 @@
       "lon": 174.0,
       "count": 2,
       "story": {
-        "title": "O'Rourke returns to New Zealand squad for test tour of Australia",
+        "title": "India fumble chances as New Zealand finish day two on top in Christchurch",
+        "description": "India limp to 116-6 at stumps on day two of the second Test, in reply to the Black Caps&#039; first innings 356.",
+        "link": "https://www.aljazeera.com/sports/2026/11/28/india-fumble-chances-as-new-zealand-finish-day-two-on-top-in-christchurch?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Palestinian",
+      "lat": 31.9,
+      "lon": 35.2,
+      "count": 2,
+      "story": {
+        "title": "Security tries to remove Palestinian flag at Selfridges on Black Friday",
+        "description": "Pro-Palestinian protesters demonstrated in a Selfridges department store in London on Black Friday.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/security-tries-to-remove-palestinian-flag-at-selfridges-on-black-friday?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Colombia",
+      "lat": 4.57,
+      "lon": -74.3,
+      "count": 2,
+      "story": {
+        "title": "Matildas' with just the tonic needed, as Colombian superstar drops jaws",
+        "description": "The Matildas are both majestic with middling against Colombia, coming away with a 3-1 friendly win -that is just the tonic on the road to next year's World Cup.",
+        "link": "https://www.abc.net.au/news/2026-11-29/matildas-with-just-the-tonic-against-colombia/107438532",
+        "source": "ABC News AU"
+      }
+    },
+    {
+      "name": "Qatar",
+      "lat": 25.35,
+      "lon": 51.18,
+      "count": 2,
+      "story": {
+        "title": "Russell takes Qatar pole ahead of frustrated Antonelli",
         "description": "",
-        "link": "https://www.channelnewsasia.com/sport/orourke-returns-new-zealand-squad-test-tour-australia-6589006",
+        "link": "https://www.channelnewsasia.com/sport/russell-takes-qatar-pole-ahead-frustrated-antonelli-6589811",
         "source": "CNA"
       }
     },
     {
-      "name": "Italy",
-      "lat": 42.5,
-      "lon": 12.5,
+      "name": "Kenya",
+      "lat": -0.02,
+      "lon": 37.9,
       "count": 1,
       "story": {
-        "title": "Italy's former police chief rejected mafia inquiry allegations before death",
-        "description": "The contents of an eight-page letter by Gianni De Gennaro have been revealed days after his body was found at his Tuscany home.",
-        "link": "https://www.bbc.co.uk/news/articles/c69q8yjj1v0po?at_medium=RSS&at_campaign=rss",
+        "title": "Kenyan doomsday cult leader convicted over further 123 deaths",
+        "description": "Paul Mackenzie is found guilty of killing his followers, weeks after being jailed for the mass murder of children.",
+        "link": "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -384,86 +408,14 @@
       }
     },
     {
-      "name": "Nigeria",
-      "lat": 9.1,
-      "lon": 8.7,
+      "name": "Pakistan",
+      "lat": 30.4,
+      "lon": 69.3,
       "count": 1,
       "story": {
-        "title": "Nigeria's acting legend who was loved across Africa and beyond",
-        "description": "Before becoming a household name in the Nigerian film industry, Edochie built a career in broadcasting.",
-        "link": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Washington",
-      "lat": 38.9,
-      "lon": -77.03,
-      "count": 1,
-      "story": {
-        "title": "Why is Trump backing Iraq’s anti-smuggling campaign?",
-        "description": "Baghdad&#039;s push to seize control of smuggling routes, border crossings and oilfields has Washington&#039;s support.",
-        "link": "https://www.aljazeera.com/news/2026/11/28/why-is-trump-backing-iraqs-anti-smuggling-campaign?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Baghdad",
-      "lat": 33.31,
-      "lon": 44.36,
-      "count": 1,
-      "story": {
-        "title": "Why is Trump backing Iraq’s anti-smuggling campaign?",
-        "description": "Baghdad&#039;s push to seize control of smuggling routes, border crossings and oilfields has Washington&#039;s support.",
-        "link": "https://www.aljazeera.com/news/2026/11/28/why-is-trump-backing-iraqs-anti-smuggling-campaign?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Iraq",
-      "lat": 33.22,
-      "lon": 43.68,
-      "count": 1,
-      "story": {
-        "title": "Why is Trump backing Iraq’s anti-smuggling campaign?",
-        "description": "Baghdad&#039;s push to seize control of smuggling routes, border crossings and oilfields has Washington&#039;s support.",
-        "link": "https://www.aljazeera.com/news/2026/11/28/why-is-trump-backing-iraqs-anti-smuggling-campaign?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Khartoum",
-      "lat": 15.5,
-      "lon": 32.55,
-      "count": 1,
-      "story": {
-        "title": "Sudanese launch clean-up drive as rubbish overwhelms Khartoum’s streets",
-        "description": "In litter-strewn Khartoum, disease and rubble threaten health.",
-        "link": "https://www.aljazeera.com/news/2026/11/28/sudanese-launch-clean-up-drive-as-garbage-overwhelms-khartoum-streets?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Sudan",
-      "lat": 12.86,
-      "lon": 30.22,
-      "count": 1,
-      "story": {
-        "title": "Sudanese launch clean-up drive as rubbish overwhelms Khartoum’s streets",
-        "description": "In litter-strewn Khartoum, disease and rubble threaten health.",
-        "link": "https://www.aljazeera.com/news/2026/11/28/sudanese-launch-clean-up-drive-as-garbage-overwhelms-khartoum-streets?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Ecuador",
-      "lat": -1.83,
-      "lon": -78.18,
-      "count": 1,
-      "story": {
-        "title": "El Nino-linked deluges flood cities in Peru, Ecuador",
-        "description": "Heavy rains affect 2,000 families in Peru&#039;s Piura and 47,000 people in Ecuador, where 34 deaths have been reported.",
-        "link": "https://www.aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador?traffic_source=rss",
+        "title": "Pakistan vs Sri Lanka: ACC Men’s Asia Cup Rising Stars 2026 – teams, start time",
+        "description": "Holders and record three-time winners Pakistan face two-time winners Sri Lanka in the ACC Asia Cup Rising Stars final.",
+        "link": "https://www.aljazeera.com/sports/2026/11/28/pakistan-vs-sri-lanka-acc-mens-asia-cup-rising-stars-2026-teams-start?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
@@ -473,9 +425,9 @@
       "lon": 23.32,
       "count": 1,
       "story": {
-        "title": "Bulgarians demand action by French after Marseille match violence",
-        "description": "Bulgarians protested at the French embassy after violence at a Europa League match hospitalised six Levski Sofia fans.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/bulgarians-demand-action-by-french-after-marseille-match-violence?traffic_source=rss",
+        "title": "Mo Salah’s red bus blunder leaves players amused",
+        "description": "After beating CSKA Sofia in Bulgaria, Trabzonspor winger Mohamed Salah accidentally boarded the wrong team’s red bus.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_mo-salah-gets-on-wrong-team-bus-281126?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
@@ -485,10 +437,70 @@
       "lon": 25.49,
       "count": 1,
       "story": {
-        "title": "Bulgarians demand action by French after Marseille match violence",
-        "description": "Bulgarians protested at the French embassy after violence at a Europa League match hospitalised six Levski Sofia fans.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/bulgarians-demand-action-by-french-after-marseille-match-violence?traffic_source=rss",
+        "title": "Mo Salah’s red bus blunder leaves players amused",
+        "description": "After beating CSKA Sofia in Bulgaria, Trabzonspor winger Mohamed Salah accidentally boarded the wrong team’s red bus.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_mo-salah-gets-on-wrong-team-bus-281126?traffic_source=rss",
         "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Tehran",
+      "lat": 35.7,
+      "lon": 51.4,
+      "count": 1,
+      "story": {
+        "title": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
+        "description": "Italy and Kuwait say an Iranian drone was involved, but Tehran says the US and Israel may be looking to escalate war.",
+        "link": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Italy",
+      "lat": 42.5,
+      "lon": 12.5,
+      "count": 1,
+      "story": {
+        "title": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
+        "description": "Italy and Kuwait say an Iranian drone was involved, but Tehran says the US and Israel may be looking to escalate war.",
+        "link": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Buenos Aires",
+      "lat": -34.6,
+      "lon": -58.38,
+      "count": 1,
+      "story": {
+        "title": "Court rejects Argentina’s request to stop UK oil activity near Falklands",
+        "description": "An international tribunal refuses Buenos Aires&#039;s application, giving the green light to the project off the disputed region.",
+        "link": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "London",
+      "lat": 51.5,
+      "lon": -0.12,
+      "count": 1,
+      "story": {
+        "title": "Security tries to remove Palestinian flag at Selfridges on Black Friday",
+        "description": "Pro-Palestinian protesters demonstrated in a Selfridges department store in London on Black Friday.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/security-tries-to-remove-palestinian-flag-at-selfridges-on-black-friday?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Melbourne",
+      "lat": -37.81,
+      "lon": 144.96,
+      "count": 1,
+      "story": {
+        "title": "What's the result in your electorate? Take a look at the map of your seat",
+        "description": "Explore the results across Melbourne and regional Victoria with these maps.",
+        "link": "https://www.abc.net.au/news/2026-11-28/victoria-election-results-by-electorate/107436184",
+        "source": "ABC News AU"
       }
     },
     {
@@ -504,42 +516,6 @@
       }
     },
     {
-      "name": "Colombia",
-      "lat": 4.57,
-      "lon": -74.3,
-      "count": 1,
-      "story": {
-        "title": "Matildas salute in style for Catley's 150th milestone match",
-        "description": "A strong second half has seen the Matildas notch a promising 3-1 victory over Colombia in an absorbing and, at times, fiery international friendly in Canberra. Follow live.",
-        "link": "https://www.abc.net.au/news/2026-11-28/matildas-live-updates-australia-vs-colombia-in-canberra/107435020",
-        "source": "ABC News AU"
-      }
-    },
-    {
-      "name": "Palestinian",
-      "lat": 31.9,
-      "lon": 35.2,
-      "count": 1,
-      "story": {
-        "title": "Bendigo Writers Festival offers 'unreserved' apology to author Abdel-Fattah",
-        "description": "Festival organiser Greater Bendigo City Council says it sincerely regrets infringing Palestinian Australian academic Dr Randa Abdel-Fattah's intellectual and artistic freedom.",
-        "link": "https://www.abc.net.au/news/2026-11-28/bendigo-writers-festival-apology-randa-abdel-fattah/107438282",
-        "source": "ABC News AU"
-      }
-    },
-    {
-      "name": "Adelaide",
-      "lat": -34.93,
-      "lon": 138.6,
-      "count": 1,
-      "story": {
-        "title": "Adelaide-born WWE wrestler Bronson Reed dies at 38",
-        "description": "Tributes are flowing for Adelaide-born wrestler Jermaine Haley, aka Bronson Reed, whose death has been attributed to medical complications.",
-        "link": "https://www.abc.net.au/news/2026-11-28/wwe-wrestler-bronson-reed-dies-aged-38/107438016",
-        "source": "ABC News AU"
-      }
-    },
-    {
       "name": "Madrid",
       "lat": 40.42,
       "lon": -3.7,
@@ -548,6 +524,30 @@
         "title": "As Spain votes, what could change for Europe?",
         "description": "Spain votes on Sunday. A loss for Pedro Sanchez and a shift to the right in Madrid could affect how one of the EU's largest countries approaches migration, defense and the war in Gaza.",
         "link": "https://www.dw.com/en/as-spain-votes-what-could-change-for-europe/a-80035381?maca=en-rss-en-all-1573-rdf",
+        "source": "DW"
+      }
+    },
+    {
+      "name": "United Kingdom",
+      "lat": 54.0,
+      "lon": -2.0,
+      "count": 1,
+      "story": {
+        "title": "France seeks German man in Channel migrant boat probe",
+        "description": "A German businessman is accused of supplying equipment to smugglers organizing migrant crossings from France to the United Kingdom. However, he can't face formal charges until he is extradited to France.",
+        "link": "https://www.dw.com/en/france-seeks-german-man-in-channel-migrant-boat-probe/a-80078069?maca=en-rss-en-all-1573-rdf",
+        "source": "DW"
+      }
+    },
+    {
+      "name": "Brussels",
+      "lat": 50.85,
+      "lon": 4.35,
+      "count": 1,
+      "story": {
+        "title": "Kanal-Centre Pompidou, Brussels' most anticipated new art museum, opens its doors",
+        "description": "A major addition to Europe's cultural scene: Kanal-Centre Pompidou, the new contemporary art museum in a former Citroen factory complex, is celebrating its opening with a free, nonstop weekend program.",
+        "link": "https://www.dw.com/en/kanal-centre-pompidou-brussels-most-anticipated-new-art-museum-opens-its-doors/a-80001444?maca=en-rss-en-all-1573-rdf",
         "source": "DW"
       }
     }
