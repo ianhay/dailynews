@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:51:21+00:00",
+  "generated_at": "2026-12-06T21:42:45+00:00",
   "sources_ok": [
     "BBC News",
     "BBC Business",
@@ -12,21 +12,21 @@
   "sources_failed": [],
   "political": [
     {
-      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-      "description": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
-      "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "description": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+      "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
-      "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
-      "description": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
-      "link": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business"
+      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+      "description": "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event.",
+      "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
     },
     {
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "description": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns.",
-      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+      "description": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
+      "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business"
     }
   ],
@@ -38,15 +38,15 @@
       "source": "BBC News"
     },
     {
-      "title": "Surfer dies in shark attack in eastern Australia",
-      "description": "Police identified the surfer as 22-year-old Phillip Davies, according to local media reports.",
-      "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "description": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+      "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
-      "title": "'Cutting contact with my family was devastating, but I found peace'",
-      "description": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
-      "link": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
+      "title": "Gambian president wins third term in tight election",
+      "description": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
+      "link": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ],
@@ -75,11 +75,23 @@
       "name": "Australia",
       "lat": -25.0,
       "lon": 133.0,
-      "count": 18,
+      "count": 16,
       "story": {
         "title": "Surfer dies in shark attack in eastern Australia",
-        "description": "Police identified the surfer as 22-year-old Phillip Davies, according to local media reports.",
+        "description": "Police identified the surfer as 22-year-old Phillip Davies, local media report.",
         "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Iran",
+      "lat": 32.0,
+      "lon": 53.0,
+      "count": 12,
+      "story": {
+        "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+        "description": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
+        "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -87,19 +99,7 @@
       "name": "Israel",
       "lat": 31.5,
       "lon": 34.75,
-      "count": 8,
-      "story": {
-        "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
-        "description": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
-        "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business"
-      }
-    },
-    {
-      "name": "Iran",
-      "lat": 32.0,
-      "lon": 53.0,
-      "count": 7,
+      "count": 11,
       "story": {
         "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
         "description": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
@@ -111,7 +111,7 @@
       "name": "Sydney",
       "lat": -33.87,
       "lon": 151.21,
-      "count": 6,
+      "count": 5,
       "story": {
         "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
         "description": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
@@ -120,70 +120,10 @@
       }
     },
     {
-      "name": "China",
-      "lat": 35.0,
-      "lon": 105.0,
-      "count": 6,
-      "story": {
-        "title": "Highway tunnel fire in China kills 26, state media reports",
-        "description": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
-        "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Russia",
-      "lat": 61.5,
-      "lon": 90.0,
-      "count": 6,
-      "story": {
-        "title": "What we know about deadly accident at Russian nuclear centre",
-        "description": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
-        "link": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Gaza",
-      "lat": 31.5,
-      "lon": 34.47,
-      "count": 5,
-      "story": {
-        "title": "Hamas military chief killed in overnight Gaza strike",
-        "description": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-        "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Ukraine",
-      "lat": 49.0,
-      "lon": 31.0,
-      "count": 5,
-      "story": {
-        "title": "Women’s World Cup: England lead European qualifiers as Iceland seal debut",
-        "description": "European champions England beat Ukraine 3-0 while Ireland defeat Poland in front of a packed home crowd to seal a spot.",
-        "link": "https://www.aljazeera.com/sports/2026/12/6/womens-world-cup-england-lead-european-qualifiers-as-iceland-seal-debut?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Singapore",
-      "lat": 1.35,
-      "lon": 103.82,
-      "count": 4,
-      "story": {
-        "title": "Singapore, Oman to upgrade diplomatic ties with resident ambassadors in both countries",
-        "description": "President Tharman Shanmugaratnam announced the move on Sunday (Dec 6) during a state visit to Oman.&nbsp;",
-        "link": "https://www.channelnewsasia.com/singapore/singapore-oman-upgrade-diplomatic-ties-resident-ambassadors-president-tharman-6607761",
-        "source": "CNA"
-      }
-    },
-    {
       "name": "Pakistan",
       "lat": 30.4,
       "lon": 69.3,
-      "count": 3,
+      "count": 5,
       "story": {
         "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
         "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
@@ -192,39 +132,87 @@
       }
     },
     {
-      "name": "White House",
-      "lat": 38.9,
-      "lon": -77.03,
-      "count": 3,
+      "name": "China",
+      "lat": 35.0,
+      "lon": 105.0,
+      "count": 5,
       "story": {
-        "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-        "description": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
-        "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+        "title": "Highway tunnel fire in China kills 26, state media reports",
+        "description": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+        "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
     {
-      "name": "Abu Dhabi",
-      "lat": 24.47,
-      "lon": 54.37,
-      "count": 3,
+      "name": "Gaza",
+      "lat": 31.5,
+      "lon": 34.47,
+      "count": 4,
       "story": {
-        "title": "Live: Mixed strategies in F1 finale as Piastri fights for win in Abu Dhabi",
-        "description": "Oscar Piastri has one last chance to end the year on a high at the season-finale Abu Dhabi Grand Prix. Follow live.",
-        "link": "https://www.abc.net.au/news/2026-12-06/f1-live-abu-dhabi-grand-prix-oscar-piastri/106998772",
-        "source": "ABC News AU"
+        "title": "Hamas military chief killed in overnight Gaza strike",
+        "description": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+        "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
       }
     },
     {
-      "name": "Perth",
-      "lat": -31.95,
-      "lon": 115.86,
+      "name": "Qatar",
+      "lat": 25.35,
+      "lon": 51.18,
+      "count": 4,
+      "story": {
+        "title": "Qatar’s PM praises Trump’s willingness to engage with adversaries",
+        "description": "Qatar’s Prime Minister praised US President Donald Trump’s willingness to engage with adversaries.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-praises-trumps-willingness-to-engage-with-adversaries?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Ukraine",
+      "lat": 49.0,
+      "lon": 31.0,
+      "count": 4,
+      "story": {
+        "title": "Zelenskyy attends Ukraine’s Army Day in Kyiv",
+        "description": "Ukrainian President Volodymyr Zelenskyy attended Ukraine’s Army Day parade in Kyiv.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/zelenskyy-attends-ukraines-army-day-in-kyiv?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Tehran",
+      "lat": 35.7,
+      "lon": 51.4,
       "count": 3,
       "story": {
-        "title": "Weatherald beats out Konstas and Bancroft to join Test squad",
-        "description": "Jake Weatherald has been rewarded for his sensational Sheffield Shield form with a recall to the Australian squad ahead of the first Test against New Zealand in Perth.",
-        "link": "https://www.abc.net.au/news/2026-12-06/jake-weatherald-beats-sam-konstas-cam-bancroft-to-test-squad/107467704",
-        "source": "ABC News AU"
+        "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+        "description": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
+        "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Riyadh",
+      "lat": 24.71,
+      "lon": 46.68,
+      "count": 3,
+      "story": {
+        "title": "Houthi drone strikes iconic Riyadh tower",
+        "description": "The latest Houthi attack on the Saudi capital comes after coalition struck Sanaa.",
+        "link": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Russia",
+      "lat": 61.5,
+      "lon": 90.0,
+      "count": 3,
+      "story": {
+        "title": "Ukraine: Volodymyr Zelenskyy in UK to strengthen cooperation",
+        "description": "Ukraine's president is making a surprise visit to boost ties with London. Meanwhile, Ukrainian emergency services said 24 people were injured in Russian strikes in Zaporizhzhia. DW has more",
+        "link": "https://www.dw.com/en/ukraine-volodymyr-zelenskyy-in-uk-to-strengthen-cooperation/live-80149246?maca=en-rss-en-all-1573-rdf",
+        "source": "DW"
       }
     },
     {
@@ -240,99 +228,39 @@
       }
     },
     {
-      "name": "Lebanon",
-      "lat": 33.85,
-      "lon": 35.86,
+      "name": "Nigeria",
+      "lat": 9.1,
+      "lon": 8.7,
       "count": 2,
       "story": {
-        "title": "Hezbollah says it is launching political campaign to defend its existence",
-        "description": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
-        "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+        "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+        "description": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
+        "link": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
     {
-      "name": "France",
-      "lat": 46.6,
-      "lon": 2.2,
+      "name": "Congo",
+      "lat": -4.04,
+      "lon": 21.76,
       "count": 2,
       "story": {
-        "title": "France’s Le Pen to meet Italy’s Meloni with eyes on European alliance",
-        "description": "Sunday&#039;s meeting marks a significant thaw in relations between the two leaders.",
-        "link": "https://www.aljazeera.com/news/2026/12/6/frances-le-pen-to-meet-italys-meloni-with-eyes-on-european-alliance?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+        "description": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
+        "link": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
       }
     },
     {
-      "name": "New Zealand",
-      "lat": -41.0,
-      "lon": 174.0,
+      "name": "Indonesia",
+      "lat": -2.5,
+      "lon": 118.0,
       "count": 2,
       "story": {
-        "title": "Israel Adesanya loses to Roman Kopylov on return to UFC Fight Night",
-        "description": "Russia&#039;s Kopylov defeated Nigerian-New Zealander Adesanya 48-47, 49-46, 48-47 during the main event in Riyadh.",
-        "link": "https://www.aljazeera.com/sports/2026/12/6/israel-adesanya-loses-to-roman-kopylov-on-return-to-ufc-fight-night?traffic_source=rss",
+        "title": "Flash floods tear through villages in Indonesia’s Aceh",
+        "description": "Flash floods and landslides have hit Indonesia’s Aceh province again, a year after devastating floods swept Sumatra.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/flash-floods-tear-through-villages-in-indonesias-aceh?traffic_source=rss",
         "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Riyadh",
-      "lat": 24.71,
-      "lon": 46.68,
-      "count": 2,
-      "story": {
-        "title": "Israel Adesanya loses to Roman Kopylov on return to UFC Fight Night",
-        "description": "Russia&#039;s Kopylov defeated Nigerian-New Zealander Adesanya 48-47, 49-46, 48-47 during the main event in Riyadh.",
-        "link": "https://www.aljazeera.com/sports/2026/12/6/israel-adesanya-loses-to-roman-kopylov-on-return-to-ufc-fight-night?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Canada",
-      "lat": 56.1,
-      "lon": -106.3,
-      "count": 2,
-      "story": {
-        "title": "Canada women crowned CONCACAF champions with 3-1 win over Jamaica",
-        "description": "Hosts USA deafeated Mexico 3-1 in their third-place match.",
-        "link": "https://www.aljazeera.com/sports/2026/12/6/canada-women-crowned-concacaf-champions-with-3-1-win-over-jamaica?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Netherlands",
-      "lat": 52.13,
-      "lon": 5.29,
-      "count": 2,
-      "story": {
-        "title": "‘They know it’s racist’: Netherlands’ Black Pete tradition on its way out",
-        "description": "The racist depiction of St Nicholas&#039;s aide has long been a Dutch staple. That is now changing.",
-        "link": "https://www.aljazeera.com/features/2026/12/6/they-know-its-racist-netherlands-black-pete-tradition-on-its-way-out?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Ireland",
-      "lat": 53.14,
-      "lon": -7.69,
-      "count": 2,
-      "story": {
-        "title": "Women’s World Cup: England lead European qualifiers as Iceland seal debut",
-        "description": "European champions England beat Ukraine 3-0 while Ireland defeat Poland in front of a packed home crowd to seal a spot.",
-        "link": "https://www.aljazeera.com/sports/2026/12/6/womens-world-cup-england-lead-european-qualifiers-as-iceland-seal-debut?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Paris",
-      "lat": 48.85,
-      "lon": 2.35,
-      "count": 2,
-      "story": {
-        "title": "Aussies claim bronze at first Women's Wheelchair Rugby World Championship",
-        "description": "Australia's newest national team has carved out a slice of wheelchair rugby history, snaring a podium finish at the inaugural Women's World Championship in Paris.",
-        "link": "https://www.abc.net.au/news/2026-12-06/australia-bronze-first-wheelchair-rugby-womens-world-champs/107467462",
-        "source": "ABC News AU"
       }
     },
     {
@@ -341,34 +269,58 @@
       "lon": 22.9,
       "count": 2,
       "story": {
-        "title": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
-        "description": "Five Pakistanis, an Australian and two South Africans were killed when militants seized a mining project in Balochistan province. A Pakistani soldier also died in a firefight as security forces killed all seven gunmen.",
-        "link": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-all-1573-rdf",
+        "title": "Huge car bomb exploded near Pakistani copper mine, officials say",
+        "description": "Officials have given details of Saturday's militant attack on a mine in Balochistan that killed at least nine people, including an Australian and two South Africans.",
+        "link": "https://www.dw.com/en/huge-car-bomb-exploded-near-pakistani-copper-mine-officials-say/a-80152476?maca=en-rss-en-all-1573-rdf",
         "source": "DW"
       }
     },
     {
-      "name": "Qatar",
-      "lat": 25.35,
-      "lon": 51.18,
-      "count": 2,
+      "name": "Italy",
+      "lat": 42.5,
+      "lon": 12.5,
+      "count": 1,
       "story": {
-        "title": "'Act now' on AI weapons threat, warns UK spy chief",
-        "description": "The head of MI6, Blaise Metreweli, told a security forum in Qatar that the world should expect a \"period of broad, complex cyber disruption ahead.\"",
-        "link": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-all-1573-rdf",
-        "source": "DW"
+        "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+        "description": "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event.",
+        "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
       }
     },
     {
-      "name": "Malaysia",
-      "lat": 4.21,
-      "lon": 101.98,
-      "count": 2,
+      "name": "Colombia",
+      "lat": 4.57,
+      "lon": -74.3,
+      "count": 1,
       "story": {
-        "title": "Malaysia PM Anwar chooses ministers to assess impact of US chip restrictions",
-        "description": "Investment, Trade and Industry Minister Johari Abdul Ghani and Finance Minister II Ameer Hamzah have been instructed to ascertain the impact of United States chip export restrictions on Malaysia’s semiconductor industry.",
-        "link": "https://www.channelnewsasia.com/asia/malaysia-pm-anwar-chooses-ministers-assess-impact-us-chip-restrictions-6607561",
-        "source": "CNA"
+        "title": "Runner hurt in Colombia crash improving, say team",
+        "description": "Mike Humphreys is \"battling through states of consciousness\", reports his support team.",
+        "link": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "White House",
+      "lat": 38.9,
+      "lon": -77.03,
+      "count": 1,
+      "story": {
+        "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+        "description": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+        "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Lebanon",
+      "lat": 33.85,
+      "lon": 35.86,
+      "count": 1,
+      "story": {
+        "title": "Hezbollah says it is launching political campaign to defend its existence",
+        "description": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+        "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
       }
     },
     {
@@ -408,18 +360,6 @@
       }
     },
     {
-      "name": "Hong Kong",
-      "lat": 22.32,
-      "lon": 114.17,
-      "count": 1,
-      "story": {
-        "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-        "description": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
-        "link": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
       "name": "Dubai",
       "lat": 25.2,
       "lon": 55.27,
@@ -444,14 +384,50 @@
       }
     },
     {
-      "name": "Beirut",
-      "lat": 33.9,
-      "lon": 35.5,
+      "name": "Ecuador",
+      "lat": -1.83,
+      "lon": -78.18,
       "count": 1,
       "story": {
-        "title": "‘Existential’ protests continue in Beirut over Hezbollah explosives case",
-        "description": "Analysts say Hezbollah views the protests as existential but the security situation is not out of control.",
-        "link": "https://www.aljazeera.com/features/2026/12/6/existential-protests-continue-in-beirut-over-hezbollah-explosives-case?traffic_source=rss",
+        "title": "Five children killed as landslide buries family home in Ecuador",
+        "description": "Heavy rains linked to El Nino also caused flooding on Ecuador’s coast, where at least three people died.",
+        "link": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Brazil",
+      "lat": -14.2,
+      "lon": -51.9,
+      "count": 1,
+      "story": {
+        "title": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence",
+        "description": "The Dosimetry Law could reduce add-on sentences for crimes against Brazil&#039;s democracy, despite Lula&#039;s opposition.",
+        "link": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Myanmar",
+      "lat": 21.9,
+      "lon": 95.96,
+      "count": 1,
+      "story": {
+        "title": "How Myanmar was finally held accountable for genocide",
+        "description": "Arsalan Suleman, counsel for The Gambia in the ICJ case against Myanmar, explains how the historic verdict came to be.",
+        "link": "https://www.aljazeera.com/video/the-bottom-line/2026/12/6/how-myanmar-was-finally-held-accountable-for-genocide?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "European Union",
+      "lat": 50.85,
+      "lon": 4.35,
+      "count": 1,
+      "story": {
+        "title": "Why are right-wing parties winning more votes in Europe?",
+        "description": "Vote share for right-wing parties is on the rise across the European Union.",
+        "link": "https://www.aljazeera.com/video/inside-story/2026/12/6/why-are-right-wing-parties-winning-more-votes-in-europe?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
@@ -461,94 +437,118 @@
       "lon": 35.22,
       "count": 1,
       "story": {
-        "title": "Who is Ebba Busch, Sweden’s new pro-Israel foreign minister?",
-        "description": "Busch is a vocal supporter of Israel and previously advocated for recognising Jerusalem as Israel&#039;s capital.",
-        "link": "https://www.aljazeera.com/news/2026/12/6/who-is-ebba-busch-swedens-new-pro-israel-foreign-minister?traffic_source=rss",
+        "title": "Jerusalem Daily: Eisenkot poised to announce government",
+        "description": "Gadi Eisenkot seeks to replace Benjamin Netanyahu, but still needs Knesset support to begin governing.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/jerusalem-daily-eisenkot-poised-to-announce-government?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Sweden",
-      "lat": 60.13,
-      "lon": 18.64,
+      "name": "Kyiv",
+      "lat": 50.45,
+      "lon": 30.52,
       "count": 1,
       "story": {
-        "title": "Who is Ebba Busch, Sweden’s new pro-Israel foreign minister?",
-        "description": "Busch is a vocal supporter of Israel and previously advocated for recognising Jerusalem as Israel&#039;s capital.",
-        "link": "https://www.aljazeera.com/news/2026/12/6/who-is-ebba-busch-swedens-new-pro-israel-foreign-minister?traffic_source=rss",
+        "title": "Zelenskyy attends Ukraine’s Army Day in Kyiv",
+        "description": "Ukrainian President Volodymyr Zelenskyy attended Ukraine’s Army Day parade in Kyiv.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/zelenskyy-attends-ukraines-army-day-in-kyiv?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Italy",
-      "lat": 42.5,
-      "lon": 12.5,
+      "name": "Perth",
+      "lat": -31.95,
+      "lon": 115.86,
       "count": 1,
       "story": {
-        "title": "France’s Le Pen to meet Italy’s Meloni with eyes on European alliance",
-        "description": "Sunday&#039;s meeting marks a significant thaw in relations between the two leaders.",
-        "link": "https://www.aljazeera.com/news/2026/12/6/frances-le-pen-to-meet-italys-meloni-with-eyes-on-european-alliance?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "Head reflects on magical Perth ton as Kiwis await",
+        "description": "Australia is getting set for the first Test against New Zealand in Perth, and Travis Head is hoping for a repeat of his Ashes ton at the same venue last year.",
+        "link": "https://www.abc.net.au/news/2026-12-07/head-reflects-on-magical-perth-ton-as-kiwis-await/107468664",
+        "source": "ABC News AU"
       }
     },
     {
-      "name": "New Delhi",
-      "lat": 28.6,
-      "lon": 77.2,
+      "name": "New Zealand",
+      "lat": -41.0,
+      "lon": 174.0,
       "count": 1,
       "story": {
-        "title": "Premature births, deformities: The newborn victims of New Delhi’s toxic air",
-        "description": "Doctors back growing research showing potential links between the city&#039;s air pollution and birth complications.",
-        "link": "https://www.aljazeera.com/news/2026/12/6/premature-births-deformities-the-newborn-victims-of-new-delhis-toxic-air?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "Head reflects on magical Perth ton as Kiwis await",
+        "description": "Australia is getting set for the first Test against New Zealand in Perth, and Travis Head is hoping for a repeat of his Ashes ton at the same venue last year.",
+        "link": "https://www.abc.net.au/news/2026-12-07/head-reflects-on-magical-perth-ton-as-kiwis-await/107468664",
+        "source": "ABC News AU"
       }
     },
     {
-      "name": "Nigeria",
-      "lat": 9.1,
-      "lon": 8.7,
+      "name": "Palestinian",
+      "lat": 31.9,
+      "lon": 35.2,
       "count": 1,
       "story": {
-        "title": "Israel Adesanya loses to Roman Kopylov on return to UFC Fight Night",
-        "description": "Russia&#039;s Kopylov defeated Nigerian-New Zealander Adesanya 48-47, 49-46, 48-47 during the main event in Riyadh.",
-        "link": "https://www.aljazeera.com/sports/2026/12/6/israel-adesanya-loses-to-roman-kopylov-on-return-to-ufc-fight-night?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "Hamas armed wing leader killed in Israeli strike on Gaza",
+        "description": "Palestinian officials say six people including two children are dead after the strike on a Gaza City apartment building, where Israel's military says Nafez Sbeih was located.",
+        "link": "https://www.abc.net.au/news/2026-12-07/israeli-military-kills-hamas-senior-leader-nafez-sbeih/107468408",
+        "source": "ABC News AU"
       }
     },
     {
-      "name": "Mexico",
-      "lat": 23.6,
-      "lon": -102.5,
+      "name": "Beijing",
+      "lat": 39.9,
+      "lon": 116.4,
       "count": 1,
       "story": {
-        "title": "Canada women crowned CONCACAF champions with 3-1 win over Jamaica",
-        "description": "Hosts USA deafeated Mexico 3-1 in their third-place match.",
-        "link": "https://www.aljazeera.com/sports/2026/12/6/canada-women-crowned-concacaf-champions-with-3-1-win-over-jamaica?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "Four-gold Pallister and speedy McEvoy seal brilliant Beijing finale",
+        "description": "Lani Pallister makes swimming history, adding the 200m freestyle title to the 400, 800 and 1,500m crowns on the final day of the world short course titles.",
+        "link": "https://www.abc.net.au/news/2026-12-07/four-gold-pallister-speedy-mcevoy-beijing-short-course/107468526",
+        "source": "ABC News AU"
       }
     },
     {
-      "name": "Poland",
-      "lat": 51.9,
-      "lon": 19.1,
+      "name": "Melbourne",
+      "lat": -37.81,
+      "lon": 144.96,
       "count": 1,
       "story": {
-        "title": "Women’s World Cup: England lead European qualifiers as Iceland seal debut",
-        "description": "European champions England beat Ukraine 3-0 while Ireland defeat Poland in front of a packed home crowd to seal a spot.",
-        "link": "https://www.aljazeera.com/sports/2026/12/6/womens-world-cup-england-lead-european-qualifiers-as-iceland-seal-debut?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "One man critical, another injured in Melbourne car park double stabbing",
+        "description": "Police are looking for up to six offenders after two men were stabbed in a car park in Deer Park on Sunday night.",
+        "link": "https://www.abc.net.au/news/2026-12-07/two-men-stabbed-in-deer-park-carpark-confrontation/107468502",
+        "source": "ABC News AU"
       }
     },
     {
-      "name": "Venezuela",
-      "lat": 6.4,
-      "lon": -66.6,
+      "name": "London",
+      "lat": 51.5,
+      "lon": -0.12,
       "count": 1,
       "story": {
-        "title": "Chavistas attack Machado convoy en route to Venezuelan shrine",
-        "description": "Pro-Maduro supporters have attacked a Venezuelan opposition convoy as it traveled on its ‘Pilgrimage of Hope’.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_chavistas-attack-machado-convoy-venezuela-shrine-061226?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "Ukraine: Volodymyr Zelenskyy in UK to strengthen cooperation",
+        "description": "Ukraine's president is making a surprise visit to boost ties with London. Meanwhile, Ukrainian emergency services said 24 people were injured in Russian strikes in Zaporizhzhia. DW has more",
+        "link": "https://www.dw.com/en/ukraine-volodymyr-zelenskyy-in-uk-to-strengthen-cooperation/live-80149246?maca=en-rss-en-all-1573-rdf",
+        "source": "DW"
+      }
+    },
+    {
+      "name": "Paris",
+      "lat": 48.85,
+      "lon": 2.35,
+      "count": 1,
+      "story": {
+        "title": "German car industry lags in international comparison",
+        "description": "Key German carmakers turned in losses in the third quarter, while international rivals have posted revenue rises, an analysis shows. The industry is facing a multitude of challenges, particularly from China.",
+        "link": "https://www.dw.com/en/german-car-industry-lags-in-international-comparison/a-80152383?maca=en-rss-en-all-1573-rdf",
+        "source": "DW"
+      }
+    },
+    {
+      "name": "France",
+      "lat": 46.6,
+      "lon": 2.2,
+      "count": 1,
+      "story": {
+        "title": "Germany is desperately seeking its fighter jet of the future",
+        "description": "Germany's military needs a new fighter jet. Since plans to develop one with France collapsed earlier this year, Germany has been looking for an alternative. But time is short and the price is high.",
+        "link": "https://www.dw.com/en/germany-is-desperately-seeking-its-fighter-jet-of-the-future/a-80150799?maca=en-rss-en-all-1573-rdf",
+        "source": "DW"
       }
     }
   ]
