@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T23:25:20+00:00",
+  "generated_at": "2026-12-06T04:13:13+00:00",
   "sources_ok": [
     "BBC News",
     "BBC Business",
@@ -72,10 +72,22 @@
   ],
   "places": [
     {
+      "name": "Iran",
+      "lat": 32.0,
+      "lon": 53.0,
+      "count": 11,
+      "story": {
+        "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+        "description": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
+        "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      }
+    },
+    {
       "name": "Australia",
       "lat": -25.0,
       "lon": 133.0,
-      "count": 17,
+      "count": 11,
       "story": {
         "title": "Botox and The Beatles inspire Grace Cummings's intense new album",
         "description": "The only thing bigger than Grace Cummings's theatrical, orchestral sound is the Australian artist's commanding voice and wild ideas.",
@@ -84,22 +96,10 @@
       }
     },
     {
-      "name": "Pakistan",
-      "lat": 30.4,
-      "lon": 69.3,
-      "count": 9,
-      "story": {
-        "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-        "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-        "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Iran",
-      "lat": 32.0,
-      "lon": 53.0,
-      "count": 9,
+      "name": "Israel",
+      "lat": 31.5,
+      "lon": 34.75,
+      "count": 8,
       "story": {
         "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
         "description": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
@@ -120,22 +120,10 @@
       }
     },
     {
-      "name": "Israel",
-      "lat": 31.5,
-      "lon": 34.75,
-      "count": 7,
-      "story": {
-        "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
-        "description": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
-        "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business"
-      }
-    },
-    {
       "name": "Russia",
       "lat": 61.5,
       "lon": 90.0,
-      "count": 5,
+      "count": 7,
       "story": {
         "title": "What we know about deadly accident at Russian nuclear centre",
         "description": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
@@ -144,15 +132,51 @@
       }
     },
     {
+      "name": "Pakistan",
+      "lat": 30.4,
+      "lon": 69.3,
+      "count": 5,
+      "story": {
+        "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+        "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+        "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
       "name": "Ukraine",
       "lat": 49.0,
       "lon": 31.0,
-      "count": 4,
+      "count": 5,
       "story": {
         "title": "Ukraine: Recent attacks by Russia could amount to war crimes, EU says",
         "description": "Russia's attacks on Ukrainian civilian targets could amount to war crimes, the EU's top diplomat said. Meanwhile, Russia has seen 1.6 million troops killed or injured since invading Ukraine, according to UK intelligence.",
         "link": "https://www.dw.com/en/ukraine-recent-attacks-by-russia-could-amount-to-war-crimes-eu-says/live-80149246?maca=en-rss-en-all-1573-rdf",
         "source": "DW"
+      }
+    },
+    {
+      "name": "Gaza",
+      "lat": 31.5,
+      "lon": 34.47,
+      "count": 4,
+      "story": {
+        "title": "Why are Israeli quadcopters dropping cigarettes on Gaza?",
+        "description": "Israeli quadcopters are dropping cigarettes, coffee and lighters over Gaza alongside leaflets.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/why-are-israeli-quadcopters-dropping-cigarettes-on-gaza?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Sydney",
+      "lat": -33.87,
+      "lon": 151.21,
+      "count": 4,
+      "story": {
+        "title": "WBBL final a thriller but sides declare pitch a fizzer",
+        "description": "Neither WBBL champions the Sydney Sixers nor the beaten Perth Scorchers are happy with the pitch after a low-scoring final at North Sydney Oval.",
+        "link": "https://www.abc.net.au/news/2026-12-06/wbbl-final-a-thriller-but-sides-declare-pitch-a-fizzer/107467084",
+        "source": "ABC News AU"
       }
     },
     {
@@ -192,15 +216,15 @@
       }
     },
     {
-      "name": "Sydney",
-      "lat": -33.87,
-      "lon": 151.21,
+      "name": "Singapore",
+      "lat": 1.35,
+      "lon": 103.82,
       "count": 3,
       "story": {
-        "title": "'Second chance at life': Sydney woman speaks publicly after surviving shark attack",
-        "description": "Leah Stewart, 34, says she has been grateful for the support she has received while she focuses on her recovery.",
-        "link": "https://www.sbs.com.au/news/article/sydney-woman-leah-stewart-speaks-publicly-after-surviving-shark-attack-at-coogee/jkhc0zbaj",
-        "source": "SBS News"
+        "title": "Standard Chartered Singapore's online and mobile banking services remain unavailable amid disruption",
+        "description": "The bank said it was working to restore its digital banking services as soon as possible, while customers could continue using alternative banking channels.",
+        "link": "https://www.channelnewsasia.com/singapore/standard-chartered-bank-singapore-digital-services-down-6607326",
+        "source": "CNA"
       }
     },
     {
@@ -240,6 +264,18 @@
       }
     },
     {
+      "name": "Portugal",
+      "lat": 39.4,
+      "lon": -8.22,
+      "count": 2,
+      "story": {
+        "title": "Flash floods injure at least five, displace dozens in Portugal’s Azores",
+        "description": "Floodwaters sweep away cars and inundate homes on Sao Miguel, the archipelago&#039;s largest island.",
+        "link": "https://www.aljazeera.com/news/2026/12/6/flash-floods-injure-at-least-five-displace-dozens-in-portugals-azores?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
       "name": "Italy",
       "lat": 42.5,
       "lon": 12.5,
@@ -264,39 +300,15 @@
       }
     },
     {
-      "name": "Gaza",
-      "lat": 31.5,
-      "lon": 34.47,
+      "name": "Perth",
+      "lat": -31.95,
+      "lon": 115.86,
       "count": 2,
       "story": {
-        "title": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
-        "description": "Student List members tell Palestinian ambassador they will advocate a policy classifying Israel’s Gaza war as genocide.",
-        "link": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Venezuela",
-      "lat": 6.4,
-      "lon": -66.6,
-      "count": 2,
-      "story": {
-        "title": "Stones thrown at Venezuelan opposition leader Machado’s convoy",
-        "description": "The incident marks the first reported threat against the country&#039;s opposition since Machado&#039;s return in October.",
-        "link": "https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Nigeria",
-      "lat": 9.1,
-      "lon": 8.7,
-      "count": 2,
-      "story": {
-        "title": "Armed men kill at least 30 in village attacks in central Nigeria",
-        "description": "Thousands reportedly flee their homes as renewed violence in Plateau State raises security concerns ahead of elections.",
-        "link": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "Bears board to meet after coach Mal Meninga charged with drink driving",
+        "description": "Inaugural Perth Bears coach Mal Meninga is charged with drink driving after blowing 0.081 in a roadside breath test on Saturday.",
+        "link": "https://www.abc.net.au/news/2026-12-06/mal-meninga-perth-bears-coach-drink-driving/107467398",
+        "source": "ABC News AU"
       }
     },
     {
@@ -305,21 +317,21 @@
       "lon": 153.03,
       "count": 2,
       "story": {
-        "title": "Man accused of assaulting woman critical after Brisbane CBD crash",
-        "description": "Police were called to Margaret Street after reports a woman had been seriously assaulted by a man she knew.",
-        "link": "https://www.abc.net.au/news/2026-12-06/man-accused-of-assaulting-woman-critical-after-brisbane-crash/107467020",
+        "title": "Poems capture devastation and beauty of life and death in paediatric ICU",
+        "description": "Melanie Jansen regularly sees people's utter devastation while working in paediatric intensive care. The Brisbane doctor has turned to writing poetry to help cope with the emotional toll of her job.",
+        "link": "https://www.abc.net.au/news/2026-12-06/doctor-poetry-captures-life-and-death-in-paediatric-icu/107457662",
         "source": "ABC News AU"
       }
     },
     {
-      "name": "Riyadh",
-      "lat": 24.71,
-      "lon": 46.68,
+      "name": "Qatar",
+      "lat": 25.35,
+      "lon": 51.18,
       "count": 2,
       "story": {
-        "title": "Yemen: Saudi coalition launches operation against Houthis",
-        "description": "Hostilities in Yemen continue to escalate as Saudi-led forces announce operation against the Iran-backed Houthis, who in turn have threatened to target key Riyadh landmarks.",
-        "link": "https://www.dw.com/en/yemen-saudi-coalition-launches-operation-against-houthis/a-80150972?maca=en-rss-en-all-1573-rdf",
+        "title": "'Act now' on AI weapons threat, warns UK spy chief",
+        "description": "The head of MI6, Blaise Metreweli, told a security forum in Qatar that the world should expect a \"period of broad, complex cyber disruption ahead.\"",
+        "link": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-all-1573-rdf",
         "source": "DW"
       }
     },
@@ -336,14 +348,14 @@
       }
     },
     {
-      "name": "Singapore",
-      "lat": 1.35,
-      "lon": 103.82,
+      "name": "Malaysia",
+      "lat": 4.21,
+      "lon": 101.98,
       "count": 2,
       "story": {
-        "title": "Meet Christopher Lee, the architect behind some of Singapore’s most familiar public spaces",
-        "description": "From living in an HDB block as a student to designing Oasis Terraces, Sentosa Sensoryscape and the State Courts Towers, the Malaysian-born architect draws inspiration from the everyday fabric of Singapore.",
-        "link": "https://www.channelnewsasia.com/luxury/people/christopher-lee-architect-singapore-6580201",
+        "title": "Malaysia, Qatar, seeking to expand defence cooperation",
+        "description": "Malaysia's Deputy Prime Minister Ahmad Zahid Hamidi said areas of cooperation would include&nbsp;technology, training and manufacturing and a proposal to hold the inaugural meeting of the Joint Defence Cooperation Commit",
+        "link": "https://www.channelnewsasia.com/asia/malaysia-qatar-seeking-expand-defence-cooperation-6607461",
         "source": "CNA"
       }
     },
@@ -396,6 +408,30 @@
       }
     },
     {
+      "name": "France",
+      "lat": 46.6,
+      "lon": 2.2,
+      "count": 1,
+      "story": {
+        "title": "France to slash Russian tourist visas by half in 2027",
+        "description": "Russian diplomats will also have to obtain French approval to travel from France to other Schengen countries.",
+        "link": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Beirut",
+      "lat": 33.9,
+      "lon": 35.5,
+      "count": 1,
+      "story": {
+        "title": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
+        "description": "Hezbollah says its supporters will continue protests against decision to send a weapons case to country&#039;s highest court.",
+        "link": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
       "name": "Rome",
       "lat": 41.9,
       "lon": 12.5,
@@ -444,15 +480,27 @@
       }
     },
     {
-      "name": "Doha",
-      "lat": 25.29,
-      "lon": 51.53,
+      "name": "Adelaide",
+      "lat": -34.93,
+      "lon": 138.6,
       "count": 1,
       "story": {
-        "title": "Doha Forum 2026: Can global trust be rebuilt?",
-        "description": "Nearly 7,000 delegates from 126 countries gather at the Doha Forum amid Middle East wars and tensions.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/doha-forum-2026-can-global-trust-be-rebuilt?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "Christmas tradition to close for SA brewery site redevelopment work",
+        "description": "A popular Christmas attraction in Adelaide's inner west will close as works are carried out as part of a major housing development.",
+        "link": "https://www.abc.net.au/news/2026-12-06/river-torrens-christmas-lights-display-to-close-for-two-years/107467180",
+        "source": "ABC News AU"
+      }
+    },
+    {
+      "name": "Melbourne",
+      "lat": -37.81,
+      "lon": 144.96,
+      "count": 1,
+      "story": {
+        "title": "Union says blaze at fire station a 'damning' indictment of former Vic govt",
+        "description": "Firefighters have sprung into action after a truck fire at Clayton fire station, in Melbourne's south-east.",
+        "link": "https://www.abc.net.au/news/2026-12-06/fire-truck-catches-alight-clayton-station-melbourne/107467106",
+        "source": "ABC News AU"
       }
     },
     {
@@ -468,38 +516,14 @@
       }
     },
     {
-      "name": "Beijing",
-      "lat": 39.9,
-      "lon": 116.4,
+      "name": "Riyadh",
+      "lat": 24.71,
+      "lon": 46.68,
       "count": 1,
       "story": {
-        "title": "Aussie duo strike world gold for Dolphins in Beijing",
-        "description": "It has been another big night in the pool for Australia, with Sam Short and Jenna Forrester winning gold in contrasting styles at the World Short Course Swimming Championships in Beijing.",
-        "link": "https://www.abc.net.au/news/2026-12-06/aussie-duo-win-world-gold-for-dolphins-in-beijing/107466850",
-        "source": "ABC News AU"
-      }
-    },
-    {
-      "name": "Melbourne",
-      "lat": -37.81,
-      "lon": 144.96,
-      "count": 1,
-      "story": {
-        "title": "Man charged over Melbourne crash that killed woman and unborn child",
-        "description": "An 18-year-old is charged over a crash in Melbourne's south-east on Friday night that killed a woman and her unborn child.",
-        "link": "https://www.abc.net.au/news/2026-12-06/victoria-police-charges-fatal-crash-narre-warren/107466854",
-        "source": "ABC News AU"
-      }
-    },
-    {
-      "name": "Qatar",
-      "lat": 25.35,
-      "lon": 51.18,
-      "count": 1,
-      "story": {
-        "title": "'Act now' on AI weapons threat, warns UK spy chief",
-        "description": "The head of MI6, Blaise Metreweli, told a security forum in Qatar that the world should expect a \"period of broad, complex cyber disruption ahead.\"",
-        "link": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-all-1573-rdf",
+        "title": "Yemen: Saudi coalition launches operation against Houthis",
+        "description": "Hostilities in Yemen continue to escalate as Saudi-led forces announce operation against the Iran-backed Houthis, who in turn have threatened to target key Riyadh landmarks.",
+        "link": "https://www.dw.com/en/yemen-saudi-coalition-launches-operation-against-houthis/a-80150972?maca=en-rss-en-all-1573-rdf",
         "source": "DW"
       }
     },
@@ -516,38 +540,14 @@
       }
     },
     {
-      "name": "Tunis",
-      "lat": 36.81,
-      "lon": 10.18,
+      "name": "Nigeria",
+      "lat": 9.1,
+      "lon": 8.7,
       "count": 1,
       "story": {
-        "title": "Tunisia: At least 23 people dead after migrant boat capsizes",
-        "description": "Local authorities said the people were migrants from countries in sub-Saharan Africa who were attempting to reach Italy. Four children were among the dead.",
-        "link": "https://www.dw.com/en/tunisia-at-least-23-people-dead-after-migrant-boat-capsizes/a-80147052?maca=en-rss-en-all-1573-rdf",
-        "source": "DW"
-      }
-    },
-    {
-      "name": "Tunisia",
-      "lat": 33.89,
-      "lon": 9.54,
-      "count": 1,
-      "story": {
-        "title": "Tunisia: At least 23 people dead after migrant boat capsizes",
-        "description": "Local authorities said the people were migrants from countries in sub-Saharan Africa who were attempting to reach Italy. Four children were among the dead.",
-        "link": "https://www.dw.com/en/tunisia-at-least-23-people-dead-after-migrant-boat-capsizes/a-80147052?maca=en-rss-en-all-1573-rdf",
-        "source": "DW"
-      }
-    },
-    {
-      "name": "Libya",
-      "lat": 26.34,
-      "lon": 17.23,
-      "count": 1,
-      "story": {
-        "title": "Crete: Protests as more and more refugees arrive from Libya",
-        "description": "Crete has increasingly become a hub for migration out of Libya. Politicians and residents are at odds over the establishment of new reception centers on the island.",
-        "link": "https://www.dw.com/en/crete-protests-as-more-and-more-refugees-arrive-from-libya/a-80144661?maca=en-rss-en-all-1573-rdf",
+        "title": "Meta bans 1.8M accounts tied to West Africa sextortion",
+        "description": "Sextortion networks based in Nigeria and Ivory Coast targeted thousands of victims, including teenagers, across the US, Canada and countries in Europe.",
+        "link": "https://www.dw.com/en/meta-bans-1-8m-accounts-tied-to-west-africa-sextortion/a-80147087?maca=en-rss-en-all-1573-rdf",
         "source": "DW"
       }
     }
