@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:42:45+00:00",
+  "generated_at": "2026-12-07T03:11:26+00:00",
   "sources_ok": [
     "BBC News",
     "BBC Business",
@@ -19,7 +19,7 @@
     },
     {
       "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-      "description": "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event.",
+      "description": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
       "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
@@ -32,9 +32,15 @@
   ],
   "australia": [
     {
-      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-      "description": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
-      "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "title": "Eisenkot says he's ready to form Israeli government",
+      "description": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+      "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "title": "One year on from Bondi Beach shooting, Australia remembers",
+      "description": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+      "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -42,31 +48,25 @@
       "description": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
       "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
-    },
-    {
-      "title": "Gambian president wins third term in tight election",
-      "description": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
-      "link": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
     }
   ],
   "economy": [
     {
-      "title": "Do you need a back-up bank account? Why millions of people already have one",
-      "description": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
-      "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
+      "title": "Wall Street's new 23-hour-a-day trading kicks off in Asia",
+      "description": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.",
+      "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business"
     },
     {
-      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-      "description": "Economists had expected the economy to add 90,000 in the month.",
-      "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+      "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+      "description": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the  Middle East conflict.",
+      "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business"
     },
     {
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "description": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-      "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "title": "Dodging rounds and ditching impulse buys – three ways to save in December",
+      "description": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business"
     }
   ],
@@ -75,23 +75,11 @@
       "name": "Australia",
       "lat": -25.0,
       "lon": 133.0,
-      "count": 16,
+      "count": 21,
       "story": {
-        "title": "Surfer dies in shark attack in eastern Australia",
-        "description": "Police identified the surfer as 22-year-old Phillip Davies, local media report.",
-        "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Iran",
-      "lat": 32.0,
-      "lon": 53.0,
-      "count": 12,
-      "story": {
-        "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
-        "description": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
-        "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+        "title": "One year on from Bondi Beach shooting, Australia remembers",
+        "description": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+        "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -99,23 +87,35 @@
       "name": "Israel",
       "lat": 31.5,
       "lon": 34.75,
-      "count": 11,
+      "count": 13,
       "story": {
-        "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
-        "description": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
-        "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business"
+        "title": "Eisenkot says he's ready to form Israeli government",
+        "description": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+        "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
       }
     },
     {
       "name": "Sydney",
       "lat": -33.87,
       "lon": 151.21,
-      "count": 5,
+      "count": 8,
       "story": {
-        "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-        "description": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
-        "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+        "title": "One year on from Bondi Beach shooting, Australia remembers",
+        "description": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+        "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Iran",
+      "lat": 32.0,
+      "lon": 53.0,
+      "count": 8,
+      "story": {
+        "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+        "description": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
+        "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -132,10 +132,22 @@
       }
     },
     {
+      "name": "Qatar",
+      "lat": 25.35,
+      "lon": 51.18,
+      "count": 5,
+      "story": {
+        "title": "Qatar PM says Middle East security must come from within the region",
+        "description": "Sheikh Mohammed says restoring Palestinians&#039; rights is key to regional stability and normalisation with Israel.",
+        "link": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
       "name": "China",
       "lat": 35.0,
       "lon": 105.0,
-      "count": 5,
+      "count": 4,
       "story": {
         "title": "Highway tunnel fire in China kills 26, state media reports",
         "description": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
@@ -144,10 +156,22 @@
       }
     },
     {
+      "name": "Singapore",
+      "lat": 1.35,
+      "lon": 103.82,
+      "count": 4,
+      "story": {
+        "title": "Standard Chartered restores digital banking services in some countries after outage",
+        "description": "Standard Chartered said Singapore and Hong Kong were the first to go live again as its largest businesses are based there.&nbsp;",
+        "link": "https://www.channelnewsasia.com/business/standard-chartered-bank-restores-digital-services-outage-some-countries-6607971",
+        "source": "CNA"
+      }
+    },
+    {
       "name": "Gaza",
       "lat": 31.5,
       "lon": 34.47,
-      "count": 4,
+      "count": 3,
       "story": {
         "title": "Hamas military chief killed in overnight Gaza strike",
         "description": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
@@ -156,61 +180,25 @@
       }
     },
     {
-      "name": "Qatar",
-      "lat": 25.35,
-      "lon": 51.18,
-      "count": 4,
+      "name": "India",
+      "lat": 21.0,
+      "lon": 78.0,
+      "count": 3,
       "story": {
-        "title": "Qatar’s PM praises Trump’s willingness to engage with adversaries",
-        "description": "Qatar’s Prime Minister praised US President Donald Trump’s willingness to engage with adversaries.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-praises-trumps-willingness-to-engage-with-adversaries?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+        "description": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+        "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
       }
     },
     {
       "name": "Ukraine",
       "lat": 49.0,
       "lon": 31.0,
-      "count": 4,
-      "story": {
-        "title": "Zelenskyy attends Ukraine’s Army Day in Kyiv",
-        "description": "Ukrainian President Volodymyr Zelenskyy attended Ukraine’s Army Day parade in Kyiv.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/zelenskyy-attends-ukraines-army-day-in-kyiv?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Tehran",
-      "lat": 35.7,
-      "lon": 51.4,
-      "count": 3,
-      "story": {
-        "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
-        "description": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
-        "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Riyadh",
-      "lat": 24.71,
-      "lon": 46.68,
-      "count": 3,
-      "story": {
-        "title": "Houthi drone strikes iconic Riyadh tower",
-        "description": "The latest Houthi attack on the Saudi capital comes after coalition struck Sanaa.",
-        "link": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Russia",
-      "lat": 61.5,
-      "lon": 90.0,
       "count": 3,
       "story": {
         "title": "Ukraine: Volodymyr Zelenskyy in UK to strengthen cooperation",
-        "description": "Ukraine's president is making a surprise visit to boost ties with London. Meanwhile, Ukrainian emergency services said 24 people were injured in Russian strikes in Zaporizhzhia. DW has more",
+        "description": "Ukraine's president is making a surprise visit to boost ties with London. Meanwhile, Ukrainian emergency services said 24 people were injured in Russian strikes in Zaporizhzhia.",
         "link": "https://www.dw.com/en/ukraine-volodymyr-zelenskyy-in-uk-to-strengthen-cooperation/live-80149246?maca=en-rss-en-all-1573-rdf",
         "source": "DW"
       }
@@ -228,6 +216,18 @@
       }
     },
     {
+      "name": "Tehran",
+      "lat": 35.7,
+      "lon": 51.4,
+      "count": 2,
+      "story": {
+        "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+        "description": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
+        "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
       "name": "Nigeria",
       "lat": 9.1,
       "lon": 8.7,
@@ -240,27 +240,63 @@
       }
     },
     {
-      "name": "Congo",
-      "lat": -4.04,
-      "lon": 21.76,
+      "name": "Palestinian",
+      "lat": 31.9,
+      "lon": 35.2,
       "count": 2,
       "story": {
-        "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-        "description": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
-        "link": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
+        "title": "Qatar PM says Middle East security must come from within the region",
+        "description": "Sheikh Mohammed says restoring Palestinians&#039; rights is key to regional stability and normalisation with Israel.",
+        "link": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss",
+        "source": "Al Jazeera"
       }
     },
     {
-      "name": "Indonesia",
-      "lat": -2.5,
-      "lon": 118.0,
+      "name": "Myanmar",
+      "lat": 21.9,
+      "lon": 95.96,
       "count": 2,
       "story": {
-        "title": "Flash floods tear through villages in Indonesia’s Aceh",
-        "description": "Flash floods and landslides have hit Indonesia’s Aceh province again, a year after devastating floods swept Sumatra.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/flash-floods-tear-through-villages-in-indonesias-aceh?traffic_source=rss",
+        "title": "How Myanmar was finally held accountable for genocide",
+        "description": "Arsalan Suleman, counsel for The Gambia in the ICJ case against Myanmar, explains how the historic verdict came to be.",
+        "link": "https://www.aljazeera.com/video/the-bottom-line/2026/12/6/how-myanmar-was-finally-held-accountable-for-genocide?traffic_source=rss",
         "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Brisbane",
+      "lat": -27.47,
+      "lon": 153.03,
+      "count": 2,
+      "story": {
+        "title": "New coach out to prevent AFLW player exodus from struggling Saints",
+        "description": "St Kilda names former Brisbane assistant coach Phil Lovett as the Saints new AFLW coach and his first task is to convince a trio of players, including forward Jesse Tawhiao-Wardlaw, to stay.",
+        "link": "https://www.abc.net.au/news/2026-12-07/st-kilda-saints-coach-phil-lovett-aflw-trade-exodus/107469444",
+        "source": "ABC News AU"
+      }
+    },
+    {
+      "name": "Perth",
+      "lat": -31.95,
+      "lon": 115.86,
+      "count": 2,
+      "story": {
+        "title": "Billion-dollar gas-fired power station to be built in Perth's south",
+        "description": "The Western Australian government says a new 300-megawatt gas-fired power plant in Naval Base will come online in 2029, a year before the deadline for state-owned coal-fired generators to be switched off.",
+        "link": "https://www.abc.net.au/news/2026-12-07/billion-dollar-gas-fired-power-station-to-be-built-in-naval-base/107468998",
+        "source": "ABC News AU"
+      }
+    },
+    {
+      "name": "Russia",
+      "lat": 61.5,
+      "lon": 90.0,
+      "count": 2,
+      "story": {
+        "title": "Ukraine: Volodymyr Zelenskyy in UK to strengthen cooperation",
+        "description": "Ukraine's president is making a surprise visit to boost ties with London. Meanwhile, Ukrainian emergency services said 24 people were injured in Russian strikes in Zaporizhzhia.",
+        "link": "https://www.dw.com/en/ukraine-volodymyr-zelenskyy-in-uk-to-strengthen-cooperation/live-80149246?maca=en-rss-en-all-1573-rdf",
+        "source": "DW"
       }
     },
     {
@@ -269,10 +305,22 @@
       "lon": 22.9,
       "count": 2,
       "story": {
-        "title": "Huge car bomb exploded near Pakistani copper mine, officials say",
+        "title": "Car bomb used in militant attack on Pakistani mine, officials say",
         "description": "Officials have given details of Saturday's militant attack on a mine in Balochistan that killed at least nine people, including an Australian and two South Africans.",
-        "link": "https://www.dw.com/en/huge-car-bomb-exploded-near-pakistani-copper-mine-officials-say/a-80152476?maca=en-rss-en-all-1573-rdf",
+        "link": "https://www.dw.com/en/car-bomb-used-in-militant-attack-on-pakistani-mine-officials-say/a-80152476?maca=en-rss-en-all-1573-rdf",
         "source": "DW"
+      }
+    },
+    {
+      "name": "Malaysia",
+      "lat": 4.21,
+      "lon": 101.98,
+      "count": 2,
+      "story": {
+        "title": "Search for missing MH370 plane resumes, families say",
+        "description": "The renewed search for missing MH370 comes more than 12 years after the Malaysia Airlines plane disappeared with 239 people on board, leaving families still waiting for answers.",
+        "link": "https://www.channelnewsasia.com/asia/search-missing-malaysia-airlines-mh370-plane-resumes-6607581",
+        "source": "CNA"
       }
     },
     {
@@ -282,8 +330,20 @@
       "count": 1,
       "story": {
         "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-        "description": "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event.",
+        "description": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
         "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Congo",
+      "lat": -4.04,
+      "lon": 21.76,
+      "count": 1,
+      "story": {
+        "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+        "description": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
+        "link": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -336,27 +396,27 @@
       }
     },
     {
-      "name": "Havana",
-      "lat": 23.13,
-      "lon": -82.38,
+      "name": "South Korea",
+      "lat": 36.5,
+      "lon": 127.9,
       "count": 1,
       "story": {
-        "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
-        "description": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
-        "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
+        "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+        "description": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+        "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
       }
     },
     {
-      "name": "Cuba",
-      "lat": 21.52,
-      "lon": -77.78,
+      "name": "Taiwan",
+      "lat": 23.7,
+      "lon": 121.0,
       "count": 1,
       "story": {
-        "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
-        "description": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
-        "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
+        "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+        "description": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+        "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
       }
     },
     {
@@ -408,62 +468,50 @@
       }
     },
     {
-      "name": "Myanmar",
-      "lat": 21.9,
-      "lon": 95.96,
+      "name": "Riyadh",
+      "lat": 24.71,
+      "lon": 46.68,
       "count": 1,
       "story": {
-        "title": "How Myanmar was finally held accountable for genocide",
-        "description": "Arsalan Suleman, counsel for The Gambia in the ICJ case against Myanmar, explains how the historic verdict came to be.",
-        "link": "https://www.aljazeera.com/video/the-bottom-line/2026/12/6/how-myanmar-was-finally-held-accountable-for-genocide?traffic_source=rss",
+        "title": "Houthi drone strikes iconic Riyadh tower",
+        "description": "The latest Houthi attack on the Saudi capital comes after coalition struck Sanaa.",
+        "link": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "European Union",
-      "lat": 50.85,
-      "lon": 4.35,
+      "name": "Indonesia",
+      "lat": -2.5,
+      "lon": 118.0,
       "count": 1,
       "story": {
-        "title": "Why are right-wing parties winning more votes in Europe?",
-        "description": "Vote share for right-wing parties is on the rise across the European Union.",
-        "link": "https://www.aljazeera.com/video/inside-story/2026/12/6/why-are-right-wing-parties-winning-more-votes-in-europe?traffic_source=rss",
+        "title": "Flash floods tear through villages in Indonesia’s Aceh",
+        "description": "Flash floods and landslides have hit Indonesia’s Aceh province again, a year after devastating floods swept Sumatra.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/flash-floods-tear-through-villages-in-indonesias-aceh?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Jerusalem",
-      "lat": 31.78,
-      "lon": 35.22,
+      "name": "Melbourne",
+      "lat": -37.81,
+      "lon": 144.96,
       "count": 1,
       "story": {
-        "title": "Jerusalem Daily: Eisenkot poised to announce government",
-        "description": "Gadi Eisenkot seeks to replace Benjamin Netanyahu, but still needs Knesset support to begin governing.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/jerusalem-daily-eisenkot-poised-to-announce-government?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "Parents whose unborn baby died in car crash renew call for Zoe's Law",
+        "description": "The death of Sayera Zaki and her unborn baby in Melbourne's south-east on Friday night has reignited calls for Victoria to adopt similar legislation to New South Wales.",
+        "link": "https://www.abc.net.au/news/2026-12-07/sayera-zaki-pregnant-fatal-aldridge-family-law/107469832",
+        "source": "ABC News AU"
       }
     },
     {
-      "name": "Kyiv",
-      "lat": 50.45,
-      "lon": 30.52,
+      "name": "Adelaide",
+      "lat": -34.93,
+      "lon": 138.6,
       "count": 1,
       "story": {
-        "title": "Zelenskyy attends Ukraine’s Army Day in Kyiv",
-        "description": "Ukrainian President Volodymyr Zelenskyy attended Ukraine’s Army Day parade in Kyiv.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/zelenskyy-attends-ukraines-army-day-in-kyiv?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Perth",
-      "lat": -31.95,
-      "lon": 115.86,
-      "count": 1,
-      "story": {
-        "title": "Head reflects on magical Perth ton as Kiwis await",
-        "description": "Australia is getting set for the first Test against New Zealand in Perth, and Travis Head is hoping for a repeat of his Ashes ton at the same venue last year.",
-        "link": "https://www.abc.net.au/news/2026-12-07/head-reflects-on-magical-perth-ton-as-kiwis-await/107468664",
+        "title": "Teen injured after disturbance at popular beach",
+        "description": "A 16-year-old boy was injured after a disturbance involving a large group of youths at a popular Adelaide beach.",
+        "link": "https://www.abc.net.au/news/2026-12-07/teen-injured-after-disturbance-at-popular-beach/107469250",
         "source": "ABC News AU"
       }
     },
@@ -480,49 +528,13 @@
       }
     },
     {
-      "name": "Palestinian",
-      "lat": 31.9,
-      "lon": 35.2,
-      "count": 1,
-      "story": {
-        "title": "Hamas armed wing leader killed in Israeli strike on Gaza",
-        "description": "Palestinian officials say six people including two children are dead after the strike on a Gaza City apartment building, where Israel's military says Nafez Sbeih was located.",
-        "link": "https://www.abc.net.au/news/2026-12-07/israeli-military-kills-hamas-senior-leader-nafez-sbeih/107468408",
-        "source": "ABC News AU"
-      }
-    },
-    {
-      "name": "Beijing",
-      "lat": 39.9,
-      "lon": 116.4,
-      "count": 1,
-      "story": {
-        "title": "Four-gold Pallister and speedy McEvoy seal brilliant Beijing finale",
-        "description": "Lani Pallister makes swimming history, adding the 200m freestyle title to the 400, 800 and 1,500m crowns on the final day of the world short course titles.",
-        "link": "https://www.abc.net.au/news/2026-12-07/four-gold-pallister-speedy-mcevoy-beijing-short-course/107468526",
-        "source": "ABC News AU"
-      }
-    },
-    {
-      "name": "Melbourne",
-      "lat": -37.81,
-      "lon": 144.96,
-      "count": 1,
-      "story": {
-        "title": "One man critical, another injured in Melbourne car park double stabbing",
-        "description": "Police are looking for up to six offenders after two men were stabbed in a car park in Deer Park on Sunday night.",
-        "link": "https://www.abc.net.au/news/2026-12-07/two-men-stabbed-in-deer-park-carpark-confrontation/107468502",
-        "source": "ABC News AU"
-      }
-    },
-    {
       "name": "London",
       "lat": 51.5,
       "lon": -0.12,
       "count": 1,
       "story": {
         "title": "Ukraine: Volodymyr Zelenskyy in UK to strengthen cooperation",
-        "description": "Ukraine's president is making a surprise visit to boost ties with London. Meanwhile, Ukrainian emergency services said 24 people were injured in Russian strikes in Zaporizhzhia. DW has more",
+        "description": "Ukraine's president is making a surprise visit to boost ties with London. Meanwhile, Ukrainian emergency services said 24 people were injured in Russian strikes in Zaporizhzhia.",
         "link": "https://www.dw.com/en/ukraine-volodymyr-zelenskyy-in-uk-to-strengthen-cooperation/live-80149246?maca=en-rss-en-all-1573-rdf",
         "source": "DW"
       }
@@ -536,18 +548,6 @@
         "title": "German car industry lags in international comparison",
         "description": "Key German carmakers turned in losses in the third quarter, while international rivals have posted revenue rises, an analysis shows. The industry is facing a multitude of challenges, particularly from China.",
         "link": "https://www.dw.com/en/german-car-industry-lags-in-international-comparison/a-80152383?maca=en-rss-en-all-1573-rdf",
-        "source": "DW"
-      }
-    },
-    {
-      "name": "France",
-      "lat": 46.6,
-      "lon": 2.2,
-      "count": 1,
-      "story": {
-        "title": "Germany is desperately seeking its fighter jet of the future",
-        "description": "Germany's military needs a new fighter jet. Since plans to develop one with France collapsed earlier this year, Germany has been looking for an alternative. But time is short and the price is high.",
-        "link": "https://www.dw.com/en/germany-is-desperately-seeking-its-fighter-jet-of-the-future/a-80150799?maca=en-rss-en-all-1573-rdf",
         "source": "DW"
       }
     }
