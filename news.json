@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:56:40+00:00",
+  "generated_at": "2026-12-16T23:23:04+00:00",
   "sources_ok": [
     "BBC News",
     "BBC Business",
@@ -12,6 +12,12 @@
   "sources_failed": [],
   "political": [
     {
+      "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+      "description": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
+      "link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
       "title": "Florida couple charged after pet raccoon kills baby at nursery",
       "description": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
       "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
@@ -22,31 +28,25 @@
       "description": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
       "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
-    },
-    {
-      "title": "Why Trump's G20 press conference remarks matter for Ukraine",
-      "description": "BBC's Tom Bateman was in the room for US President's news conference as the final day in Florida drew to a close.",
-      "link": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
     }
   ],
   "australia": [
     {
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "description": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
-      "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
       "description": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
       "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
-      "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
-      "description": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda.",
-      "link": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
+      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+      "description": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+      "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+      "description": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
+      "link": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ],
@@ -58,36 +58,48 @@
       "source": "BBC News"
     },
     {
-      "title": "How India became the world's 'protest capital'",
-      "description": "India recorded more protests than any country in 2026, driven by economic woes, political grievances and a new generation of activists.",
-      "link": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
       "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
       "description": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
       "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business"
+    },
+    {
+      "title": "What is happening to UK prices?",
+      "description": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
+      "link": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business"
     }
   ],
   "places": [
     {
+      "name": "Israel",
+      "lat": 31.5,
+      "lon": 34.75,
+      "count": 14,
+      "story": {
+        "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+        "description": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+        "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
       "name": "Australia",
       "lat": -25.0,
       "lon": 133.0,
-      "count": 16,
+      "count": 13,
       "story": {
-        "title": "Why has Australia sold half of its gold reserves?",
-        "description": "Central bank reallocates $4.67bn from gold sales to strengthen currency reserves.",
-        "link": "https://www.aljazeera.com/news/2026/12/16/why-has-australia-sold-half-of-its-gold-reserves?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "Young Aussie quick lands lucrative IPL deal",
+        "description": "Mahli Beardman scoops a handsome payday after the promising young Australian quick bowler found himself the subject of a bidding war at the Indian Premier League auction.",
+        "link": "https://www.abc.net.au/news/2026-12-17/ipl-australia-mahli-beardman-cricket-delhi-capitals/107509750",
+        "source": "ABC News AU"
       }
     },
     {
       "name": "India",
       "lat": 21.0,
       "lon": 78.0,
-      "count": 12,
+      "count": 9,
       "story": {
         "title": "'Agonising wait' for families of miners trapped in India's West Bengal",
         "description": "The BBC's South Asia correspondent Azadeh Moshiri reports from the scene as rescuers try to reach the remaining trapped miners.",
@@ -96,34 +108,10 @@
       }
     },
     {
-      "name": "Israel",
-      "lat": 31.5,
-      "lon": 34.75,
-      "count": 11,
-      "story": {
-        "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
-        "description": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
-        "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
       "name": "Ukraine",
       "lat": 49.0,
       "lon": 31.0,
-      "count": 10,
-      "story": {
-        "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-        "description": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
-        "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Russia",
-      "lat": 61.5,
-      "lon": 90.0,
-      "count": 10,
+      "count": 8,
       "story": {
         "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
         "description": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
@@ -132,14 +120,38 @@
       }
     },
     {
+      "name": "Gaza",
+      "lat": 31.5,
+      "lon": 34.47,
+      "count": 6,
+      "story": {
+        "title": "Pope Leo raises concern over Gaza, West Bank in call with Israeli president",
+        "description": "The pope urged President Herzog to resume efforts at diplomatic dialogue and work towards a &#039;just and lasting peace&#039;.",
+        "link": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
       "name": "Syria",
       "lat": 34.8,
       "lon": 38.9,
-      "count": 6,
+      "count": 5,
       "story": {
-        "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
-        "description": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
+        "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+        "description": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
         "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Russia",
+      "lat": 61.5,
+      "lon": 90.0,
+      "count": 5,
+      "story": {
+        "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+        "description": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+        "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -147,36 +159,60 @@
       "name": "Germany",
       "lat": 51.2,
       "lon": 10.4,
-      "count": 6,
+      "count": 5,
       "story": {
-        "title": "EVs are booming in Europe, but German carmakers are falling behind",
-        "description": "Germany's car industry risks being left behind in the shift to electric mobility, despite record EV registrations. The challenge is to secure a place in the automotive value chain — but where?",
-        "link": "https://www.dw.com/en/evs-are-booming-in-europe-but-german-carmakers-are-falling-behind/a-80221229?maca=en-rss-en-all-1573-rdf",
+        "title": "Shamonda: A cattle virus has infected humans for the first time",
+        "description": "A virus that circulates in European cattle has infected humans for the first time, killing one person in France in October. Antibodies have since been found in five blood donors in Germany.",
+        "link": "https://www.dw.com/en/shamonda-a-cattle-virus-has-infected-humans-for-the-first-time/a-80237807?maca=en-rss-en-all-1573-rdf",
         "source": "DW"
+      }
+    },
+    {
+      "name": "France",
+      "lat": 46.6,
+      "lon": 2.2,
+      "count": 4,
+      "story": {
+        "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+        "description": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
+        "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
       }
     },
     {
       "name": "Iran",
       "lat": 32.0,
       "lon": 53.0,
-      "count": 5,
+      "count": 4,
       "story": {
-        "title": "What’s behind killings of state-linked Muslim leaders near Iran’s borders?",
-        "description": "Dozens of armed attacks have taken place over recent months in Iran&#039;s provinces bordering Pakistan and Iraq.",
-        "link": "https://www.aljazeera.com/news/2026/12/16/whats-behind-killings-of-state-linked-muslim-leaders-near-irans-borders?traffic_source=rss",
+        "title": "Pentagon approves first conscientious objector discharge of the Iran war",
+        "description": "The Center on Conscience and War says it has advised more than 200 service members since Iran war began.",
+        "link": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Pakistan",
-      "lat": 30.4,
-      "lon": 69.3,
-      "count": 4,
+      "name": "Cuba",
+      "lat": 21.52,
+      "lon": -77.78,
+      "count": 3,
       "story": {
-        "title": "What’s behind killings of state-linked Muslim leaders near Iran’s borders?",
-        "description": "Dozens of armed attacks have taken place over recent months in Iran&#039;s provinces bordering Pakistan and Iraq.",
-        "link": "https://www.aljazeera.com/news/2026/12/16/whats-behind-killings-of-state-linked-muslim-leaders-near-irans-borders?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+        "description": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
+        "link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Kenya",
+      "lat": -0.02,
+      "lon": 37.9,
+      "count": 3,
+      "story": {
+        "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
+        "description": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
+        "link": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
       }
     },
     {
@@ -204,27 +240,39 @@
       }
     },
     {
-      "name": "Gaza",
-      "lat": 31.5,
-      "lon": 34.47,
+      "name": "Palestinian",
+      "lat": 31.9,
+      "lon": 35.2,
       "count": 3,
       "story": {
-        "title": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
-        "description": "An Israeli strike hit a charity kitchen right outside a girls’ school in Gaza",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss",
+        "title": "Israel world’s second-worst jailer of journalists in 2026, CPJ says",
+        "description": "Committee to Protect Journalist says 37 journalists, all of them Palestinians, were in Israeli custody in 2026.",
+        "link": "https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "New Zealand",
-      "lat": -41.0,
-      "lon": 174.0,
+      "name": "Pakistan",
+      "lat": 30.4,
+      "lon": 69.3,
       "count": 3,
       "story": {
-        "title": "NZ residents told to stock three days of essentials amid cyber threats",
-        "description": "New Zealanders have also been encouraged to have at least two bank different accounts following a spike in cyber crime across the globe.",
-        "link": "https://www.abc.net.au/news/2026-12-16/nz-uk-advise-three-day-stockpile-after-cyber-attacks/107508894",
-        "source": "ABC News AU"
+        "title": "Cricket: Why IPL players are being poached by Pakistan",
+        "description": "Since its inception, the Indian Premier League (IPL) has been the preferred destination for the world's best T20 cricketers. But now the rival Pakistan Super League is luring top foreign talent away from India.",
+        "link": "https://www.dw.com/en/cricket-why-ipl-players-are-being-poached-by-pakistan/a-80239545?maca=en-rss-en-all-1573-rdf",
+        "source": "DW"
+      }
+    },
+    {
+      "name": "Brazil",
+      "lat": -14.2,
+      "lon": -51.9,
+      "count": 3,
+      "story": {
+        "title": "Thyssenkrupp imports Amazon tin to Germany amid mining pollution probe",
+        "description": "Indigenous communities in Brazil's Amazon fear their lands are being polluted by a nearby tin mine. DW found Thyssenkrupp continued importing tin from its operator even as authorities investigated suspected pollution.",
+        "link": "https://www.dw.com/en/thyssenkrupp-imports-amazon-tin-to-germany-amid-mining-pollution-probe/a-80231242?maca=en-rss-en-all-1573-rdf",
+        "source": "DW"
       }
     },
     {
@@ -240,111 +288,15 @@
       }
     },
     {
-      "name": "France",
-      "lat": 46.6,
-      "lon": 2.2,
-      "count": 2,
-      "story": {
-        "title": "France's National Rally rejects call not to attend Auschwitz survivor tribute",
-        "description": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
-        "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Kenya",
-      "lat": -0.02,
-      "lon": 37.9,
-      "count": 2,
-      "story": {
-        "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
-        "description": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
-        "link": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Brazil",
-      "lat": -14.2,
-      "lon": -51.9,
-      "count": 2,
-      "story": {
-        "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-        "description": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
-        "link": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Vietnam",
-      "lat": 14.06,
-      "lon": 108.28,
-      "count": 2,
-      "story": {
-        "title": "US signs trade deals with Vietnam and India at G20",
-        "description": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
-        "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business"
-      }
-    },
-    {
-      "name": "Indonesia",
-      "lat": -2.5,
-      "lon": 118.0,
-      "count": 2,
-      "story": {
-        "title": "Papuan protesters clash with Indonesian police after deadly riots",
-        "description": "Papuan protesters clashed with Indonesian police during a week-long demonstration to demand independence.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/papuan-protesters-clash-with-indonesian-police-after-deadly-riots?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Cuba",
-      "lat": 21.52,
-      "lon": -77.78,
-      "count": 2,
-      "story": {
-        "title": "Cuba announces pardons for 709 prisoners ahead of Christmas",
-        "description": "Cuba announces pardons for 709 prisoners, citing health, behaviour and offence types ahead of Christmas celebrations.",
-        "link": "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Adelaide",
-      "lat": -34.93,
-      "lon": 138.6,
-      "count": 2,
-      "story": {
-        "title": "Josh Hazlewood joins Pat Cummins, ruled out of second Test against New Zealand",
-        "description": "Hazlewood, who missed the series-opening draw in Perth, is out of the Adelaide Test starting on Thursday because of lower back soreness.",
-        "link": "https://www.abc.net.au/news/2026-12-16/josh-hazlewood-ruled-out-second-test/107508968",
-        "source": "ABC News AU"
-      }
-    },
-    {
-      "name": "Lebanon",
-      "lat": 33.85,
-      "lon": 35.86,
-      "count": 2,
-      "story": {
-        "title": "Australian influencer Lily Jay has left a trail of deceit across the world",
-        "description": "Australian influencer Lily Jay claimed to establish a new camp feeding refugees in Lebanon. But an ABC NEWS Verify investigation has revealed a very different story about her charity's activities, as well as allegations ",
-        "link": "https://www.abc.net.au/news/2026-12-16/influencer-lilyjays-trail-of-deception-crosses-globe/107446596",
-        "source": "ABC News AU"
-      }
-    },
-    {
       "name": "Canada",
       "lat": 56.1,
       "lon": -106.3,
       "count": 2,
       "story": {
-        "title": "Canada's Apps wants to see domestic leagues after investment boost",
-        "description": "",
-        "link": "https://www.channelnewsasia.com/sport/canadas-apps-wants-see-domestic-leagues-after-investment-boost-6720966",
-        "source": "CNA"
+        "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+        "description": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
+        "link": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
       }
     },
     {
@@ -356,6 +308,18 @@
         "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
         "description": "The US court did not name the officials involved and no-one in Ghana has been  charged over the matter.",
         "link": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Mexico",
+      "lat": 23.6,
+      "lon": -102.5,
+      "count": 1,
+      "story": {
+        "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+        "description": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
+        "link": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -372,63 +336,75 @@
       }
     },
     {
-      "name": "Ankara",
-      "lat": 39.93,
-      "lon": 32.86,
+      "name": "Vietnam",
+      "lat": 14.06,
+      "lon": 108.28,
       "count": 1,
       "story": {
-        "title": "Turkiye in talks with Indonesia over S-400 systems, says Erdogan",
-        "description": "Turkish president says Ankara has held talks with Indonesia over selling its Russian-made S-400 missile defence systems.",
-        "link": "https://www.aljazeera.com/news/2026/12/16/erdogan-says-political-will-growing-for-turkiye-rejoining-f-35-programme?traffic_source=rss",
+        "title": "US signs trade deals with Vietnam and India at G20",
+        "description": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
+        "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      }
+    },
+    {
+      "name": "Sudan",
+      "lat": 12.86,
+      "lon": 30.22,
+      "count": 1,
+      "story": {
+        "title": "US to end temporary legal status for Sudan despite humanitarian disaster",
+        "description": "Homeland Security Secretary Markwayne Mullin defends ending TPS for Sudan, citing the programme&#039;s original intent.",
+        "link": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Iraq",
-      "lat": 33.22,
-      "lon": 43.68,
+      "name": "Beirut",
+      "lat": 33.9,
+      "lon": 35.5,
       "count": 1,
       "story": {
-        "title": "What’s behind killings of state-linked Muslim leaders near Iran’s borders?",
-        "description": "Dozens of armed attacks have taken place over recent months in Iran&#039;s provinces bordering Pakistan and Iraq.",
-        "link": "https://www.aljazeera.com/news/2026/12/16/whats-behind-killings-of-state-linked-muslim-leaders-near-irans-borders?traffic_source=rss",
+        "title": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
+        "description": "Waste collection services were disrupted in the Lebanese capital after Hezbollah supporters blocked access to a landfill",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Tunis",
-      "lat": 36.81,
-      "lon": 10.18,
+      "name": "Paris",
+      "lat": 48.85,
+      "lon": 2.35,
       "count": 1,
       "story": {
-        "title": "Tunisia’s revolution: 16 years on, promises remain unfulfilled",
-        "description": "Born in Sidi Bouzid, the Arab Spring transformed the region. But daily life for many Tunisians remains a struggle.",
-        "link": "https://www.aljazeera.com/news/2026/12/16/tunisias-revolution-16-years-on-promises-remain-unfulfilled?traffic_source=rss",
+        "title": "PSG beat Mamelodi Sundowns to retain the FIFA Intercontinental Cup in Qatar",
+        "description": "Ferran Torres and Quinten Ndjantou net in Paris-Saint Germain&#039;s 2-0 win over Mamelodi Sundowns of South Africa.",
+        "link": "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Tunisia",
-      "lat": 33.89,
-      "lon": 9.54,
+      "name": "South Africa",
+      "lat": -30.6,
+      "lon": 22.9,
       "count": 1,
       "story": {
-        "title": "Tunisia’s revolution: 16 years on, promises remain unfulfilled",
-        "description": "Born in Sidi Bouzid, the Arab Spring transformed the region. But daily life for many Tunisians remains a struggle.",
-        "link": "https://www.aljazeera.com/news/2026/12/16/tunisias-revolution-16-years-on-promises-remain-unfulfilled?traffic_source=rss",
+        "title": "PSG beat Mamelodi Sundowns to retain the FIFA Intercontinental Cup in Qatar",
+        "description": "Ferran Torres and Quinten Ndjantou net in Paris-Saint Germain&#039;s 2-0 win over Mamelodi Sundowns of South Africa.",
+        "link": "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Perth",
-      "lat": -31.95,
-      "lon": 115.86,
+      "name": "Qatar",
+      "lat": 25.35,
+      "lon": 51.18,
       "count": 1,
       "story": {
-        "title": "Josh Hazlewood joins Pat Cummins, ruled out of second Test against New Zealand",
-        "description": "Hazlewood, who missed the series-opening draw in Perth, is out of the Adelaide Test starting on Thursday because of lower back soreness.",
-        "link": "https://www.abc.net.au/news/2026-12-16/josh-hazlewood-ruled-out-second-test/107508968",
-        "source": "ABC News AU"
+        "title": "PSG beat Mamelodi Sundowns to retain the FIFA Intercontinental Cup in Qatar",
+        "description": "Ferran Torres and Quinten Ndjantou net in Paris-Saint Germain&#039;s 2-0 win over Mamelodi Sundowns of South Africa.",
+        "link": "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar?traffic_source=rss",
+        "source": "Al Jazeera"
       }
     },
     {
@@ -437,34 +413,34 @@
       "lon": 144.96,
       "count": 1,
       "story": {
-        "title": "Mystery drug bag found in Melbourne police station",
-        "description": "Victoria Police says its Professional Standards division is investigating how a backpack full of drugs ended up inside the Broadmeadows Police Station.",
-        "link": "https://www.abc.net.au/news/2026-12-16/victoria-police-broadmeadows-station-drug-backpack/107509040",
+        "title": "Dozens of plaques stolen from Melbourne cemetery",
+        "description": "Police say the plaques are worth about $40,000, but are \"irreplaceable\" for grieving families.",
+        "link": "https://www.abc.net.au/news/2026-12-17/vic-cemetery-theft-campbellfield-melbourne/107509704",
         "source": "ABC News AU"
       }
     },
     {
-      "name": "Taiwan",
-      "lat": 23.7,
-      "lon": 121.0,
+      "name": "Adelaide",
+      "lat": -34.93,
+      "lon": 138.6,
       "count": 1,
       "story": {
-        "title": "US does not support ‘actions of Taiwan’s leadership’, China says after Trump meeting",
-        "description": "The US and Chinese presidents wrap up a year of high-level meetings with a private dinner in Miami, with Donald Trump reportedly signalling a willingness to export more chips to China.",
-        "link": "https://www.abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932",
+        "title": "Adelaide Oval beer backlash spills into golf course controversy",
+        "description": "By handing over the North Adelaide Golf Course to Adelaide Oval's management, along with a $103 million loan, the Malinauskas government has opened itself up to a range of new accusations – and waded into the fraught pol",
+        "link": "https://www.abc.net.au/news/2026-12-17/adelaide-oval-beer-politics-spill-into-golf-course/107507162",
         "source": "ABC News AU"
       }
     },
     {
-      "name": "Brisbane",
-      "lat": -27.47,
-      "lon": 153.03,
+      "name": "Venezuela",
+      "lat": 6.4,
+      "lon": -66.6,
       "count": 1,
       "story": {
-        "title": "Athletes say exclusion from 2032 Olympics could destroy kids' dreams",
-        "description": "Overnight the International Olympic Committee (IOC) announced the first 38 of 47 disciplines to be recommend for inclusion at the Brisbane Olympics leaving 18 sports in limbo for the next four months.",
-        "link": "https://www.abc.net.au/news/2026-12-16/sports-react-to-potential-cuts-from-brisbane-olympics/107507484",
-        "source": "ABC News AU"
+        "title": "Could US President Trump push for military intervention in Cuba?",
+        "description": "The US has allegedly put pressure on Cuban leaders to go into exile or face military action. Is the president hoping for a repeat of what happened in Venezuela?",
+        "link": "https://www.dw.com/en/could-us-president-trump-push-for-military-intervention-in-cuba/a-80242821?maca=en-rss-en-all-1573-rdf",
+        "source": "DW"
       }
     },
     {
@@ -474,32 +450,8 @@
       "count": 1,
       "story": {
         "title": "European Union and India sign 'landmark' trade deal",
-        "description": "The agreement signed between India and the EU will regulate free trade among approximately 2 billion people, accounting for about 25% of the global GDP. DW has the latest.",
+        "description": "The agreement signed between India and the EU will regulate free trade among approximately 2 billion people, accounting for about 25% of the global GDP.",
         "link": "https://www.dw.com/en/european-union-and-india-sign-landmark-trade-deal/live-80235556?maca=en-rss-en-all-1573-rdf",
-        "source": "DW"
-      }
-    },
-    {
-      "name": "Saudi Arabia",
-      "lat": 23.9,
-      "lon": 45.1,
-      "count": 1,
-      "story": {
-        "title": "Israel's new PM Eisenkot stirs hopes, reservations across the region",
-        "description": "What does Israel's newly elected government mean for the Middle East? Lebanon and Syria are weighing the prospects, while Morocco appointed its first ambassador. Saudi Arabia faces growing US pressure to normalize ties.",
-        "link": "https://www.dw.com/en/israel-s-new-pm-eisenkot-stirs-hopes-reservations-across-the-region/a-80231995?maca=en-rss-en-all-1573-rdf",
-        "source": "DW"
-      }
-    },
-    {
-      "name": "Morocco",
-      "lat": 31.79,
-      "lon": -7.09,
-      "count": 1,
-      "story": {
-        "title": "Israel's new PM Eisenkot stirs hopes, reservations across the region",
-        "description": "What does Israel's newly elected government mean for the Middle East? Lebanon and Syria are weighing the prospects, while Morocco appointed its first ambassador. Saudi Arabia faces growing US pressure to normalize ties.",
-        "link": "https://www.dw.com/en/israel-s-new-pm-eisenkot-stirs-hopes-reservations-across-the-region/a-80231995?maca=en-rss-en-all-1573-rdf",
         "source": "DW"
       }
     },
@@ -540,15 +492,63 @@
       }
     },
     {
-      "name": "Madrid",
-      "lat": 40.42,
-      "lon": -3.7,
+      "name": "Japan",
+      "lat": 36.2,
+      "lon": 138.25,
       "count": 1,
       "story": {
-        "title": "Real Madrid won't lack respect for Avila in Copa game, says Mourinho",
+        "title": "Japan, Australia drive Asia PE revival with surge in take-private deals",
         "description": "",
-        "link": "https://www.channelnewsasia.com/sport/real-madrid-wont-lack-respect-avila-in-copa-game-says-mourinho-6720916",
+        "link": "https://www.channelnewsasia.com/business/japan-australia-drive-asia-pe-revival-surge-in-take-private-deals-6721621",
         "source": "CNA"
+      }
+    },
+    {
+      "name": "Philippines",
+      "lat": 12.9,
+      "lon": 121.8,
+      "count": 1,
+      "story": {
+        "title": "Commentary: ASEAN fanfare over, Philippines’ Marcos Jr needs to deliver economic gains at home",
+        "description": "The Philippines has secured regional agreements against a backdrop of weak economic growth. Turning them into real gains requires reliable public services and sustained follow-through, says this academic.",
+        "link": "https://www.channelnewsasia.com/commentary/philippines-marcos-jr-asean-investment-fdi-6719991",
+        "source": "CNA"
+      }
+    },
+    {
+      "name": "Singapore",
+      "lat": 1.35,
+      "lon": 103.82,
+      "count": 1,
+      "story": {
+        "title": "Small workshops, big ideas: 5 emerging independent watchmakers to know",
+        "description": "From a friendship forged at watchmaking school to an engineer rethinking the mechanics of timekeeping, five talents at IAMWATCH 2026 in Singapore reveal what drives their craft.",
+        "link": "https://www.channelnewsasia.com/luxury/obsessions/independent-watchmakers-know-6716466",
+        "source": "CNA"
+      }
+    },
+    {
+      "name": "Italy",
+      "lat": 42.5,
+      "lon": 12.5,
+      "count": 1,
+      "story": {
+        "title": "Italy joins global crackdown on children's social media use",
+        "description": "",
+        "link": "https://www.channelnewsasia.com/business/italy-joins-global-crackdown-childrens-social-media-use-6721421",
+        "source": "CNA"
+      }
+    },
+    {
+      "name": "Netherlands",
+      "lat": 52.13,
+      "lon": 5.29,
+      "count": 1,
+      "story": {
+        "title": "Eurovision faces fresh scrutiny as the Netherlands withdraws over Gaza tensions",
+        "description": "Earlier this month, Eurovision announced that countries involved in armed conflict would not be considered for hosting the competition.",
+        "link": "https://www.sbs.com.au/news/article/eurovision-faces-fresh-scrutiny-netherlands-withdraws/b3mc38t5t",
+        "source": "SBS News"
       }
     }
   ]
