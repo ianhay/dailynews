@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:23:04+00:00",
+  "generated_at": "2026-12-17T03:27:12+00:00",
   "sources_ok": [
     "BBC News",
     "BBC Business",
@@ -12,6 +12,12 @@
   "sources_failed": [],
   "political": [
     {
+      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+      "description": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
+      "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
       "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
       "description": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
       "link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
@@ -21,12 +27,6 @@
       "title": "Florida couple charged after pet raccoon kills baby at nursery",
       "description": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
       "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "title": "G20 exposes rifts between Trump and allies on Russia",
-      "description": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
-      "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ],
@@ -58,24 +58,48 @@
       "source": "BBC News"
     },
     {
-      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-      "description": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
-      "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+      "title": "Interest rate vote on knife-edge ahead of decision",
+      "description": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+      "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business"
     },
     {
-      "title": "What is happening to UK prices?",
-      "description": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
-      "link": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
+      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+      "description": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+      "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business"
     }
   ],
   "places": [
     {
+      "name": "Australia",
+      "lat": -25.0,
+      "lon": 133.0,
+      "count": 16,
+      "story": {
+        "title": "Cross-country effort delivers outback community much-needed rubbish truck",
+        "description": "A network of helpers stretching thousands of kilometres across Australia delivered the remote Jigalong community a much-needed new rubbish truck.",
+        "link": "https://www.abc.net.au/news/2026-12-17/jigalong-community-in-wa-pilbara-gifted-rubbish-truck/107503220",
+        "source": "ABC News AU"
+      }
+    },
+    {
+      "name": "Ukraine",
+      "lat": 49.0,
+      "lon": 31.0,
+      "count": 10,
+      "story": {
+        "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+        "description": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+        "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
       "name": "Israel",
       "lat": 31.5,
       "lon": 34.75,
-      "count": 14,
+      "count": 9,
       "story": {
         "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
         "description": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
@@ -84,33 +108,9 @@
       }
     },
     {
-      "name": "Australia",
-      "lat": -25.0,
-      "lon": 133.0,
-      "count": 13,
-      "story": {
-        "title": "Young Aussie quick lands lucrative IPL deal",
-        "description": "Mahli Beardman scoops a handsome payday after the promising young Australian quick bowler found himself the subject of a bidding war at the Indian Premier League auction.",
-        "link": "https://www.abc.net.au/news/2026-12-17/ipl-australia-mahli-beardman-cricket-delhi-capitals/107509750",
-        "source": "ABC News AU"
-      }
-    },
-    {
-      "name": "India",
-      "lat": 21.0,
-      "lon": 78.0,
-      "count": 9,
-      "story": {
-        "title": "'Agonising wait' for families of miners trapped in India's West Bengal",
-        "description": "The BBC's South Asia correspondent Azadeh Moshiri reports from the scene as rescuers try to reach the remaining trapped miners.",
-        "link": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Ukraine",
-      "lat": 49.0,
-      "lon": 31.0,
+      "name": "Russia",
+      "lat": 61.5,
+      "lon": 90.0,
       "count": 8,
       "story": {
         "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
@@ -120,14 +120,26 @@
       }
     },
     {
-      "name": "Gaza",
-      "lat": 31.5,
-      "lon": 34.47,
+      "name": "India",
+      "lat": 21.0,
+      "lon": 78.0,
+      "count": 8,
+      "story": {
+        "title": "'Agonising wait' for families of miners trapped in India's West Bengal",
+        "description": "The BBC's South Asia correspondent Azadeh Moshiri reports from the scene as rescuers try to reach the remaining trapped miners.",
+        "link": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Iran",
+      "lat": 32.0,
+      "lon": 53.0,
       "count": 6,
       "story": {
-        "title": "Pope Leo raises concern over Gaza, West Bank in call with Israeli president",
-        "description": "The pope urged President Herzog to resume efforts at diplomatic dialogue and work towards a &#039;just and lasting peace&#039;.",
-        "link": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president?traffic_source=rss",
+        "title": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
+        "description": "Baghdad is strengthening economic ties with the US while seeking to curb the influence of Iran-backed armed groups.",
+        "link": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
@@ -144,14 +156,14 @@
       }
     },
     {
-      "name": "Russia",
-      "lat": 61.5,
-      "lon": 90.0,
+      "name": "France",
+      "lat": 46.6,
+      "lon": 2.2,
       "count": 5,
       "story": {
-        "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-        "description": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-        "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+        "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+        "description": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
+        "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -168,63 +180,39 @@
       }
     },
     {
-      "name": "France",
-      "lat": 46.6,
-      "lon": 2.2,
+      "name": "Canada",
+      "lat": 56.1,
+      "lon": -106.3,
       "count": 4,
       "story": {
-        "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-        "description": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
-        "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+        "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+        "description": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
+        "link": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
     {
-      "name": "Iran",
-      "lat": 32.0,
-      "lon": 53.0,
+      "name": "Gaza",
+      "lat": 31.5,
+      "lon": 34.47,
       "count": 4,
       "story": {
-        "title": "Pentagon approves first conscientious objector discharge of the Iran war",
-        "description": "The Center on Conscience and War says it has advised more than 200 service members since Iran war began.",
-        "link": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
+        "title": "Another miserable night in Gaza",
+        "description": "Thunder, lightning and heavy rain has swept through Gaza, making a miserable winter’s night even worse.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Cuba",
-      "lat": 21.52,
-      "lon": -77.78,
-      "count": 3,
+      "name": "Singapore",
+      "lat": 1.35,
+      "lon": 103.82,
+      "count": 4,
       "story": {
-        "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-        "description": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
-        "link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Kenya",
-      "lat": -0.02,
-      "lon": 37.9,
-      "count": 3,
-      "story": {
-        "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
-        "description": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
-        "link": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Jerusalem",
-      "lat": 31.78,
-      "lon": 35.22,
-      "count": 3,
-      "story": {
-        "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
-        "description": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
-        "link": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
+        "title": "CNA Now: A new chapter in Singapore-Canada relations, plus other news as it happens",
+        "description": "Stay on top of the day's biggest stories with CNA Now, which brings you breaking news and major developments from Singapore and around the world.",
+        "link": "https://www.channelnewsasia.com/singapore/cna-now-dec-17-live-blog-6720411",
+        "source": "CNA"
       }
     },
     {
@@ -233,46 +221,22 @@
       "lon": 105.0,
       "count": 3,
       "story": {
-        "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-        "description": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
-        "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business"
+        "title": "Young Africans hired to play video games for Chinese players",
+        "description": "Delta Force players in China pay young African gamers to play the boring bits of the game.",
+        "link": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
       }
     },
     {
-      "name": "Palestinian",
-      "lat": 31.9,
-      "lon": 35.2,
+      "name": "Adelaide",
+      "lat": -34.93,
+      "lon": 138.6,
       "count": 3,
       "story": {
-        "title": "Israel world’s second-worst jailer of journalists in 2026, CPJ says",
-        "description": "Committee to Protect Journalist says 37 journalists, all of them Palestinians, were in Israeli custody in 2026.",
-        "link": "https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Pakistan",
-      "lat": 30.4,
-      "lon": 69.3,
-      "count": 3,
-      "story": {
-        "title": "Cricket: Why IPL players are being poached by Pakistan",
-        "description": "Since its inception, the Indian Premier League (IPL) has been the preferred destination for the world's best T20 cricketers. But now the rival Pakistan Super League is luring top foreign talent away from India.",
-        "link": "https://www.dw.com/en/cricket-why-ipl-players-are-being-poached-by-pakistan/a-80239545?maca=en-rss-en-all-1573-rdf",
-        "source": "DW"
-      }
-    },
-    {
-      "name": "Brazil",
-      "lat": -14.2,
-      "lon": -51.9,
-      "count": 3,
-      "story": {
-        "title": "Thyssenkrupp imports Amazon tin to Germany amid mining pollution probe",
-        "description": "Indigenous communities in Brazil's Amazon fear their lands are being polluted by a nearby tin mine. DW found Thyssenkrupp continued importing tin from its operator even as authorities investigated suspected pollution.",
-        "link": "https://www.dw.com/en/thyssenkrupp-imports-amazon-tin-to-germany-amid-mining-pollution-probe/a-80231242?maca=en-rss-en-all-1573-rdf",
-        "source": "DW"
+        "title": "Council's complaining hampered consideration for golf course management, premier says",
+        "description": "SA Premier Peter Malinauskas has handed the operation of the redeveloped North Adelaide Golf Course to Adelaide Oval, passing over the city council due to their pushback on the project.",
+        "link": "https://www.abc.net.au/news/2026-12-17/sa-premier-blasts-adelaide-council-complaining-over-golf-course/107510026",
+        "source": "ABC News AU"
       }
     },
     {
@@ -288,15 +252,63 @@
       }
     },
     {
-      "name": "Canada",
-      "lat": 56.1,
-      "lon": -106.3,
+      "name": "Cuba",
+      "lat": 21.52,
+      "lon": -77.78,
       "count": 2,
       "story": {
-        "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
-        "description": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
-        "link": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
+        "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+        "description": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
+        "link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
+      }
+    },
+    {
+      "name": "Kenya",
+      "lat": -0.02,
+      "lon": 37.9,
+      "count": 2,
+      "story": {
+        "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
+        "description": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
+        "link": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Jerusalem",
+      "lat": 31.78,
+      "lon": 35.22,
+      "count": 2,
+      "story": {
+        "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+        "description": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
+        "link": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Venezuela",
+      "lat": 6.4,
+      "lon": -66.6,
+      "count": 2,
+      "story": {
+        "title": "Venezuelan shot by ICE sentenced to time served, faces deportation",
+        "description": "Immigration lawyer says delivery driver will likely be transferred imminently into US immigration custody.",
+        "link": "https://www.aljazeera.com/news/2026/12/17/venezuelan-shot-by-ice-sentenced-to-time-served-faces-deportation?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Pakistan",
+      "lat": 30.4,
+      "lon": 69.3,
+      "count": 2,
+      "story": {
+        "title": "Cricket: Why IPL players are being poached by Pakistan",
+        "description": "Since its inception, the Indian Premier League (IPL) has been the preferred destination for the world's best T20 cricketers. But now the rival Pakistan Super League is luring top foreign talent away from India.",
+        "link": "https://www.dw.com/en/cricket-why-ipl-players-are-being-poached-by-pakistan/a-80239545?maca=en-rss-en-all-1573-rdf",
+        "source": "DW"
       }
     },
     {
@@ -324,27 +336,51 @@
       }
     },
     {
-      "name": "Nairobi",
-      "lat": -1.29,
-      "lon": 36.82,
+      "name": "Argentina",
+      "lat": -38.4,
+      "lon": -63.6,
       "count": 1,
       "story": {
-        "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
-        "description": "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.",
-        "link": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
+        "title": "Argentina suspends 2027 primaries, boosting Milei’s re-election prospects",
+        "description": "Critics say the suspension could help Milei by shielding him from early backlash ahead of the October general election.",
+        "link": "https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects?traffic_source=rss",
+        "source": "Al Jazeera"
       }
     },
     {
-      "name": "Vietnam",
-      "lat": 14.06,
-      "lon": 108.28,
+      "name": "Baghdad",
+      "lat": 33.31,
+      "lon": 44.36,
       "count": 1,
       "story": {
-        "title": "US signs trade deals with Vietnam and India at G20",
-        "description": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
-        "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business"
+        "title": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
+        "description": "Baghdad is strengthening economic ties with the US while seeking to curb the influence of Iran-backed armed groups.",
+        "link": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Iraq",
+      "lat": 33.22,
+      "lon": 43.68,
+      "count": 1,
+      "story": {
+        "title": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
+        "description": "Baghdad is strengthening economic ties with the US while seeking to curb the influence of Iran-backed armed groups.",
+        "link": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Saudi Arabia",
+      "lat": 23.9,
+      "lon": 45.1,
+      "count": 1,
+      "story": {
+        "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
+        "description": "A Houthi attack on a power plant in southern Saudi Arabia sparks a limited outage with no casualties reported.",
+        "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
+        "source": "Al Jazeera"
       }
     },
     {
@@ -372,39 +408,39 @@
       }
     },
     {
-      "name": "Paris",
-      "lat": 48.85,
-      "lon": 2.35,
+      "name": "Palestinian",
+      "lat": 31.9,
+      "lon": 35.2,
       "count": 1,
       "story": {
-        "title": "PSG beat Mamelodi Sundowns to retain the FIFA Intercontinental Cup in Qatar",
-        "description": "Ferran Torres and Quinten Ndjantou net in Paris-Saint Germain&#039;s 2-0 win over Mamelodi Sundowns of South Africa.",
-        "link": "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar?traffic_source=rss",
+        "title": "Israel world’s second-worst jailer of journalists in 2026, CPJ says",
+        "description": "Committee to Protect Journalist says 37 journalists, all of them Palestinians, were in Israeli custody in 2026.",
+        "link": "https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "South Africa",
-      "lat": -30.6,
-      "lon": 22.9,
+      "name": "Canberra",
+      "lat": -35.28,
+      "lon": 149.13,
       "count": 1,
       "story": {
-        "title": "PSG beat Mamelodi Sundowns to retain the FIFA Intercontinental Cup in Qatar",
-        "description": "Ferran Torres and Quinten Ndjantou net in Paris-Saint Germain&#039;s 2-0 win over Mamelodi Sundowns of South Africa.",
-        "link": "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "Apartment owners in 'stand-off' with Canberra Strata liquidators over funds access",
+        "description": "The owners of Canberra apartment complexes have been blocked from accessing bank accounts after a major strata manager collapsed, leaving them unable to pay gardeners, cleaners and other subcontractors.",
+        "link": "https://www.abc.net.au/news/2026-12-17/canberra-strata-collapse-owners-unable-to-pay-contractors/107509988",
+        "source": "ABC News AU"
       }
     },
     {
-      "name": "Qatar",
-      "lat": 25.35,
-      "lon": 51.18,
+      "name": "United States",
+      "lat": 39.8,
+      "lon": -98.5,
       "count": 1,
       "story": {
-        "title": "PSG beat Mamelodi Sundowns to retain the FIFA Intercontinental Cup in Qatar",
-        "description": "Ferran Torres and Quinten Ndjantou net in Paris-Saint Germain&#039;s 2-0 win over Mamelodi Sundowns of South Africa.",
-        "link": "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "Former fighter pilot on way to US as part of extradition",
+        "description": "The family of former United States fighter pilot Daniel Duggan, who lost a court bid to avoid extradition, says he is now on his way to the US.",
+        "link": "https://www.abc.net.au/news/2026-12-17/former-fighter-pilot-daniel-duggan-us-extradition/107511556",
+        "source": "ABC News AU"
       }
     },
     {
@@ -413,34 +449,22 @@
       "lon": 144.96,
       "count": 1,
       "story": {
-        "title": "Dozens of plaques stolen from Melbourne cemetery",
-        "description": "Police say the plaques are worth about $40,000, but are \"irreplaceable\" for grieving families.",
-        "link": "https://www.abc.net.au/news/2026-12-17/vic-cemetery-theft-campbellfield-melbourne/107509704",
+        "title": "Sam Wood pleads guilty to strangling his wife",
+        "description": "The Melbourne entrepreneur has been in custody since being arrested and charged with two offences on the Sunshine Coast.",
+        "link": "https://www.abc.net.au/news/2026-12-17/sam-wood-pleads-guilty-to-strangling-and-assault/107510018",
         "source": "ABC News AU"
       }
     },
     {
-      "name": "Adelaide",
-      "lat": -34.93,
-      "lon": 138.6,
+      "name": "Brisbane",
+      "lat": -27.47,
+      "lon": 153.03,
       "count": 1,
       "story": {
-        "title": "Adelaide Oval beer backlash spills into golf course controversy",
-        "description": "By handing over the North Adelaide Golf Course to Adelaide Oval's management, along with a $103 million loan, the Malinauskas government has opened itself up to a range of new accusations – and waded into the fraught pol",
-        "link": "https://www.abc.net.au/news/2026-12-17/adelaide-oval-beer-politics-spill-into-golf-course/107507162",
+        "title": "Wrong body buried after man died in Logan Hospital",
+        "description": "The man died at Logan Hospital and was prepared for burial, but another person was put into his grave at Mt Gravatt Cemetery in Brisbane's south.",
+        "link": "https://www.abc.net.au/news/2026-12-17/qld-apology-wrong-body-buried-logan-hospital/107510974",
         "source": "ABC News AU"
-      }
-    },
-    {
-      "name": "Venezuela",
-      "lat": 6.4,
-      "lon": -66.6,
-      "count": 1,
-      "story": {
-        "title": "Could US President Trump push for military intervention in Cuba?",
-        "description": "The US has allegedly put pressure on Cuban leaders to go into exile or face military action. Is the president hoping for a repeat of what happened in Venezuela?",
-        "link": "https://www.dw.com/en/could-us-president-trump-push-for-military-intervention-in-cuba/a-80242821?maca=en-rss-en-all-1573-rdf",
-        "source": "DW"
       }
     },
     {
@@ -452,6 +476,18 @@
         "title": "European Union and India sign 'landmark' trade deal",
         "description": "The agreement signed between India and the EU will regulate free trade among approximately 2 billion people, accounting for about 25% of the global GDP.",
         "link": "https://www.dw.com/en/european-union-and-india-sign-landmark-trade-deal/live-80235556?maca=en-rss-en-all-1573-rdf",
+        "source": "DW"
+      }
+    },
+    {
+      "name": "Brazil",
+      "lat": -14.2,
+      "lon": -51.9,
+      "count": 1,
+      "story": {
+        "title": "Thyssenkrupp imports Amazon tin to Germany amid mining pollution probe",
+        "description": "Indigenous communities in Brazil's Amazon fear their lands are being polluted by a nearby tin mine. DW found Thyssenkrupp continued importing tin from its operator even as authorities investigated suspected pollution.",
+        "link": "https://www.dw.com/en/thyssenkrupp-imports-amazon-tin-to-germany-amid-mining-pollution-probe/a-80231242?maca=en-rss-en-all-1573-rdf",
         "source": "DW"
       }
     },
@@ -492,63 +528,27 @@
       }
     },
     {
-      "name": "Japan",
-      "lat": 36.2,
-      "lon": 138.25,
+      "name": "Thailand",
+      "lat": 15.87,
+      "lon": 100.99,
       "count": 1,
       "story": {
-        "title": "Japan, Australia drive Asia PE revival with surge in take-private deals",
+        "title": "Thailand approves 50% export duty on some scrap metal",
         "description": "",
-        "link": "https://www.channelnewsasia.com/business/japan-australia-drive-asia-pe-revival-surge-in-take-private-deals-6721621",
+        "link": "https://www.channelnewsasia.com/business/thailand-approves-50-export-duty-some-scrap-metal-6722011",
         "source": "CNA"
       }
     },
     {
-      "name": "Philippines",
-      "lat": 12.9,
-      "lon": 121.8,
+      "name": "Indonesia",
+      "lat": -2.5,
+      "lon": 118.0,
       "count": 1,
       "story": {
-        "title": "Commentary: ASEAN fanfare over, Philippines’ Marcos Jr needs to deliver economic gains at home",
-        "description": "The Philippines has secured regional agreements against a backdrop of weak economic growth. Turning them into real gains requires reliable public services and sustained follow-through, says this academic.",
-        "link": "https://www.channelnewsasia.com/commentary/philippines-marcos-jr-asean-investment-fdi-6719991",
+        "title": "At least 46 Indonesians joined Russian military as mercenaries; two repatriated, says foreign ministry",
+        "description": "Indonesian embassies are ready to assist citizens who leave the Russian military and seek repatriation, a senior foreign ministry official said.",
+        "link": "https://www.channelnewsasia.com/asia/indonesia-foreign-mercenaries-russia-ukraine-war-6721951",
         "source": "CNA"
-      }
-    },
-    {
-      "name": "Singapore",
-      "lat": 1.35,
-      "lon": 103.82,
-      "count": 1,
-      "story": {
-        "title": "Small workshops, big ideas: 5 emerging independent watchmakers to know",
-        "description": "From a friendship forged at watchmaking school to an engineer rethinking the mechanics of timekeeping, five talents at IAMWATCH 2026 in Singapore reveal what drives their craft.",
-        "link": "https://www.channelnewsasia.com/luxury/obsessions/independent-watchmakers-know-6716466",
-        "source": "CNA"
-      }
-    },
-    {
-      "name": "Italy",
-      "lat": 42.5,
-      "lon": 12.5,
-      "count": 1,
-      "story": {
-        "title": "Italy joins global crackdown on children's social media use",
-        "description": "",
-        "link": "https://www.channelnewsasia.com/business/italy-joins-global-crackdown-childrens-social-media-use-6721421",
-        "source": "CNA"
-      }
-    },
-    {
-      "name": "Netherlands",
-      "lat": 52.13,
-      "lon": 5.29,
-      "count": 1,
-      "story": {
-        "title": "Eurovision faces fresh scrutiny as the Netherlands withdraws over Gaza tensions",
-        "description": "Earlier this month, Eurovision announced that countries involved in armed conflict would not be considered for hosting the competition.",
-        "link": "https://www.sbs.com.au/news/article/eurovision-faces-fresh-scrutiny-netherlands-withdraws/b3mc38t5t",
-        "source": "SBS News"
       }
     }
   ]
