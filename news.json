@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T00:55:32+00:00",
+  "generated_at": "2026-12-18T06:23:59+00:00",
   "sources_ok": [
     "BBC News",
     "BBC Business",
@@ -12,7 +12,7 @@
   "sources_failed": [],
   "political": [
     {
-      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
       "description": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
       "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
@@ -32,21 +32,21 @@
   ],
   "australia": [
     {
+      "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+      "description": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
       "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
       "description": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
       "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
-      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-      "description": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
-      "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-      "description": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
-      "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+      "title": "At least 13 killed by mudslide in Peruvian Andes",
+      "description": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+      "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ],
@@ -75,7 +75,7 @@
       "name": "Australia",
       "lat": -25.0,
       "lon": 133.0,
-      "count": 13,
+      "count": 15,
       "story": {
         "title": "Former fighter pilot extradited from Australia to face charges in US",
         "description": "The Australian citizen is accused of breaking US arms-control laws by training Chinese fighter pilots.",
@@ -84,10 +84,34 @@
       }
     },
     {
+      "name": "Russia",
+      "lat": 61.5,
+      "lon": 90.0,
+      "count": 7,
+      "story": {
+        "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+        "description": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+        "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Iran",
+      "lat": 32.0,
+      "lon": 53.0,
+      "count": 7,
+      "story": {
+        "title": "Canada suggests Iran link to Toronto shootings, offers few details",
+        "description": "Spy chief says attacks bear ‘hallmarks of Iranian tradecraft’ but stops short of directly blaming Tehran.",
+        "link": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
       "name": "China",
       "lat": 35.0,
       "lon": 105.0,
-      "count": 8,
+      "count": 6,
       "story": {
         "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
         "description": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
@@ -96,26 +120,14 @@
       }
     },
     {
-      "name": "Iran",
-      "lat": 32.0,
-      "lon": 53.0,
-      "count": 8,
-      "story": {
-        "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
-        "description": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
-        "link": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Israel",
-      "lat": 31.5,
-      "lon": 34.75,
+      "name": "Ukraine",
+      "lat": 49.0,
+      "lon": 31.0,
       "count": 6,
       "story": {
-        "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-        "description": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
-        "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+        "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+        "description": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+        "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -123,7 +135,7 @@
       "name": "India",
       "lat": 21.0,
       "lon": 78.0,
-      "count": 6,
+      "count": 4,
       "story": {
         "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
         "description": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
@@ -132,39 +144,27 @@
       }
     },
     {
-      "name": "Russia",
-      "lat": 61.5,
-      "lon": 90.0,
-      "count": 5,
-      "story": {
-        "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-        "description": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-        "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Ukraine",
-      "lat": 49.0,
-      "lon": 31.0,
-      "count": 5,
-      "story": {
-        "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-        "description": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-        "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Germany",
-      "lat": 51.2,
-      "lon": 10.4,
+      "name": "Canada",
+      "lat": 56.1,
+      "lon": -106.3,
       "count": 4,
       "story": {
-        "title": "How much power does Germany's first AfD state premier have?",
-        "description": "The AfD's Ulrich Siegmund is the first far-right head of government in Germany since World War II. What powers do state premiers in Germany have, and what is beyond their authority?",
-        "link": "https://www.dw.com/en/how-much-power-does-germany-s-first-afd-state-premier-have/a-80255079?maca=en-rss-en-all-1573-rdf",
-        "source": "DW"
+        "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+        "description": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
+        "link": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Israel",
+      "lat": 31.5,
+      "lon": 34.75,
+      "count": 4,
+      "story": {
+        "title": "Israelis block roads in violent anti-government protests",
+        "description": "Israeli police used water cannons and stun grenades against anti-government protesters blocking roads in Jerusalem.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss",
+        "source": "Al Jazeera"
       }
     },
     {
@@ -173,21 +173,33 @@
       "lon": 151.21,
       "count": 4,
       "story": {
-        "title": "Exploring Sydney, from its vibrant neighbourhoods to its iconic shores",
-        "description": "Browse independent bookshops, savour inventive cuisine, discover the city’s rich Indigenous heritage and soak up spectacular harbour views before hitting the waves at Bondi Beach.",
-        "link": "https://www.channelnewsasia.com/luxury/experiences/sydney-neighbourhoods-beaches-travel-guide-6716966",
+        "title": "Woman accused of antisemitic comment on netball court pleads not guilty",
+        "description": "The Sydney woman's defence team argues she was subject to a \"public hearing on the court\" and questioned the reliability of witness statements.",
+        "link": "https://www.abc.net.au/news/2026-12-18/nsw-alleged-netball-antisemtism-court-jody-scarcella/107516300",
+        "source": "ABC News AU"
+      }
+    },
+    {
+      "name": "Singapore",
+      "lat": 1.35,
+      "lon": 103.82,
+      "count": 4,
+      "story": {
+        "title": "BTS sightings in Singapore: Where the members have been spotted (so far)",
+        "description": "From Marina Bay Sands to Lau Pa Sat, here's where members of the K-pop group have been seen while in Singapore as part of their Arirang tour.",
+        "link": "https://www.channelnewsasia.com/lifestyle/entertainment/bts-sightings-singapore-arirang-tour-6724491",
         "source": "CNA"
       }
     },
     {
-      "name": "Palestinian",
-      "lat": 31.9,
-      "lon": 35.2,
+      "name": "Gaza",
+      "lat": 31.5,
+      "lon": 34.47,
       "count": 3,
       "story": {
-        "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-        "description": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
-        "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+        "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+        "description": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+        "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -204,50 +216,50 @@
       }
     },
     {
-      "name": "Canada",
-      "lat": 56.1,
-      "lon": -106.3,
+      "name": "Peru",
+      "lat": -9.19,
+      "lon": -75.02,
       "count": 3,
       "story": {
-        "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
-        "description": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
-        "link": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
+        "title": "At least 13 killed by mudslide in Peruvian Andes",
+        "description": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+        "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
     {
-      "name": "Gaza",
-      "lat": 31.5,
-      "lon": 34.47,
+      "name": "Germany",
+      "lat": 51.2,
+      "lon": 10.4,
       "count": 3,
       "story": {
-        "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
-        "description": "Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.",
-        "link": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "How much power does Germany's first AfD state premier have?",
+        "description": "The AfD's Ulrich Siegmund is the first far-right head of government in Germany since World War II. What powers do state premiers in Germany have, and what is beyond their authority?",
+        "link": "https://www.dw.com/en/how-much-power-does-germany-s-first-afd-state-premier-have/a-80255079?maca=en-rss-en-all-1573-rdf",
+        "source": "DW"
       }
     },
     {
-      "name": "Singapore",
-      "lat": 1.35,
-      "lon": 103.82,
+      "name": "Japan",
+      "lat": 36.2,
+      "lon": 138.25,
       "count": 3,
       "story": {
-        "title": "BTS Arirang Singapore concert: K-pop royalty and ARMYs bring finesse and fun to the National Stadium",
-        "description": "BTS staged the first show of their highly anticipated Arirang concert in Singapore on Thursday (Dec 17).",
-        "link": "https://www.channelnewsasia.com/lifestyle/entertainment/bts-arirang-singapore-concert-review-6723891",
+        "title": "JPMorgan, BofA to help finance $21 billion Japan-backed US chip project",
+        "description": "",
+        "link": "https://www.channelnewsasia.com/business/jpmorgan-bofa-help-finance-21-billion-japan-backed-us-chip-project-6725021",
         "source": "CNA"
       }
     },
     {
-      "name": "Philippines",
-      "lat": 12.9,
-      "lon": 121.8,
+      "name": "Egypt",
+      "lat": 26.8,
+      "lon": 30.8,
       "count": 2,
       "story": {
-        "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-        "description": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
-        "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+        "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+        "description": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+        "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -264,75 +276,15 @@
       }
     },
     {
-      "name": "Peru",
-      "lat": -9.19,
-      "lon": -75.02,
+      "name": "Palestinian",
+      "lat": 31.9,
+      "lon": 35.2,
       "count": 2,
       "story": {
-        "title": "At least 13 killed by mudslide in Peruvian Andes",
-        "description": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
-        "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Tunis",
-      "lat": 36.81,
-      "lon": 10.18,
-      "count": 2,
-      "story": {
-        "title": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
-        "description": "Protests erupted in central Tunis over worsening living conditions and curbed freedoms under President Kais Saied.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
+        "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+        "description": "Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.",
+        "link": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
         "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Tunisia",
-      "lat": 33.89,
-      "lon": 9.54,
-      "count": 2,
-      "story": {
-        "title": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
-        "description": "Protests erupted in central Tunis over worsening living conditions and curbed freedoms under President Kais Saied.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "White House",
-      "lat": 38.9,
-      "lon": -77.03,
-      "count": 2,
-      "story": {
-        "title": "US deputy ambassador to UN departs, leaving looming leadership gap",
-        "description": "Bruce&#039;s removal comes as Mike Waltz set to become White House press secretary, leaving a US leadership vacuum at the UN.",
-        "link": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Syria",
-      "lat": 34.8,
-      "lon": 38.9,
-      "count": 2,
-      "story": {
-        "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
-        "description": "UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.",
-        "link": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Washington",
-      "lat": 38.9,
-      "lon": -77.03,
-      "count": 2,
-      "story": {
-        "title": "US Congress overrides Trump's veto of Epstein files bill",
-        "description": "The vote in the Senate completes the bipartisan Congressional rebuke of President Donald Trump, after the House voted to override his veto. The votes are a clear sign of Trump's diminished influence in Washington.",
-        "link": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-all-1573-rdf",
-        "source": "DW"
       }
     },
     {
@@ -360,15 +312,39 @@
       }
     },
     {
-      "name": "Japan",
-      "lat": 36.2,
-      "lon": 138.25,
+      "name": "Malaysia",
+      "lat": 4.21,
+      "lon": 101.98,
       "count": 2,
       "story": {
-        "title": "Japan's core consumer inflation jumps in November",
-        "description": "",
-        "link": "https://www.channelnewsasia.com/business/japans-core-consumer-inflation-jumps-in-november-6724371",
+        "title": "Anwar dismisses threat to Malaysia’s unity government, pledges to continue reforms",
+        "description": "Malaysian Prime Minister Anwar Ibrahim said his unity government will keep its parliamentary majority even if UMNO withdraws, with Sabah and Sarawak still backing his administration.",
+        "link": "https://www.channelnewsasia.com/asia/anwar-ibrahim-says-no-threat-malaysia-unity-government-6724766",
         "source": "CNA"
+      }
+    },
+    {
+      "name": "Cairo",
+      "lat": 30.04,
+      "lon": 31.24,
+      "count": 1,
+      "story": {
+        "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+        "description": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+        "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Philippines",
+      "lat": 12.9,
+      "lon": 121.8,
+      "count": 1,
+      "story": {
+        "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+        "description": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
+        "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
       }
     },
     {
@@ -432,50 +408,122 @@
       }
     },
     {
-      "name": "Egypt",
-      "lat": 26.8,
-      "lon": 30.8,
-      "count": 1,
-      "story": {
-        "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
-        "description": "Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.",
-        "link": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Saudi Arabia",
-      "lat": 23.9,
-      "lon": 45.1,
-      "count": 1,
-      "story": {
-        "title": "‘Small and fat’: Ronaldo accused of body shaming stadium steward",
-        "description": "Cristiano Ronaldo has come under fire after a viral video showed him appearing to mock a stadium steward in Saudi Arabia",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-cristiano-ronaldo-bullying-remark-steward-controversy?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Doha",
-      "lat": 25.29,
-      "lon": 51.53,
-      "count": 1,
-      "story": {
-        "title": "Qatar grant aims to ease Gaza’s fuel crisis",
-        "description": "Doha will fund 2.7 million litres of fuel for Gaza, which faces severe energy shortages impacting medical care.",
-        "link": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
       "name": "Qatar",
       "lat": 25.35,
       "lon": 51.18,
       "count": 1,
       "story": {
-        "title": "Qatar grant aims to ease Gaza’s fuel crisis",
-        "description": "Doha will fund 2.7 million litres of fuel for Gaza, which faces severe energy shortages impacting medical care.",
-        "link": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
+        "title": "How much can a stadium change in 50 years?",
+        "description": "Khalifa International Stadium, Qatar’s first international sports venue, began with 20,000-seats in the 70s.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/how-much-can-a-stadium-change-in-50-years?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Rome",
+      "lat": 41.9,
+      "lon": 12.5,
+      "count": 1,
+      "story": {
+        "title": "Europe’s far-right movements are gaining power. Can they work together?",
+        "description": "Far-right leaders gather in Rome but there are splits over Ukraine and EU budget.",
+        "link": "https://www.aljazeera.com/news/2026/12/18/europes-far-right-movements-are-gaining-power-can-they-work-together?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Jerusalem",
+      "lat": 31.78,
+      "lon": 35.22,
+      "count": 1,
+      "story": {
+        "title": "Israelis block roads in violent anti-government protests",
+        "description": "Israeli police used water cannons and stun grenades against anti-government protesters blocking roads in Jerusalem.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Havana",
+      "lat": 23.13,
+      "lon": -82.38,
+      "count": 1,
+      "story": {
+        "title": "Cuba strengthens defences as US military pressure mounts",
+        "description": "Havana says it has updated plans for possible air strikes as Cuban lawmakers warn against US military intervention.",
+        "link": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Cuba",
+      "lat": 21.52,
+      "lon": -77.78,
+      "count": 1,
+      "story": {
+        "title": "Cuba strengthens defences as US military pressure mounts",
+        "description": "Havana says it has updated plans for possible air strikes as Cuban lawmakers warn against US military intervention.",
+        "link": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Romania",
+      "lat": 45.94,
+      "lon": 24.97,
+      "count": 1,
+      "story": {
+        "title": "Romania says it foiled multiple Russian-linked sabotage attempts",
+        "description": "The Defence Ministry says targets included a key NATO airbase, drone and explosives makers, and energy sites.",
+        "link": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Tehran",
+      "lat": 35.7,
+      "lon": 51.4,
+      "count": 1,
+      "story": {
+        "title": "Canada suggests Iran link to Toronto shootings, offers few details",
+        "description": "Spy chief says attacks bear ‘hallmarks of Iranian tradecraft’ but stops short of directly blaming Tehran.",
+        "link": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Venezuela",
+      "lat": 6.4,
+      "lon": -66.6,
+      "count": 1,
+      "story": {
+        "title": "Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity",
+        "description": "The judge has yet to rule on immunity claims by Maduro and his wife, who face drug trafficking and torture charges.",
+        "link": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Tunis",
+      "lat": 36.81,
+      "lon": 10.18,
+      "count": 1,
+      "story": {
+        "title": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
+        "description": "Protests erupted in central Tunis over worsening living conditions and curbed freedoms under President Kais Saied.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Tunisia",
+      "lat": 33.89,
+      "lon": 9.54,
+      "count": 1,
+      "story": {
+        "title": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
+        "description": "Protests erupted in central Tunis over worsening living conditions and curbed freedoms under President Kais Saied.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
@@ -485,70 +533,22 @@
       "lon": 115.86,
       "count": 1,
       "story": {
-        "title": "Council winds back FOGO bins as costs soar and benefits fail to materialise",
-        "description": "A Perth council could become the first in the state to scrap its food waste recycling system, citing rising costs and a lack of promised benefits.",
-        "link": "https://www.abc.net.au/news/2026-12-18/city-of-bayswater-walks-back-fogo-bin-system/107511828",
+        "title": "Is FOGO set for the scrap heap in Perth?",
+        "description": "The future of Perth's FOGO rollout remains uncertain amid rising costs, growing council resistance and mixed signals from policy makers.",
+        "link": "https://www.abc.net.au/news/2026-12-18/perth-mandurah-fogo-bin-rollout-mixed-signals/107517412",
         "source": "ABC News AU"
       }
     },
     {
-      "name": "United States",
-      "lat": 39.8,
-      "lon": -98.5,
+      "name": "Adelaide",
+      "lat": -34.93,
+      "lon": 138.6,
       "count": 1,
       "story": {
-        "title": "US sees more departures than arrivals amid immigration crackdown",
-        "description": "For the first time in 72 years, the United States has recorded its first net migration loss. Donald Trump's immigration crackdown has seen a surge of deportations and deterred immigrants from coming to the US.",
-        "link": "https://www.dw.com/en/us-sees-more-departures-than-arrivals-amid-immigration-crackdown/a-80260027?maca=en-rss-en-all-1573-rdf",
-        "source": "DW"
-      }
-    },
-    {
-      "name": "Turkey",
-      "lat": 38.96,
-      "lon": 35.24,
-      "count": 1,
-      "story": {
-        "title": "What Trump's TRIPP trade corridor means for Russia, Turkey and Iran",
-        "description": "The expansion of the Trump Route for International Peace and Prosperity could boost Turkish and US influence, while reducing the transit leverage of Iran and Russia.",
-        "link": "https://www.dw.com/en/what-trump-s-tripp-trade-corridor-means-for-russia-turkey-and-iran/a-80254835?maca=en-rss-en-all-1573-rdf",
-        "source": "DW"
-      }
-    },
-    {
-      "name": "Kyiv",
-      "lat": 50.45,
-      "lon": 30.52,
-      "count": 1,
-      "story": {
-        "title": "Ukraine: Zelenskyy in Brussels as Trump takes 'Russia's side'",
-        "description": "Ukraine's Volodymyr Zelenskyy is in Brussels for talks with EU and NATO partners as support from the US fades and Donald Trump makes clear he is uninterested in helping Kyiv fend off Russian aggression.",
-        "link": "https://www.dw.com/en/ukraine-zelenskyy-in-brussels-as-trump-takes-russia-s-side/live-80254829?maca=en-rss-en-all-1573-rdf",
-        "source": "DW"
-      }
-    },
-    {
-      "name": "Brussels",
-      "lat": 50.85,
-      "lon": 4.35,
-      "count": 1,
-      "story": {
-        "title": "Ukraine: Zelenskyy in Brussels as Trump takes 'Russia's side'",
-        "description": "Ukraine's Volodymyr Zelenskyy is in Brussels for talks with EU and NATO partners as support from the US fades and Donald Trump makes clear he is uninterested in helping Kyiv fend off Russian aggression.",
-        "link": "https://www.dw.com/en/ukraine-zelenskyy-in-brussels-as-trump-takes-russia-s-side/live-80254829?maca=en-rss-en-all-1573-rdf",
-        "source": "DW"
-      }
-    },
-    {
-      "name": "Brisbane",
-      "lat": -27.47,
-      "lon": 153.03,
-      "count": 1,
-      "story": {
-        "title": "Olympics could cut 9 sports ahead of Brisbane 2032 — and add 9 others",
-        "description": "Nine Olympic sports — including field hockey, golf and equestrian events — could be cut as the IOC plans for Brisbane 2032. Nine new disciplines, including cricket and flag football, could replace them.",
-        "link": "https://www.dw.com/en/olympics-could-cut-9-sports-ahead-of-brisbane-2032-and-add-9-others/a-80240868?maca=en-rss-en-all-1573-rdf",
-        "source": "DW"
+        "title": "New childcare centre announced for Port Augusta",
+        "description": "Childcare operator Kool Beanz Childcare will partner with Adelaide Football Club to take over a previously closed Port Augusta centre.",
+        "link": "https://www.abc.net.au/news/2026-12-18/kool-beanz-adelaide-crows-operate-port-augusta-childcare/107511484",
+        "source": "ABC News AU"
       }
     }
   ]
