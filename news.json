@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T13:13:30+00:00",
+  "generated_at": "2026-12-18T18:18:14+00:00",
   "sources_ok": [
     "BBC News",
     "BBC Business",
@@ -12,12 +12,6 @@
   "sources_failed": [],
   "political": [
     {
-      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-      "description": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-      "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
       "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
       "description": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
       "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
@@ -28,25 +22,31 @@
       "description": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
       "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business"
+    },
+    {
+      "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+      "description": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
+      "link": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business"
     }
   ],
   "australia": [
     {
-      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-      "description": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "description": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
       "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-      "description": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-      "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
       "description": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
       "link": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
+      "description": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
+      "link": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ],
@@ -75,60 +75,60 @@
       "name": "Australia",
       "lat": -25.0,
       "lon": 133.0,
-      "count": 13,
+      "count": 14,
       "story": {
-        "title": "Kiwi tail's awkward shapes enough to heap more pain on Aussie bowlers",
-        "description": "Australia looked to be having a rare genuinely good day in Adelaide before some new but strangely familiar foes brought them to heel.",
-        "link": "https://www.abc.net.au/news/2026-12-18/duffy-smith-nz-partnership-hurts-australia-day-two-adelaide-test/107519038",
+        "title": "Severe heatwave brewing for southern Australia before Christmas",
+        "description": "Another heatwave is forecast to descend across Australia's southern states in the lead-up to Christmas.",
+        "link": "https://www.abc.net.au/news/2026-12-19/severe-heatwave-weather-brews-southern-australia-pre-xmas/107518050",
         "source": "ABC News AU"
-      }
-    },
-    {
-      "name": "Russia",
-      "lat": 61.5,
-      "lon": 90.0,
-      "count": 8,
-      "story": {
-        "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-        "description": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
-        "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
       }
     },
     {
       "name": "Ukraine",
       "lat": 49.0,
       "lon": 31.0,
-      "count": 8,
+      "count": 9,
       "story": {
-        "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-        "description": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
+        "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+        "description": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
         "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
-      }
-    },
-    {
-      "name": "India",
-      "lat": 21.0,
-      "lon": 78.0,
-      "count": 6,
-      "story": {
-        "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-        "description": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
-        "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business"
       }
     },
     {
       "name": "Israel",
       "lat": 31.5,
       "lon": 34.75,
-      "count": 6,
+      "count": 8,
       "story": {
-        "title": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
-        "description": "Raja Abu Hatab is third infant in Gaza to die from extreme cold this winter, as officials warn figure is likely to rise.",
-        "link": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss",
+        "title": "Israel returns Palestinian teenagers’ bodies after months of withholding",
+        "description": "Palestinian families in the occupied West Bank have buried two teenagers after Israel returned their bodies.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
         "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Russia",
+      "lat": 61.5,
+      "lon": 90.0,
+      "count": 7,
+      "story": {
+        "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+        "description": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+        "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Germany",
+      "lat": 51.2,
+      "lon": 10.4,
+      "count": 7,
+      "story": {
+        "title": "German states back commission to assess possible ban on far-right AfD",
+        "description": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+        "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
       }
     },
     {
@@ -137,22 +137,10 @@
       "lon": 53.0,
       "count": 6,
       "story": {
-        "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
-        "description": "A surge in tanker strikes and a US aircraft carrier kept at sea raise questions over how long the US can last.",
-        "link": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
+        "title": "Why Iran is demanding compensation from five Arab countries over Iran war",
+        "description": "Tehran has also warned it will act against any country supporting the US naval blockade of its ports.",
+        "link": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss",
         "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Germany",
-      "lat": 51.2,
-      "lon": 10.4,
-      "count": 5,
-      "story": {
-        "title": "German states back commission to assess possible AfD ban",
-        "description": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
-        "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
       }
     },
     {
@@ -168,10 +156,34 @@
       }
     },
     {
+      "name": "Gaza",
+      "lat": 31.5,
+      "lon": 34.47,
+      "count": 5,
+      "story": {
+        "title": "Jerusalem Daily: Gaza baby dies from extreme cold",
+        "description": "A 33-day-old Palestinian baby dies from extreme cold in Gaza.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Palestinian",
+      "lat": 31.9,
+      "lon": 35.2,
+      "count": 4,
+      "story": {
+        "title": "Jerusalem Daily: Gaza baby dies from extreme cold",
+        "description": "A 33-day-old Palestinian baby dies from extreme cold in Gaza.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
       "name": "Adelaide",
       "lat": -34.93,
       "lon": 138.6,
-      "count": 5,
+      "count": 4,
       "story": {
         "title": "Parklands protesters promise to return 'with a vengeance'",
         "description": "More than a thousand people opposed to the cutting down of trees in Adelaide's parklands gather on the steps of SA parliament, with the city's parklands association saying the movement is \"not going away\".",
@@ -180,63 +192,15 @@
       }
     },
     {
-      "name": "Gaza",
-      "lat": 31.5,
-      "lon": 34.47,
-      "count": 4,
-      "story": {
-        "title": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
-        "description": "Raja Abu Hatab is third infant in Gaza to die from extreme cold this winter, as officials warn figure is likely to rise.",
-        "link": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "China",
-      "lat": 35.0,
-      "lon": 105.0,
-      "count": 4,
-      "story": {
-        "title": "US Commerce chief Howard Lutnick denies criticism over Nvidia scandal",
-        "description": "In a bad-tempered Senate hearing, Howard Lutnick denied he was \"soft\" on national security and rejected calls to resign for a failure of oversight of Nvidia chip sales to China.",
-        "link": "https://www.dw.com/en/us-commerce-chief-howard-lutnick-denies-criticism-over-nvidia-scandal/a-80260301?maca=en-rss-en-all-1573-rdf",
-        "source": "DW"
-      }
-    },
-    {
-      "name": "Spain",
-      "lat": 40.46,
-      "lon": -3.7,
+      "name": "India",
+      "lat": 21.0,
+      "lon": 78.0,
       "count": 3,
       "story": {
-        "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-        "description": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
-        "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Canada",
-      "lat": 56.1,
-      "lon": -106.3,
-      "count": 3,
-      "story": {
-        "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
-        "description": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
-        "link": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Qatar",
-      "lat": 25.35,
-      "lon": 51.18,
-      "count": 3,
-      "story": {
-        "title": "Photos: Qatar marks National Day with patriotic pride and public events",
-        "description": "Thousands flock to Doha&#039;s Corniche for a vibrant parade and a day of festivities to mark Qatar’s unification.",
-        "link": "https://www.aljazeera.com/gallery/2026/12/18/photos-qatar-marks-national-day-with-patriotic-pride-and-public-events?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+        "description": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+        "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
       }
     },
     {
@@ -252,87 +216,75 @@
       }
     },
     {
-      "name": "Moscow",
-      "lat": 55.75,
-      "lon": 37.6,
+      "name": "Canada",
+      "lat": 56.1,
+      "lon": -106.3,
       "count": 2,
       "story": {
-        "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-        "description": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
-        "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+        "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+        "description": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
+        "link": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
     {
-      "name": "Philippines",
-      "lat": 12.9,
-      "lon": 121.8,
+      "name": "Italy",
+      "lat": 42.5,
+      "lon": 12.5,
       "count": 2,
       "story": {
-        "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
-        "description": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
-        "link": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Iraq",
-      "lat": 33.22,
-      "lon": 43.68,
-      "count": 2,
-      "story": {
-        "title": "Iraqi PM to visit former Kataib Hezbollah stronghold Jurf al-Sakhar",
-        "description": "Prime Minister Ali al-Zaidi has been cracking down on Kataib Hezbollah in a bid to assert Iraqi government control.",
-        "link": "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar?traffic_source=rss",
+        "title": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
+        "description": "Dinghy with 49 aboard set off from Libya before hitting rocks off the Italian island.",
+        "link": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Doha",
-      "lat": 25.29,
-      "lon": 51.53,
+      "name": "Libya",
+      "lat": 26.34,
+      "lon": 17.23,
       "count": 2,
       "story": {
-        "title": "Photos: Qatar marks National Day with patriotic pride and public events",
-        "description": "Thousands flock to Doha&#039;s Corniche for a vibrant parade and a day of festivities to mark Qatar’s unification.",
-        "link": "https://www.aljazeera.com/gallery/2026/12/18/photos-qatar-marks-national-day-with-patriotic-pride-and-public-events?traffic_source=rss",
+        "title": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
+        "description": "Dinghy with 49 aboard set off from Libya before hitting rocks off the Italian island.",
+        "link": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Washington",
-      "lat": 38.9,
-      "lon": -77.03,
+      "name": "Beirut",
+      "lat": 33.9,
+      "lon": 35.5,
       "count": 2,
       "story": {
-        "title": "Qatar continuing mediation efforts between US and Iran, prime minister says",
-        "description": "Doha has played key mediation role between Washington and Tehran in efforts to keep dialogue open and avoid escalation.",
-        "link": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says?traffic_source=rss",
+        "title": "Garbage piles up in Beirut amid Hezbollah protests",
+        "description": "Political tensions between Hezbollah and the Lebanese government have triggered a garbage crisis in Beirut.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/garbage-piles-up-in-beirut-amid-hezbollah-protests?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Syria",
-      "lat": 34.8,
-      "lon": 38.9,
+      "name": "France",
+      "lat": 46.6,
+      "lon": 2.2,
       "count": 2,
       "story": {
-        "title": "UN envoys demand accountability over Israeli killing of peacekeepers",
-        "description": "UN envoys demand accountability after an Israeli attack on a UN facility killed four Nepalese peacekeepers in Syria.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "France drops 'conjugal duty' from civil code",
+        "description": "France's parliament has passed a law to change a rule that some courts have interpreted as requiring married couples to have sex regularly.",
+        "link": "https://www.dw.com/en/france-drops-conjugal-duty-from-civil-code/a-80263733?maca=en-rss-en-all-1573-rdf",
+        "source": "DW"
       }
     },
     {
-      "name": "Serbia",
-      "lat": 44.02,
-      "lon": 21.01,
+      "name": "China",
+      "lat": 35.0,
+      "lon": 105.0,
       "count": 2,
       "story": {
-        "title": "What is the EU Civil Protection Mechanism activated for Serbia’s blast?",
-        "description": "As European experts arrive in Serbia after deadly blasts, here’s how the EU disaster relief mechanism works.",
-        "link": "https://www.aljazeera.com/news/2026/12/18/what-is-the-eu-civil-protection-mechanism-activated-for-serbias-blast?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "China warns Japan to 'stop crossing the line' on Taiwan",
+        "description": "China and Japan have been trading barbs since November 2025, when Japanese PM Sanae Takaichi warned of the dangers a Chinese attack on Taiwan would pose. A new Japan-Taiwan trade deal is set to ramp up the pressure.",
+        "link": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-all-1573-rdf",
+        "source": "DW"
       }
     },
     {
@@ -348,14 +300,26 @@
       }
     },
     {
-      "name": "Mexico",
-      "lat": 23.6,
-      "lon": -102.5,
+      "name": "Philippines",
+      "lat": 12.9,
+      "lon": 121.8,
       "count": 1,
       "story": {
-        "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
-        "description": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
-        "link": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
+        "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
+        "description": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
+        "link": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Spain",
+      "lat": 40.46,
+      "lon": -3.7,
+      "count": 1,
+      "story": {
+        "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+        "description": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
+        "link": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -384,14 +348,62 @@
       }
     },
     {
-      "name": "Beirut",
-      "lat": 33.9,
-      "lon": 35.5,
+      "name": "Jerusalem",
+      "lat": 31.78,
+      "lon": 35.22,
       "count": 1,
       "story": {
-        "title": "UN votes on terms of peacekeepers’ exit. What that means for Lebanon",
-        "description": "Beirut wants UNIFIL to stay to monitor hostilities and support aid delivery in Israel-occupied southern Lebanon.",
-        "link": "https://www.aljazeera.com/news/2026/12/18/un-votes-on-terms-of-peacekeepers-exit-what-that-means-for-lebanon?traffic_source=rss",
+        "title": "Jerusalem Daily: Gaza baby dies from extreme cold",
+        "description": "A 33-day-old Palestinian baby dies from extreme cold in Gaza.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Congo",
+      "lat": -4.04,
+      "lon": 21.76,
+      "count": 1,
+      "story": {
+        "title": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
+        "description": "Attacks on health centres and displacement hinder efforts to contain outbreak, which has killed more than 6,600 people.",
+        "link": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Pakistan",
+      "lat": 30.4,
+      "lon": 69.3,
+      "count": 1,
+      "story": {
+        "title": "IPL vs PSL: The battle for cricket’s biggest stars",
+        "description": "The Pakistan Super League is attracting major international cricket stars with lucrative deals.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/ipl-vs-psl-the-battle-for-crickets-biggest-stars?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Syria",
+      "lat": 34.8,
+      "lon": 38.9,
+      "count": 1,
+      "story": {
+        "title": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
+        "description": "Syria has pushed back on claims that the strike was a &#039;mistake&#039;, pointing to hundreds of recent Israeli incursions.",
+        "link": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Tehran",
+      "lat": 35.7,
+      "lon": 51.4,
+      "count": 1,
+      "story": {
+        "title": "Why Iran is demanding compensation from five Arab countries over Iran war",
+        "description": "Tehran has also warned it will act against any country supporting the US naval blockade of its ports.",
+        "link": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
@@ -408,27 +420,27 @@
       }
     },
     {
-      "name": "Palestinian",
-      "lat": 31.9,
-      "lon": 35.2,
+      "name": "Melbourne",
+      "lat": -37.81,
+      "lon": 144.96,
       "count": 1,
       "story": {
-        "title": "Freed captive leaves Israel, citing ‘civil war’ and ‘hatred’",
-        "description": "Rom Braslavski previously spoke of his desire to ‘hang’ Palestinian prisoners.",
-        "link": "https://www.aljazeera.com/news/2026/12/18/freed-captive-leaves-israel-citing-civil-war-and?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "Chef Shannon Bennett says fine dining is an 'easy target'",
+        "description": "The Vue de monde founder upped stumps in Melbourne to start again in Byron Bay, but the journey hasn't been without its bumps.",
+        "link": "https://www.abc.net.au/news/2026-12-19/the-interview-shannon-bennett-pressure-cooker/107515304",
+        "source": "ABC News AU"
       }
     },
     {
-      "name": "Tehran",
-      "lat": 35.7,
-      "lon": 51.4,
+      "name": "Moscow",
+      "lat": 55.75,
+      "lon": 37.6,
       "count": 1,
       "story": {
-        "title": "Qatar continuing mediation efforts between US and Iran, prime minister says",
-        "description": "Doha has played key mediation role between Washington and Tehran in efforts to keep dialogue open and avoid escalation.",
-        "link": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "Ukraine targets Crimean bridge, one week before Christmas ceasefire",
+        "description": "Crimea's Moscow-installed governor says Ukraine has attacked the Kerch Bridge, which links the Russian-annexed Crimean Peninsula to mainland Russia.",
+        "link": "https://www.abc.net.au/news/2026-12-18/ukraine-strikes-crimean-bridge-according-to-russian-officials/107519126",
+        "source": "ABC News AU"
       }
     },
     {
@@ -444,15 +456,27 @@
       }
     },
     {
-      "name": "Perth",
-      "lat": -31.95,
-      "lon": 115.86,
+      "name": "Berlin",
+      "lat": 52.52,
+      "lon": 13.4,
       "count": 1,
       "story": {
-        "title": "Is FOGO set for the scrap heap in Perth?",
-        "description": "The future of Perth's FOGO rollout remains uncertain amid rising costs, growing council resistance and mixed signals from policy makers.",
-        "link": "https://www.abc.net.au/news/2026-12-18/perth-mandurah-fogo-bin-rollout-mixed-signals/107517412",
-        "source": "ABC News AU"
+        "title": "Berlin Christmas market attack reshaped how Germany tackles terror",
+        "description": "What was the impact of the Islamist attack on Berlin's Breitscheidplatz Christmas market on December 19, 2016, and how has the security situation evolved since then?",
+        "link": "https://www.dw.com/en/berlin-christmas-market-attack-reshaped-how-germany-tackles-terror/a-80261988?maca=en-rss-en-all-1573-rdf",
+        "source": "DW"
+      }
+    },
+    {
+      "name": "Taiwan",
+      "lat": 23.7,
+      "lon": 121.0,
+      "count": 1,
+      "story": {
+        "title": "China warns Japan to 'stop crossing the line' on Taiwan",
+        "description": "China and Japan have been trading barbs since November 2025, when Japanese PM Sanae Takaichi warned of the dangers a Chinese attack on Taiwan would pose. A new Japan-Taiwan trade deal is set to ramp up the pressure.",
+        "link": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-all-1573-rdf",
+        "source": "DW"
       }
     },
     {
@@ -480,14 +504,14 @@
       }
     },
     {
-      "name": "United States",
-      "lat": 39.8,
-      "lon": -98.5,
+      "name": "Serbia",
+      "lat": 44.02,
+      "lon": 21.01,
       "count": 1,
       "story": {
-        "title": "US sees more departures than arrivals amid immigration crackdown",
-        "description": "For the first time in 72 years, the United States has recorded its first net migration loss. Donald Trump's immigration crackdown has seen a surge of deportations and deterred immigrants from coming to the US.",
-        "link": "https://www.dw.com/en/us-sees-more-departures-than-arrivals-amid-immigration-crackdown/a-80260027?maca=en-rss-en-all-1573-rdf",
+        "title": "Are Serbia and the EU turning a new page?",
+        "description": "The European Union has pledged support and financial assistance to Serbia and urged a push for reforms. Amid a power change in Belgrade, is there a genuine shift in EU-Serbia relations?",
+        "link": "https://www.dw.com/en/are-serbia-and-the-eu-turning-a-new-page/a-80261129?maca=en-rss-en-all-1573-rdf",
         "source": "DW"
       }
     },
@@ -516,38 +540,14 @@
       }
     },
     {
-      "name": "Malaysia",
-      "lat": 4.21,
-      "lon": 101.98,
+      "name": "Brazil",
+      "lat": -14.2,
+      "lon": -51.9,
       "count": 1,
       "story": {
-        "title": "AI-powering data centres deepen water stress in Asia-Pacific, says former Mongolian PM",
-        "description": "Across the region, residents in countries like India, Malaysia and Japan have raised concerns about their impact on water, wildlife and other local issues.",
-        "link": "https://www.channelnewsasia.com/asia/asia-data-centres-ai-water-concerns-shortage-6725676",
-        "source": "CNA"
-      }
-    },
-    {
-      "name": "Italy",
-      "lat": 42.5,
-      "lon": 12.5,
-      "count": 1,
-      "story": {
-        "title": "Italy's Berrettini withdraws from Australian Open",
+        "title": "Brazil's data centers face $15 billion in lost investments over tax incentive delays",
         "description": "",
-        "link": "https://www.channelnewsasia.com/sport/italys-berrettini-withdraws-australian-open-6725636",
-        "source": "CNA"
-      }
-    },
-    {
-      "name": "France",
-      "lat": 46.6,
-      "lon": 2.2,
-      "count": 1,
-      "story": {
-        "title": "El Aynaoui backs Morocco to repeat World Cup heroics on home soil",
-        "description": "Morocco became the first African and Arab nation to reach the semi-finals in Qatar and reached the quarter-finals in 2026, where they lost 2-0 to France.",
-        "link": "https://www.channelnewsasia.com/sport/el-aynaoui-morocco-world-cup-success-score-6725441",
+        "link": "https://www.channelnewsasia.com/business/brazils-data-centers-face-15-billion-in-lost-investments-over-tax-incentive-delays-6726071",
         "source": "CNA"
       }
     }
