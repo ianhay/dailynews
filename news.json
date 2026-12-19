@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:15:08+00:00",
+  "generated_at": "2026-12-19T21:36:58+00:00",
   "sources_ok": [
     "BBC News",
     "BBC Business",
@@ -12,12 +12,6 @@
   "sources_failed": [],
   "political": [
     {
-      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-      "description": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
-      "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
       "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
       "description": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
       "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
@@ -28,9 +22,21 @@
       "description": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
       "link": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business"
+    },
+    {
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+      "description": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+      "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business"
     }
   ],
   "australia": [
+    {
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "description": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+      "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
     {
       "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
       "description": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
@@ -38,15 +44,9 @@
       "source": "BBC News"
     },
     {
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "description": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-      "description": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
-      "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+      "title": "US says thousands of Somali refugees could be deported",
+      "description": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ],
@@ -75,11 +75,11 @@
       "name": "Australia",
       "lat": -25.0,
       "lon": 133.0,
-      "count": 16,
+      "count": 14,
       "story": {
-        "title": "Lab-grown duck could appear on menus but consumer appetite is uncertain",
-        "description": "Companies in several countries, including Australia, are betting on lab-grown meat. But critics say there are challenges and investment has plummeted over the past few years.",
-        "link": "https://www.abc.net.au/news/2026-12-20/why-australia-and-asia-are-pursuing-lab-grown-meat/107480304",
+        "title": "'End of an era' as suburban David Jones stores begin to empty",
+        "description": "While South Australians are still reeling from the announcement that David Jones will close its flagship Rundle Mall store, Adelaide's other two suburban stores have begun clearing out.",
+        "link": "https://www.abc.net.au/news/2026-12-20/sa-david-jones-adelaide-empty-closure/107515814",
         "source": "ABC News AU"
       }
     },
@@ -89,10 +89,22 @@
       "lon": 34.75,
       "count": 10,
       "story": {
-        "title": "Gaza family mourns mother and daughter killed in Israeli strike",
-        "description": "A 15-year-old Palestinian girl and her mother were killed in an Israeli strike on their home in Gaza.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+        "description": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+        "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Russia",
+      "lat": 61.5,
+      "lon": 90.0,
+      "count": 9,
+      "story": {
+        "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+        "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+        "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
       }
     },
     {
@@ -108,30 +120,6 @@
       }
     },
     {
-      "name": "Russia",
-      "lat": 61.5,
-      "lon": 90.0,
-      "count": 7,
-      "story": {
-        "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-        "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-        "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Iran",
-      "lat": 32.0,
-      "lon": 53.0,
-      "count": 7,
-      "story": {
-        "title": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
-        "description": "The IRGC says tankers swapping cargo at sea will be watched &#039;with greater sensitivity and seriousness&#039;.",
-        "link": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
       "name": "Germany",
       "lat": 51.2,
       "lon": 10.4,
@@ -144,14 +132,14 @@
       }
     },
     {
-      "name": "China",
-      "lat": 35.0,
-      "lon": 105.0,
+      "name": "India",
+      "lat": 21.0,
+      "lon": 78.0,
       "count": 6,
       "story": {
-        "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-        "description": "Cinemas in several Chinese cities have also pulled advance screenings.",
-        "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+        "title": "A little boy's thank you letter takes this Indian film to Oscars",
+        "description": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
+        "link": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -168,33 +156,45 @@
       }
     },
     {
-      "name": "India",
-      "lat": 21.0,
-      "lon": 78.0,
-      "count": 5,
+      "name": "Romania",
+      "lat": 45.94,
+      "lon": 24.97,
+      "count": 4,
       "story": {
-        "title": "A little boy's thank you letter takes this Indian film to Oscars",
-        "description": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
-        "link": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
+        "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+        "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+        "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
     {
-      "name": "Palestinian",
-      "lat": 31.9,
-      "lon": 35.2,
-      "count": 5,
+      "name": "China",
+      "lat": 35.0,
+      "lon": 105.0,
+      "count": 4,
       "story": {
-        "title": "Gaza family mourns mother and daughter killed in Israeli strike",
-        "description": "A 15-year-old Palestinian girl and her mother were killed in an Israeli strike on their home in Gaza.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+        "description": "Cinemas in several Chinese cities have also pulled advance screenings.",
+        "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
       }
     },
     {
       "name": "Gaza",
       "lat": 31.5,
       "lon": 34.47,
+      "count": 4,
+      "story": {
+        "title": "Jerusalem’s Latin Patriarch visits Gaza City",
+        "description": "Jerusalem’s Latin Patriarch Cardinal Pierbattista Pizzaballa visited Al-Azhar University in Gaza City.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Palestinian",
+      "lat": 31.9,
+      "lon": 35.2,
       "count": 4,
       "story": {
         "title": "Gaza family mourns mother and daughter killed in Israeli strike",
@@ -204,51 +204,39 @@
       }
     },
     {
-      "name": "Romania",
-      "lat": 45.94,
-      "lon": 24.97,
-      "count": 3,
+      "name": "Iran",
+      "lat": 32.0,
+      "lon": 53.0,
+      "count": 4,
       "story": {
-        "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-        "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-        "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Lebanon",
-      "lat": 33.85,
-      "lon": 35.86,
-      "count": 3,
-      "story": {
-        "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-        "description": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
-        "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Iraq",
-      "lat": 33.22,
-      "lon": 43.68,
-      "count": 3,
-      "story": {
-        "title": "Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US",
-        "description": "Prime Minister al-Zaidi criticised for targeting Iran-backed groups as part of disarmament campaign amid US pressure.",
-        "link": "https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss",
+        "title": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
+        "description": "The IRGC says tankers swapping cargo at sea will be watched &#039;with greater sensitivity and seriousness&#039;.",
+        "link": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Canada",
-      "lat": 56.1,
-      "lon": -106.3,
+      "name": "Nigeria",
+      "lat": 9.1,
+      "lon": 8.7,
       "count": 3,
       "story": {
-        "title": "How to prepare for a crisis when cyber attacks clear supermarket shelves",
-        "description": "As cyber attacks lead to empty supermarket shelves, does Australia need to rethink how it prepares for emergency disruptions? Experts believe national campaigns rolled out by the UK, New Zealand and Canada have value.",
-        "link": "https://www.abc.net.au/news/2026-12-20/australians-urged-to-prepare-for-cyber-attack-disruptions/107497258",
-        "source": "ABC News AU"
+        "title": "Why Nigeria’s battleground state is split ahead of January elections",
+        "description": "Kano State tends to swing one way in presidential elections, but a split has put voters on opposing sides.",
+        "link": "https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Chile",
+      "lat": -35.68,
+      "lon": -71.54,
+      "count": 2,
+      "story": {
+        "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+        "description": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+        "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
       }
     },
     {
@@ -264,74 +252,38 @@
       }
     },
     {
-      "name": "Paris",
-      "lat": 48.85,
-      "lon": 2.35,
+      "name": "Cuba",
+      "lat": 21.52,
+      "lon": -77.78,
       "count": 2,
       "story": {
-        "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
-        "description": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
-        "link": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Beijing",
-      "lat": 39.9,
-      "lon": 116.4,
-      "count": 2,
-      "story": {
-        "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-        "description": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
-        "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Japan",
-      "lat": 36.2,
-      "lon": 138.25,
-      "count": 2,
-      "story": {
-        "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-        "description": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
-        "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Nigeria",
-      "lat": 9.1,
-      "lon": 8.7,
-      "count": 2,
-      "story": {
-        "title": "Gas station explosion injures several and destroys cars in Nigeria",
-        "description": "An explosion and fire started in NIPCO gas station in Lagos on Saturday, injuring three people and damaging vehicles.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
+        "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+        "description": "Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself.",
+        "link": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Syria",
-      "lat": 34.8,
-      "lon": 38.9,
+      "name": "London",
+      "lat": 51.5,
+      "lon": -0.12,
       "count": 2,
       "story": {
-        "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
-        "description": "Nepal and Syria are demanding accountability from Israel over the killing of four Nepali peacekeepers this week.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
+        "title": "Why does London say Wallahi?",
+        "description": "Arabic has made its way into London’s everyday language. Walk down the street and you’d expect to hear wallahi.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/why-does-london-say-wallahi?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "France",
-      "lat": 46.6,
-      "lon": 2.2,
+      "name": "Jerusalem",
+      "lat": 31.78,
+      "lon": 35.22,
       "count": 2,
       "story": {
-        "title": "France deploys 70,000 police nationwide ahead of cost-of-living protests",
-        "description": "Interior Ministry bans protests in key cities following October 17 clashes and looting incidents.",
-        "link": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss",
+        "title": "Jerusalem’s Latin Patriarch visits Gaza City",
+        "description": "Jerusalem’s Latin Patriarch Cardinal Pierbattista Pizzaballa visited Al-Azhar University in Gaza City.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
@@ -341,34 +293,34 @@
       "lon": 22.9,
       "count": 2,
       "story": {
-        "title": "Jansen’s IPL exit left Punjab Kings ‘in the lurch’, says coach Ponting",
-        "description": "South Africa&#039;s Jansen announced his decision to quit the IPL late last month despite being retained by Punjab.",
-        "link": "https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Adelaide",
-      "lat": -34.93,
-      "lon": 138.6,
-      "count": 2,
-      "story": {
-        "title": "Quick hits: Terrific Trav's heartfelt message and Inglis's agonising end",
-        "description": "Travis Head sends a special message after another Adelaide Oval masterclass and Josh Inglis drops to his haunches after a heartbreaking end to a fantastic knock. Here are the quick hits from day three of the second Test.",
-        "link": "https://www.abc.net.au/news/2026-12-19/australia-new-zealand-quick-hits-adelaide-oval-second-test-day-3/107519834",
+        "title": "Joe Root surpasses Ricky Ponting with another Test century in South Africa",
+        "description": "With his 42nd Test century, England captain Joe Root moves one ahead of Australian great Ricky Ponting for third on the all-time list.",
+        "link": "https://www.abc.net.au/news/2026-12-20/joe-root-century-south-africa-england-test-series/107520942",
         "source": "ABC News AU"
       }
     },
     {
-      "name": "Perth",
-      "lat": -31.95,
-      "lon": 115.86,
+      "name": "Canada",
+      "lat": 56.1,
+      "lon": -106.3,
       "count": 2,
       "story": {
-        "title": "Police extradite alleged Top End gun trafficker",
-        "description": "The 43-year-old man arrived on a flight from Perth to Darwin on Saturday afternoon, where he was frogmarched off the plane.",
-        "link": "https://www.abc.net.au/news/2026-12-19/police-extradite-43-year-old-man-perth-darwin-firearms-offences/107519978",
+        "title": "Preparing for emergencies when a cyber attack can clear a supermarket shelf",
+        "description": "As cyber attacks lead to empty supermarket shelves, does Australia need to rethink how it prepares for emergency disruptions? Experts believe national campaigns rolled out by the UK, New Zealand and Canada have value.",
+        "link": "https://www.abc.net.au/news/2026-12-20/australians-urged-to-prepare-for-cyber-attack-disruptions/107497258",
         "source": "ABC News AU"
+      }
+    },
+    {
+      "name": "Bangladesh",
+      "lat": 23.68,
+      "lon": 90.36,
+      "count": 2,
+      "story": {
+        "title": "Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina",
+        "description": "The clashes between security forces and supporters of ousted Prime Minister Sheikh Hasina also injured more than 50 people, as protesters blocked highways, demanding her return from exile in India.",
+        "link": "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf",
+        "source": "DW"
       }
     },
     {
@@ -380,6 +332,18 @@
         "title": "Germany news: Berlin marks 10 years since Christmas market attack",
         "description": "Germany is honoring the victims of a terror attack on Christmas revelers 10 years ago. Chancellor Friedrich Merz says it \"left deep wounds.\" DW has more.",
         "link": "https://www.dw.com/en/germany-news-berlin-marks-10-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-all-1573-rdf",
+        "source": "DW"
+      }
+    },
+    {
+      "name": "Serbia",
+      "lat": 44.02,
+      "lon": 21.01,
+      "count": 2,
+      "story": {
+        "title": "Are Serbia and the EU turning a new page?",
+        "description": "The European Union has pledged support and financial assistance to Serbia and urged a push for reforms. Amid a power change in Belgrade, is there a genuine shift in EU-Serbia relations?",
+        "link": "https://www.dw.com/en/are-serbia-and-the-eu-turning-a-new-page/a-80261129?maca=en-rss-en-all-1573-rdf",
         "source": "DW"
       }
     },
@@ -396,26 +360,14 @@
       }
     },
     {
-      "name": "Tokyo",
-      "lat": 35.68,
-      "lon": 139.77,
+      "name": "Paris",
+      "lat": 48.85,
+      "lon": 2.35,
       "count": 1,
       "story": {
-        "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-        "description": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
-        "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Chile",
-      "lat": -35.68,
-      "lon": -71.54,
-      "count": 1,
-      "story": {
-        "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-        "description": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
-        "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+        "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+        "description": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
+        "link": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -444,6 +396,18 @@
       }
     },
     {
+      "name": "Japan",
+      "lat": 36.2,
+      "lon": 138.25,
+      "count": 1,
+      "story": {
+        "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+        "description": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+        "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      }
+    },
+    {
       "name": "Ireland",
       "lat": 53.14,
       "lon": -7.69,
@@ -453,6 +417,42 @@
         "description": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
         "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business"
+      }
+    },
+    {
+      "name": "Havana",
+      "lat": 23.13,
+      "lon": -82.38,
+      "count": 1,
+      "story": {
+        "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+        "description": "Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself.",
+        "link": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Spain",
+      "lat": 40.46,
+      "lon": -3.7,
+      "count": 1,
+      "story": {
+        "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
+        "description": "Renfe hasn&#039;t confirmed how many customers have been affected but has asked website users to take precautions.",
+        "link": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Saudi Arabia",
+      "lat": 23.9,
+      "lon": 45.1,
+      "count": 1,
+      "story": {
+        "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+        "description": "Houthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies.",
+        "link": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+        "source": "Al Jazeera"
       }
     },
     {
@@ -468,75 +468,51 @@
       }
     },
     {
-      "name": "London",
-      "lat": 51.5,
-      "lon": -0.12,
+      "name": "Lebanon",
+      "lat": 33.85,
+      "lon": 35.86,
       "count": 1,
       "story": {
-        "title": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
-        "description": "Protesters gathered at Israel’s London embassy to protest Israel&#039;s amended death penalty law.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
+        "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+        "description": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory.",
+        "link": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Jerusalem",
-      "lat": 31.78,
-      "lon": 35.22,
+      "name": "Syria",
+      "lat": 34.8,
+      "lon": 38.9,
       "count": 1,
       "story": {
-        "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
-        "description": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
+        "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
+        "description": "Nepal and Syria are demanding accountability from Israel over the killing of four Nepali peacekeepers this week.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Tel Aviv",
-      "lat": 32.08,
-      "lon": 34.78,
+      "name": "Adelaide",
+      "lat": -34.93,
+      "lon": 138.6,
       "count": 1,
       "story": {
-        "title": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
-        "description": "Nepal&#039;s FM, on a trip to Damascus and Tel Aviv, says those responsible for the deaths of four Nepalis must face justice.",
-        "link": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "'End of an era' as suburban David Jones stores begin to empty",
+        "description": "While South Australians are still reeling from the announcement that David Jones will close its flagship Rundle Mall store, Adelaide's other two suburban stores have begun clearing out.",
+        "link": "https://www.abc.net.au/news/2026-12-20/sa-david-jones-adelaide-empty-closure/107515814",
+        "source": "ABC News AU"
       }
     },
     {
-      "name": "Damascus",
-      "lat": 33.5,
-      "lon": 36.3,
+      "name": "Brisbane",
+      "lat": -27.47,
+      "lon": 153.03,
       "count": 1,
       "story": {
-        "title": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
-        "description": "Nepal&#039;s FM, on a trip to Damascus and Tel Aviv, says those responsible for the deaths of four Nepalis must face justice.",
-        "link": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Brazil",
-      "lat": -14.2,
-      "lon": -51.9,
-      "count": 1,
-      "story": {
-        "title": "Mourinho rules out Endrick exit from Real Madrid amid game time concerns",
-        "description": "Earlier this week, Brazil international Endrick said he wanted to leave Real because of a lack of ​playing time.",
-        "link": "https://www.aljazeera.com/sports/2026/12/19/endrick-real-madrid-transfer-january-jose-mourinho-la-liga-football?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Madrid",
-      "lat": 40.42,
-      "lon": -3.7,
-      "count": 1,
-      "story": {
-        "title": "Mourinho rules out Endrick exit from Real Madrid amid game time concerns",
-        "description": "Earlier this week, Brazil international Endrick said he wanted to leave Real because of a lack of ​playing time.",
-        "link": "https://www.aljazeera.com/sports/2026/12/19/endrick-real-madrid-transfer-january-jose-mourinho-la-liga-football?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "Three-week closure of Brisbane's iconic Story Bridge 'short-sighted'",
+        "description": "The three-week closure of Brisbane's Story Bridge has been labelled \"short-sighted\" by a local business owner, while others have raised concerns about having to pay tolls.",
+        "link": "https://www.abc.net.au/news/2026-12-20/brisbane-story-bridge-three-week-closure/107508978",
+        "source": "ABC News AU"
       }
     },
     {
@@ -545,10 +521,34 @@
       "lon": 174.0,
       "count": 1,
       "story": {
-        "title": "How to prepare for a crisis when cyber attacks clear supermarket shelves",
+        "title": "Preparing for emergencies when a cyber attack can clear a supermarket shelf",
         "description": "As cyber attacks lead to empty supermarket shelves, does Australia need to rethink how it prepares for emergency disruptions? Experts believe national campaigns rolled out by the UK, New Zealand and Canada have value.",
         "link": "https://www.abc.net.au/news/2026-12-20/australians-urged-to-prepare-for-cyber-attack-disruptions/107497258",
         "source": "ABC News AU"
+      }
+    },
+    {
+      "name": "Santiago",
+      "lat": -33.45,
+      "lon": -70.67,
+      "count": 1,
+      "story": {
+        "title": "Chile suspends Anglo American copper mine after pollution spill",
+        "description": "Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago, prompting regulatory charges and a criminal investigation.",
+        "link": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
+        "source": "DW"
+      }
+    },
+    {
+      "name": "France",
+      "lat": 46.6,
+      "lon": 2.2,
+      "count": 1,
+      "story": {
+        "title": "France: Hundreds arrested in cost-of-living protests before Christmas",
+        "description": "Some 70,000 officers were deployed across France due to fears of a repeat of the violence and looting seen during cost-of-living protests in October.",
+        "link": "https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
+        "source": "DW"
       }
     }
   ]
