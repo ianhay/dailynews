@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T11:58:29+00:00",
+  "generated_at": "2026-12-20T17:11:19+00:00",
   "sources_ok": [
     "BBC News",
     "BBC Business",
@@ -32,21 +32,21 @@
   ],
   "australia": [
     {
-      "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+      "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
       "description": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
       "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+      "description": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
+      "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "title": "Vance calls out hecklers as he's booed at conservative conference",
       "description": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
       "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-      "description": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
-      "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ],
@@ -75,7 +75,7 @@
       "name": "Australia",
       "lat": -25.0,
       "lon": 133.0,
-      "count": 20,
+      "count": 15,
       "story": {
         "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
         "description": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
@@ -84,24 +84,24 @@
       }
     },
     {
-      "name": "India",
-      "lat": 21.0,
-      "lon": 78.0,
-      "count": 8,
+      "name": "Ukraine",
+      "lat": 49.0,
+      "lon": 31.0,
+      "count": 9,
       "story": {
-        "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-        "description": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
-        "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business"
+        "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+        "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+        "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
       }
     },
     {
       "name": "Israel",
       "lat": 31.5,
       "lon": 34.75,
-      "count": 6,
+      "count": 9,
       "story": {
-        "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+        "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
         "description": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
         "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
@@ -111,7 +111,7 @@
       "name": "Russia",
       "lat": 61.5,
       "lon": 90.0,
-      "count": 6,
+      "count": 9,
       "story": {
         "title": "Serbia seeks international help to investigate factory explosion",
         "description": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
@@ -123,7 +123,7 @@
       "name": "Iran",
       "lat": 32.0,
       "lon": 53.0,
-      "count": 6,
+      "count": 9,
       "story": {
         "title": "Iran bans sale of GTA 6 over violence and nudity",
         "description": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
@@ -132,15 +132,15 @@
       }
     },
     {
-      "name": "Ukraine",
-      "lat": 49.0,
-      "lon": 31.0,
-      "count": 6,
+      "name": "India",
+      "lat": 21.0,
+      "lon": 78.0,
+      "count": 7,
       "story": {
-        "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-        "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-        "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
+        "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+        "description": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+        "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
       }
     },
     {
@@ -150,33 +150,57 @@
       "count": 6,
       "story": {
         "title": "Germany news: Magdeburg marks 2 years since Christmas market attack",
-        "description": "This weekend, Germany is honoring the victims of terror attacks on two Christmas markets: ten years ago in Berlin and two years ago in Magdeburg. DW has more.",
+        "description": "This weekend, Germany is honoring the victims of terror attacks on two Christmas markets: 10 years ago in Berlin and two years ago in Magdeburg. DW has more.",
         "link": "https://www.dw.com/en/germany-news-magdeburg-marks-2-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-all-1573-rdf",
         "source": "DW"
+      }
+    },
+    {
+      "name": "Beirut",
+      "lat": 33.9,
+      "lon": 35.5,
+      "count": 5,
+      "story": {
+        "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+        "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+        "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Gaza",
+      "lat": 31.5,
+      "lon": 34.47,
+      "count": 5,
+      "story": {
+        "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+        "description": "Israeli tanks have advanced into the city of Deir el-Balah and targeted Palestinians.",
+        "link": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Lebanon",
+      "lat": 33.85,
+      "lon": 35.86,
+      "count": 4,
+      "story": {
+        "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
+        "description": "Hezbollah Secretary-General Naim Qassem strikes defiant tone in address as 75,000 supporters flood central Beirut.",
+        "link": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
+        "source": "Al Jazeera"
       }
     },
     {
       "name": "Sydney",
       "lat": -33.87,
       "lon": 151.21,
-      "count": 5,
+      "count": 4,
       "story": {
-        "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-        "description": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
-        "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "China",
-      "lat": 35.0,
-      "lon": 105.0,
-      "count": 5,
-      "story": {
-        "title": "India news: Army divers join rescue efforts at coal mine",
-        "description": "Authorities have little hope of finding survivors at the Chinakuri coal mine in West Bengal, which collapsed after a huge blast last week. DW has more.",
-        "link": "https://www.dw.com/en/india-news-army-divers-join-rescue-efforts-at-coal-mine/live-80265506?maca=en-rss-en-all-1573-rdf",
-        "source": "DW"
+        "title": "Boy, 4, critical after consuming hazardous substance in Sydney's south",
+        "description": "Police and paramedics were called to a home in Miranda, in Sydney's south, this afternoon due to concerns for the child's welfare.",
+        "link": "https://www.abc.net.au/news/2026-12-20/sydney-boy-critical-consumes-hazardous-substance-miranda/107521990",
+        "source": "ABC News AU"
       }
     },
     {
@@ -185,7 +209,7 @@
       "lon": 34.78,
       "count": 3,
       "story": {
-        "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+        "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
         "description": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
         "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
@@ -204,6 +228,18 @@
       }
     },
     {
+      "name": "South Africa",
+      "lat": -30.6,
+      "lon": 22.9,
+      "count": 3,
+      "story": {
+        "title": "England beat South Africa by 218 runs in first Test to take 1-0 series lead",
+        "description": "Gus Atkinson takes ⁠⁠4-51 as ⁠⁠England claim a convincing 218-run win over South Africa ⁠⁠on day four of ​the first Test.",
+        "link": "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
       "name": "Adelaide",
       "lat": -34.93,
       "lon": 138.6,
@@ -213,6 +249,18 @@
         "description": "As the injuries piled up Australia showed plenty of fight during a day in the Adelaide dirt, but New Zealand is fully deserving of its place in the ascendancy.",
         "link": "https://www.abc.net.au/news/2026-12-20/australia-new-zealand-second-test-day-four-analysis/107521882",
         "source": "ABC News AU"
+      }
+    },
+    {
+      "name": "China",
+      "lat": 35.0,
+      "lon": 105.0,
+      "count": 3,
+      "story": {
+        "title": "India news: Army divers join rescue efforts at coal mine",
+        "description": "Authorities have little hope of finding survivors at the Chinakuri coal mine in West Bengal, which collapsed after a huge blast last week. DW has more.",
+        "link": "https://www.dw.com/en/india-news-army-divers-join-rescue-efforts-at-coal-mine/live-80265506?maca=en-rss-en-all-1573-rdf",
+        "source": "DW"
       }
     },
     {
@@ -240,51 +288,15 @@
       }
     },
     {
-      "name": "Chile",
-      "lat": -35.68,
-      "lon": -71.54,
+      "name": "Ireland",
+      "lat": 53.14,
+      "lon": -7.69,
       "count": 2,
       "story": {
-        "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-        "description": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-        "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Lebanon",
-      "lat": 33.85,
-      "lon": 35.86,
-      "count": 2,
-      "story": {
-        "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
-        "description": "Supporters gather in Riad al-Solh Square before a televised address by Hezbollah Secretary-General Naim Qassem.",
-        "link": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "New Zealand",
-      "lat": -41.0,
-      "lon": 174.0,
-      "count": 2,
-      "story": {
-        "title": "New Zealand eye drought-breaking victory in second Test against Australia",
-        "description": "Australia would need to complete a record chase of 351 in the fourth innings to snatch an improbable win.",
-        "link": "https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Pakistan",
-      "lat": 30.4,
-      "lon": 69.3,
-      "count": 2,
-      "story": {
-        "title": "Pakistan and India summon diplomats over border incident",
-        "description": "Islamabad rejects New Delhi’s claims of cross-border infiltration, claims Indian forces fired on an unarmed civilian.",
-        "link": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+        "description": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
+        "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
       }
     },
     {
@@ -293,9 +305,33 @@
       "lon": 35.2,
       "count": 2,
       "story": {
-        "title": "In Sheikh Jarrah, the Palestinians’ uphill battle to stay is never over",
-        "description": "Five years after a global campaign stalled evictions in East Jerusalem neighbourhood, the state and settlers are back.",
-        "link": "https://www.aljazeera.com/news/2026/12/20/in-sheikh-jarrah-the-palestinians-uphill-battle-to-stay-is-never-over?traffic_source=rss",
+        "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+        "description": "Israeli tanks have advanced into the city of Deir el-Balah and targeted Palestinians.",
+        "link": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Bangladesh",
+      "lat": 23.68,
+      "lon": 90.36,
+      "count": 2,
+      "story": {
+        "title": "Rohingya ‘held for ransom’ on uninhabited Thai island",
+        "description": "Over 100 people from Bangladesh, Myanmar, and ethnic Rohingya, have been found on an uninhabited island in Thailand.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/rohingya-held-for-ransom-on-uninhabited-thai-island?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Sudan",
+      "lat": 12.86,
+      "lon": 30.22,
+      "count": 2,
+      "story": {
+        "title": "Drone attack in Sudan kills 13 civilians, rights group says",
+        "description": "Emergency Lawyers blames Sudan’s army for deadly drone attack on displacement camp football field in Nyala.",
+        "link": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
@@ -312,51 +348,27 @@
       }
     },
     {
+      "name": "Pakistan",
+      "lat": 30.4,
+      "lon": 69.3,
+      "count": 2,
+      "story": {
+        "title": "Companies exploit lack of labor rights for remote workers in Pakistan",
+        "description": "International companies use IT staff in Pakistan to keep labor costs low. It helps that many of these workers can be fired without notice and with no legal recourse.",
+        "link": "https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-all-1573-rdf",
+        "source": "DW"
+      }
+    },
+    {
       "name": "Berlin",
       "lat": 52.52,
       "lon": 13.4,
       "count": 2,
       "story": {
         "title": "Germany news: Magdeburg marks 2 years since Christmas market attack",
-        "description": "This weekend, Germany is honoring the victims of terror attacks on two Christmas markets: ten years ago in Berlin and two years ago in Magdeburg. DW has more.",
+        "description": "This weekend, Germany is honoring the victims of terror attacks on two Christmas markets: 10 years ago in Berlin and two years ago in Magdeburg. DW has more.",
         "link": "https://www.dw.com/en/germany-news-magdeburg-marks-2-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-all-1573-rdf",
         "source": "DW"
-      }
-    },
-    {
-      "name": "Singapore",
-      "lat": 1.35,
-      "lon": 103.82,
-      "count": 2,
-      "story": {
-        "title": "IKEA Singapore customer data exposed in breach involving third-party vendor Yotpo",
-        "description": "The breach involving IKEA Singapore comes after other Singapore retailers, including fashion brand Beyond The Vines and department store Robinsons, reported data breaches involving the same third-party service provider.",
-        "link": "https://www.channelnewsasia.com/singapore/ikea-singapore-customer-data-exposed-data-breach-yotpo-6727826",
-        "source": "CNA"
-      }
-    },
-    {
-      "name": "Canada",
-      "lat": 56.1,
-      "lon": -106.3,
-      "count": 2,
-      "story": {
-        "title": "Canada's Alberta province says cyberattack on government systems may affect 350,000 people",
-        "description": "Compromised information includes names, dates of birth, addresses and social insurance numbers.",
-        "link": "https://www.channelnewsasia.com/world/canada-alberta-cyberattack-may-affect-350000-people-6727821",
-        "source": "CNA"
-      }
-    },
-    {
-      "name": "Kyiv",
-      "lat": 50.45,
-      "lon": 30.52,
-      "count": 1,
-      "story": {
-        "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-        "description": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
-        "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
       }
     },
     {
@@ -396,123 +408,123 @@
       }
     },
     {
-      "name": "Ireland",
-      "lat": 53.14,
-      "lon": -7.69,
+      "name": "Seoul",
+      "lat": 37.57,
+      "lon": 126.98,
       "count": 1,
       "story": {
-        "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-        "description": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
-        "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business"
-      }
-    },
-    {
-      "name": "New Delhi",
-      "lat": 28.6,
-      "lon": 77.2,
-      "count": 1,
-      "story": {
-        "title": "Pakistan and India summon diplomats over border incident",
-        "description": "Islamabad rejects New Delhi’s claims of cross-border infiltration, claims Indian forces fired on an unarmed civilian.",
-        "link": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss",
+        "title": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
+        "description": "US and South Korea face heightened tensions over trade deficits and military cost disagreements.",
+        "link": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Islamabad",
-      "lat": 33.7,
-      "lon": 73.06,
+      "name": "South Korea",
+      "lat": 36.5,
+      "lon": 127.9,
       "count": 1,
       "story": {
-        "title": "Pakistan and India summon diplomats over border incident",
-        "description": "Islamabad rejects New Delhi’s claims of cross-border infiltration, claims Indian forces fired on an unarmed civilian.",
-        "link": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss",
+        "title": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
+        "description": "US and South Korea face heightened tensions over trade deficits and military cost disagreements.",
+        "link": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "United States",
-      "lat": 39.8,
-      "lon": -98.5,
+      "name": "Colombia",
+      "lat": 4.57,
+      "lon": -74.3,
       "count": 1,
       "story": {
-        "title": "Huge storm threatening Christmas travel on US East Coast: What to know",
-        "description": "Severe weather is sweeping across the United States, increasing the risk of travel disruptions over the holiday period.",
-        "link": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss",
+        "title": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination",
+        "description": "In its waning days, Republican-controlled Senate lets more than 100 Trump nominations sail through.",
+        "link": "https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Jerusalem",
-      "lat": 31.78,
-      "lon": 35.22,
+      "name": "Cuba",
+      "lat": 21.52,
+      "lon": -77.78,
       "count": 1,
       "story": {
-        "title": "In Sheikh Jarrah, the Palestinians’ uphill battle to stay is never over",
-        "description": "Five years after a global campaign stalled evictions in East Jerusalem neighbourhood, the state and settlers are back.",
-        "link": "https://www.aljazeera.com/news/2026/12/20/in-sheikh-jarrah-the-palestinians-uphill-battle-to-stay-is-never-over?traffic_source=rss",
+        "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
+        "description": "Cuban President Diaz-Canel says invaders will face ‘hell on earth’ as reports of potential US military action circulate.",
+        "link": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "United Kingdom",
-      "lat": 54.0,
-      "lon": -2.0,
+      "name": "Thailand",
+      "lat": 15.87,
+      "lon": 100.99,
       "count": 1,
       "story": {
-        "title": "British universities can no longer take international students for granted",
-        "description": "The United Kingdom can no longer rely solely on its historical reputation to attract international students.",
-        "link": "https://www.aljazeera.com/opinions/2026/12/20/british-universities-can-no-longer-take-international-students-for-granted?traffic_source=rss",
+        "title": "Rohingya ‘held for ransom’ on uninhabited Thai island",
+        "description": "Over 100 people from Bangladesh, Myanmar, and ethnic Rohingya, have been found on an uninhabited island in Thailand.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/rohingya-held-for-ransom-on-uninhabited-thai-island?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Congo",
-      "lat": -4.04,
-      "lon": 21.76,
+      "name": "Myanmar",
+      "lat": 21.9,
+      "lon": 95.96,
       "count": 1,
       "story": {
-        "title": "Africa is not poor, but much of its wealth goes uncounted",
-        "description": "The global rush for Congo’s minerals risks overlooking the need to pay artisanal miners fairly.",
-        "link": "https://www.aljazeera.com/opinions/2026/12/20/africa-is-not-poor-but-much-of-its-wealth-goes-uncounted?traffic_source=rss",
+        "title": "Rohingya ‘held for ransom’ on uninhabited Thai island",
+        "description": "Over 100 people from Bangladesh, Myanmar, and ethnic Rohingya, have been found on an uninhabited island in Thailand.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/rohingya-held-for-ransom-on-uninhabited-thai-island?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Mexico",
-      "lat": 23.6,
-      "lon": -102.5,
+      "name": "Tehran",
+      "lat": 35.7,
+      "lon": 51.4,
       "count": 1,
       "story": {
-        "title": "Mexico’s Zapatistas join march for the country’s disappeared",
-        "description": "More than 1,500 members of the EZLN marched with families of the disappeared demanding more action and accountability.",
-        "link": "https://www.aljazeera.com/news/2026/12/20/mexicos-zapatistas-join-march-for-the-countrys-disappeared?traffic_source=rss",
+        "title": "Explosion near Tehran kills two in suspected assassination",
+        "description": "Iran&#039;s judiciary orders an inquiry into the blast that killed &#039;senior expert&#039; and his driver.",
+        "link": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Ecuador",
-      "lat": -1.83,
-      "lon": -78.18,
+      "name": "White House",
+      "lat": 38.9,
+      "lon": -77.03,
       "count": 1,
       "story": {
-        "title": "Heavy rain triggers powerful mudslide in Ecuador",
-        "description": "Rescue workers are trying to find survivors after torrents of heavy rain swept away streets and homes in Ecuador.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/heavy-rain-triggers-powerful-mudslide-in-ecuador?traffic_source=rss",
+        "title": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
+        "description": "The move could affect more than 4,400 Somalis who entered the country as refugees, according to the White House.",
+        "link": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Brazil",
-      "lat": -14.2,
-      "lon": -51.9,
+      "name": "Algeria",
+      "lat": 28.03,
+      "lon": 1.66,
       "count": 1,
       "story": {
-        "title": "Thief robs Brazilian reporter live on air",
-        "description": "A motorcyclist snatched Brazilian reporter Bruna Carvalho’s phone during a live broadcast in Rio de Janeiro.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/thief-robs-brazilian-reporter-live-on-air?traffic_source=rss",
+        "title": "Algerian goalkeeper praised for helping collapsed opponent",
+        "description": "Algerian goalkeeper praised for helping collapsed opponent",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/algerian-goalkeeper-praised-for-helping-collapsed-opponent?traffic_source=rss",
         "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "New Zealand",
+      "lat": -41.0,
+      "lon": 174.0,
+      "count": 1,
+      "story": {
+        "title": "Black Caps deservedly in the box seat against injury-ravaged Australia",
+        "description": "As the injuries piled up Australia showed plenty of fight during a day in the Adelaide dirt, but New Zealand is fully deserving of its place in the ascendancy.",
+        "link": "https://www.abc.net.au/news/2026-12-20/australia-new-zealand-second-test-day-four-analysis/107521882",
+        "source": "ABC News AU"
       }
     },
     {
@@ -536,18 +548,6 @@
         "title": "Chile suspends Anglo American copper mine after pollution spill",
         "description": "Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago, prompting regulatory charges and a criminal investigation.",
         "link": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
-        "source": "DW"
-      }
-    },
-    {
-      "name": "Bangladesh",
-      "lat": 23.68,
-      "lon": 90.36,
-      "count": 1,
-      "story": {
-        "title": "Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina",
-        "description": "The clashes between security forces and supporters of ousted Prime Minister Sheikh Hasina also injured more than 50 people, as protesters blocked highways, demanding her return from exile in India.",
-        "link": "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf",
         "source": "DW"
       }
     }
