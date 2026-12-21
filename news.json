@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T06:06:12+00:00",
+  "generated_at": "2026-12-21T15:59:44+00:00",
   "sources_ok": [
     "BBC News",
     "BBC Business",
@@ -12,45 +12,51 @@
   "sources_failed": [],
   "political": [
     {
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "description": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
       "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
       "description": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
       "link": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
-      "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
-      "description": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
-      "link": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
-      "description": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would that Canada is a reliable partner.",
-      "link": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
+      "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+      "description": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
+      "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business"
     }
   ],
   "australia": [
     {
-      "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+      "title": "Many at Stanford want to know why a  student charged with rape returned to class",
       "description": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
       "link": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
-      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
-      "description": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
-      "link": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "description": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
-      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-      "description": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
-      "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+      "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
+      "description": "It is the third road accident resulting in multiple casualties in the UAE in six weeks.",
+      "link": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ],
   "economy": [
+    {
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "description": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
     {
       "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
       "description": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
@@ -61,12 +67,6 @@
       "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
       "description": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
       "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business"
-    },
-    {
-      "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
-      "description": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
-      "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business"
     }
   ],
@@ -84,10 +84,22 @@
       }
     },
     {
+      "name": "Ukraine",
+      "lat": 49.0,
+      "lon": 31.0,
+      "count": 8,
+      "story": {
+        "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+        "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+        "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
       "name": "Iran",
       "lat": 32.0,
       "lon": 53.0,
-      "count": 9,
+      "count": 8,
       "story": {
         "title": "Iran bans sale of GTA 6 over violence and nudity",
         "description": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
@@ -96,38 +108,50 @@
       }
     },
     {
-      "name": "Ukraine",
-      "lat": 49.0,
-      "lon": 31.0,
-      "count": 7,
-      "story": {
-        "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-        "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-        "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Beirut",
-      "lat": 33.9,
-      "lon": 35.5,
-      "count": 5,
-      "story": {
-        "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-        "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-        "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
       "name": "India",
       "lat": 21.0,
       "lon": 78.0,
-      "count": 5,
+      "count": 7,
       "story": {
         "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
         "description": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
         "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Russia",
+      "lat": 61.5,
+      "lon": 90.0,
+      "count": 7,
+      "story": {
+        "title": "Russia rejects links to Serbia blast as EU investigators launch probe",
+        "description": "US intelligence has suggested Moscow was behind the deadly explosions at the factory in Baric.",
+        "link": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "China",
+      "lat": 35.0,
+      "lon": 105.0,
+      "count": 5,
+      "story": {
+        "title": "China vows measures against US laws to restrict AI chip exports",
+        "description": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+        "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Serbia",
+      "lat": 44.02,
+      "lon": 21.01,
+      "count": 5,
+      "story": {
+        "title": "European investigators to help Serbia establish cause of deadly explosion",
+        "description": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+        "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -137,21 +161,9 @@
       "lon": 151.21,
       "count": 5,
       "story": {
-        "title": "Corruption watchdog investigates Sydney council over alleged fraud",
-        "description": "The public inquiry set for February next year will look at whether some council employees partially or dishonestly exercised their official functions in awarding council contracts.",
-        "link": "https://www.abc.net.au/news/2026-12-21/nsw-icac-inquiry-alleged-fraud-at-canterbury-bankstown-council/107524314",
-        "source": "ABC News AU"
-      }
-    },
-    {
-      "name": "Russia",
-      "lat": 61.5,
-      "lon": 90.0,
-      "count": 5,
-      "story": {
-        "title": "Russia behind Serbia's deadly factory blasts, US intelligence finds",
-        "description": "A US intelligence assessment points to Russia’s military intelligence service as being behind last week’s deadly explosions at a Serbian explosives plant that killed 17 and injured 1,700.",
-        "link": "https://www.abc.net.au/news/2026-12-21/us-intelligence-finds-russia-behind-serbia-factory-explosions/107523336",
+        "title": "Swans players Heeney and Warner move towards defamation claim",
+        "description": "Sydney Swans stars Isaac Heeney and Chad Warner have taken the first step towards a defamation claim over the Pullman Hotel saga.",
+        "link": "https://www.abc.net.au/news/2026-12-21/sydney-swans-players-heeney-warner-move-towards-defamation-claim/107525888",
         "source": "ABC News AU"
       }
     },
@@ -161,17 +173,101 @@
       "lon": 10.4,
       "count": 5,
       "story": {
-        "title": "Germany news: Magdeburg marks 2 years since Christmas market attack",
-        "description": "This weekend, Germany is honoring the victims of terror attacks on two Christmas markets: 10 years ago in Berlin and two years ago in Magdeburg.",
-        "link": "https://www.dw.com/en/germany-news-magdeburg-marks-2-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-all-1573-rdf",
+        "title": "Germany women's handball is on a run but lack vital league structures",
+        "description": "Germany lost the Euro final to France, but celebrated despite the disappointment. Reaching the final twice in twelve months is historic, and yet the sport faces many structural challenges in Germany.",
+        "link": "https://www.dw.com/en/germany-women-s-handball-is-on-a-run-but-lack-vital-league-structures/a-80270441?maca=en-rss-en-all-1573-rdf",
         "source": "DW"
+      }
+    },
+    {
+      "name": "Pakistan",
+      "lat": 30.4,
+      "lon": 69.3,
+      "count": 4,
+      "story": {
+        "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+        "description": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+        "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Beirut",
+      "lat": 33.9,
+      "lon": 35.5,
+      "count": 3,
+      "story": {
+        "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+        "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+        "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Moscow",
+      "lat": 55.75,
+      "lon": 37.6,
+      "count": 3,
+      "story": {
+        "title": "Russia rejects links to Serbia blast as EU investigators launch probe",
+        "description": "US intelligence has suggested Moscow was behind the deadly explosions at the factory in Baric.",
+        "link": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Lebanon",
+      "lat": 33.85,
+      "lon": 35.86,
+      "count": 3,
+      "story": {
+        "title": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
+        "description": "The government orders an investigation into the death of a protester as Hezbollah talks down fears of sectarian strife.",
+        "link": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Egypt",
+      "lat": 26.8,
+      "lon": 30.8,
+      "count": 3,
+      "story": {
+        "title": "Egypt’s iconic singer Mohamed Mounir dies aged 72",
+        "description": "Egypt Culture Ministry says &#039;the passing of an artist of Mohamed Mounir&#039;s stature represents a great loss to the arts.&#039;",
+        "link": "https://www.aljazeera.com/news/2026/12/21/egypts-iconic-singer-mohamed-mounir-dies-aged-72?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Adelaide",
+      "lat": -34.93,
+      "lon": 138.6,
+      "count": 3,
+      "story": {
+        "title": "New Zealand's Adelaide Test triumph just reward for indomitable spirit",
+        "description": "Before this day, New Zealand had never won a Test in Adelaide. Never again will they do something so special with such an unlikely combination of personnel.",
+        "link": "https://www.abc.net.au/news/2026-12-21/australia-new-zealand-second-test-day-five-analysis/107525532",
+        "source": "ABC News AU"
+      }
+    },
+    {
+      "name": "Japan",
+      "lat": 36.2,
+      "lon": 138.25,
+      "count": 2,
+      "story": {
+        "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
+        "description": "The \"big three\" of Japanese comics and animation lead announcements at the fan convention.",
+        "link": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
       }
     },
     {
       "name": "Malaysia",
       "lat": 4.21,
       "lon": 101.98,
-      "count": 4,
+      "count": 2,
       "story": {
         "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
         "description": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
@@ -183,7 +279,7 @@
       "name": "Canada",
       "lat": 56.1,
       "lon": -106.3,
-      "count": 4,
+      "count": 2,
       "story": {
         "title": "'Dunesday' helps smash US box office record with $465m weekend",
         "description": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
@@ -192,134 +288,14 @@
       }
     },
     {
-      "name": "China",
-      "lat": 35.0,
-      "lon": 105.0,
-      "count": 4,
-      "story": {
-        "title": "India news: Army divers join rescue efforts at coal mine",
-        "description": "Authorities have little hope of finding survivors at the Chinakuri coal mine in West Bengal, which collapsed after a huge blast last week.",
-        "link": "https://www.dw.com/en/india-news-army-divers-join-rescue-efforts-at-coal-mine/live-80265506?maca=en-rss-en-all-1573-rdf",
-        "source": "DW"
-      }
-    },
-    {
       "name": "Israel",
       "lat": 31.5,
       "lon": 34.75,
-      "count": 3,
-      "story": {
-        "title": "Israel suspected in Iranian scientist assassination",
-        "description": "Iranian officials are investigating what they call the ‘targeted assassination’ of two people outside Tehran.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Lebanon",
-      "lat": 33.85,
-      "lon": 35.86,
-      "count": 3,
-      "story": {
-        "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
-        "description": "Lebanese Prime Minister Nawaf Salam called for national unity after shots were fired at Hezbollah supporters in Beirut.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Serbia",
-      "lat": 44.02,
-      "lon": 21.01,
-      "count": 3,
-      "story": {
-        "title": "Russia behind Serbia's deadly factory blasts, US intelligence finds",
-        "description": "A US intelligence assessment points to Russia’s military intelligence service as being behind last week’s deadly explosions at a Serbian explosives plant that killed 17 and injured 1,700.",
-        "link": "https://www.abc.net.au/news/2026-12-21/us-intelligence-finds-russia-behind-serbia-factory-explosions/107523336",
-        "source": "ABC News AU"
-      }
-    },
-    {
-      "name": "South Korea",
-      "lat": 36.5,
-      "lon": 127.9,
-      "count": 3,
-      "story": {
-        "title": "South Korea says it held no talks with US on troop withdrawal or cuts",
-        "description": "Seoul says there have been no talks between defence officials on withdrawing US troops, despite Trump raising the possibility last week.",
-        "link": "https://www.channelnewsasia.com/east-asia/south-korea-says-no-talks-us-troop-withdrawal-cuts-6728721",
-        "source": "CNA"
-      }
-    },
-    {
-      "name": "Singapore",
-      "lat": 1.35,
-      "lon": 103.82,
-      "count": 3,
-      "story": {
-        "title": "Malaysia considers single official phone number or prefix for government agencies",
-        "description": "The proposed system, modelled on those used in countries including Singapore, aims to help the public distinguish genuine calls from those made by scammers impersonating government officials.",
-        "link": "https://www.channelnewsasia.com/asia/malaysia-single-government-official-phone-number-prefix-scams-6728786",
-        "source": "CNA"
-      }
-    },
-    {
-      "name": "Pakistan",
-      "lat": 30.4,
-      "lon": 69.3,
       "count": 2,
       "story": {
-        "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-        "description": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
-        "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Tel Aviv",
-      "lat": 32.08,
-      "lon": 34.78,
-      "count": 2,
-      "story": {
-        "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
-        "description": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
-        "link": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Japan",
-      "lat": 36.2,
-      "lon": 138.25,
-      "count": 2,
-      "story": {
-        "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-        "description": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
-        "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business"
-      }
-    },
-    {
-      "name": "Chile",
-      "lat": -35.68,
-      "lon": -71.54,
-      "count": 2,
-      "story": {
-        "title": "Copper mine in Chile still spilling contaminated water into river",
-        "description": "Mine operator, UK-based Anglo American, blames the spill on increased water flow from snowmelt in the Andes.",
-        "link": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Syria",
-      "lat": 34.8,
-      "lon": 38.9,
-      "count": 2,
-      "story": {
-        "title": "Students narrowly escape university fire in Hama, Syria",
-        "description": "Videos show the chaos as students escaped a fire at a university housing complex in Hama, Syria.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
+        "title": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida",
+        "description": "Observers label Eisenkot&#039;s visit a photo op, but the stakes are high amid falling US support for Israel.",
+        "link": "https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
@@ -329,34 +305,94 @@
       "lon": 34.47,
       "count": 2,
       "story": {
-        "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
-        "description": "Jerusalem&#039;s Latin Patriarch Cardinal Pizzaballa led Gaza&#039;s pre-Christmas Mass.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+        "title": "French FM enters Gaza, calls on Israel to lift blockade",
+        "description": "Jean-Noel Barrot demands more aid, diplomacy, transparency as Israeli military continues hostilities.",
+        "link": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Berlin",
-      "lat": 52.52,
-      "lon": 13.4,
+      "name": "France",
+      "lat": 46.6,
+      "lon": 2.2,
       "count": 2,
       "story": {
-        "title": "Germany news: Magdeburg marks 2 years since Christmas market attack",
-        "description": "This weekend, Germany is honoring the victims of terror attacks on two Christmas markets: 10 years ago in Berlin and two years ago in Magdeburg.",
-        "link": "https://www.dw.com/en/germany-news-magdeburg-marks-2-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-all-1573-rdf",
+        "title": "France’s Macron to visit peacekeepers as tension rises in Lebanon",
+        "description": "President&#039;s visit with UN force comes as tensions simmer between Lebanese government and Hezbollah.",
+        "link": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Bangladesh",
+      "lat": 23.68,
+      "lon": 90.36,
+      "count": 2,
+      "story": {
+        "title": "Thai authorities rescue 240 people, probe suspected trafficking network",
+        "description": "Police find migrants, including Bangladeshis and members of Rohingya community, held in detention camps on Thai islands.",
+        "link": "https://www.aljazeera.com/news/2026/12/21/thai-authorities-rescue-240-people-from-suspected-trafficking-network?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "New Zealand",
+      "lat": -41.0,
+      "lon": 174.0,
+      "count": 2,
+      "story": {
+        "title": "New Zealand end 15-year wait for Test win over Australia in dramatic style",
+        "description": "New Zealand end 15 years of trans-Tasman torment to beat ⁠an injury-hit Australia by 77 runs in ⁠a thrilling Test.",
+        "link": "https://www.aljazeera.com/sports/2026/12/21/new-zealand-australia-second-test-adelaide-fisher-ravindra-rae-cricket?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Melbourne",
+      "lat": -37.81,
+      "lon": 144.96,
+      "count": 2,
+      "story": {
+        "title": "Grant confirms Storm exit after signing with Titans",
+        "description": "After much speculation, Harry Grant announces he will leave the Melbourne Storm to return to his home state of Queensland.",
+        "link": "https://www.abc.net.au/news/2026-12-21/nrl-harry-grant-melbourne-storm-gold-coast-titans/107525608",
+        "source": "ABC News AU"
+      }
+    },
+    {
+      "name": "Myanmar",
+      "lat": 21.9,
+      "lon": 95.96,
+      "count": 2,
+      "story": {
+        "title": "Over 120 migrants found on Thai island in human trafficking probe",
+        "description": "Groups of migrants from Bangladesh and Myanmar were found on islands in southern Thailand. The police had earlier discovered a suspected makeshift detention camp after two men escaped from it.",
+        "link": "https://www.dw.com/en/over-120-migrants-found-on-thai-island-in-human-trafficking-probe/a-80269129?maca=en-rss-en-all-1573-rdf",
         "source": "DW"
       }
     },
     {
-      "name": "Seoul",
-      "lat": 37.57,
-      "lon": 126.98,
+      "name": "Portugal",
+      "lat": 39.4,
+      "lon": -8.22,
       "count": 2,
       "story": {
-        "title": "South Korea says it held no talks with US on troop withdrawal or cuts",
-        "description": "Seoul says there have been no talks between defence officials on withdrawing US troops, despite Trump raising the possibility last week.",
-        "link": "https://www.channelnewsasia.com/east-asia/south-korea-says-no-talks-us-troop-withdrawal-cuts-6728721",
+        "title": "Former Portugal manager Martinez named US coach",
+        "description": "",
+        "link": "https://www.channelnewsasia.com/sport/former-portugal-manager-martinez-named-us-coach-6730106",
         "source": "CNA"
+      }
+    },
+    {
+      "name": "Ecuador",
+      "lat": -1.83,
+      "lon": -78.18,
+      "count": 1,
+      "story": {
+        "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+        "description": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.",
+        "link": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
       }
     },
     {
@@ -384,26 +420,14 @@
       }
     },
     {
-      "name": "Jordan",
-      "lat": 30.59,
-      "lon": 36.24,
+      "name": "Congo",
+      "lat": -4.04,
+      "lon": 21.76,
       "count": 1,
       "story": {
-        "title": "Jordan executes three men over deadly church shooting",
-        "description": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
-        "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Paris",
-      "lat": 48.85,
-      "lon": 2.35,
-      "count": 1,
-      "story": {
-        "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
-        "description": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
-        "link": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
+        "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
+        "description": "Army spokesman Brigadier General Gaspard Baratuza accused the rebels of making threats against Burundi.",
+        "link": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -420,123 +444,99 @@
       }
     },
     {
-      "name": "Ecuador",
-      "lat": -1.83,
-      "lon": -78.18,
+      "name": "Sudan",
+      "lat": 12.86,
+      "lon": 30.22,
       "count": 1,
       "story": {
-        "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
-        "description": "Torrential rains in San Vicente leave one person missing and homes buried under mud, rocks and debris.",
-        "link": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
+        "title": "Sudan drone attack kills more than 40 civilians, says MSF",
+        "description": "Sudan drone attack kills more than 40 civilians, says MSF",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Tehran",
-      "lat": 35.7,
-      "lon": 51.4,
+      "name": "Pyongyang",
+      "lat": 39.03,
+      "lon": 125.75,
       "count": 1,
       "story": {
-        "title": "Israel suspected in Iranian scientist assassination",
-        "description": "Iranian officials are investigating what they call the ‘targeted assassination’ of two people outside Tehran.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
+        "title": "North Korea’s growing nuclear and missile arsenal, visualised",
+        "description": "Pyongyang has carried out six nuclear tests, has an estimated 60 warheads and has missiles that can reach the US.",
+        "link": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Iraq",
-      "lat": 33.22,
-      "lon": 43.68,
+      "name": "North Korea",
+      "lat": 40.3,
+      "lon": 127.5,
       "count": 1,
       "story": {
-        "title": "Iraq, Kurdish authorities reach border deal amid tensions",
-        "description": "Iraqi, Kurdish authorities to establish a joint command to coordinate security operations along international borders.",
-        "link": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss",
+        "title": "North Korea’s growing nuclear and missile arsenal, visualised",
+        "description": "Pyongyang has carried out six nuclear tests, has an estimated 60 warheads and has missiles that can reach the US.",
+        "link": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Portugal",
-      "lat": 39.4,
-      "lon": -8.22,
+      "name": "Madrid",
+      "lat": 40.42,
+      "lon": -3.7,
       "count": 1,
       "story": {
-        "title": "The giant winter waves of Nazare, Portugal are back",
-        "description": "Surfers from all over the world are battling massive waves off Portugal’s Nazare coast that could swell to 20 metres.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/the-giant-winter-waves-of-nazare-portugal-are-back?traffic_source=rss",
+        "title": "Real Madrid down Deportivo 3-0 as Mbappe scores twice, Atletico win",
+        "description": "Jose Mourinho&#039;s second-placed side moved to 43 points after overcoming a defiant Deportivo, who sit 13th on 19.",
+        "link": "https://www.aljazeera.com/sports/2026/12/21/real-madrid-down-deportivo-3-0-as-mbappe-scores-twice-atletico-win?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Libya",
-      "lat": 26.34,
-      "lon": 17.23,
+      "name": "Perth",
+      "lat": -31.95,
+      "lon": 115.86,
       "count": 1,
       "story": {
-        "title": "Cyberattack targets Libya’s government websites, disrupts services",
-        "description": "Technical teams are investigating the cyberattack on Libya&#039;s servers as its origins and full impact remain unclear.",
-        "link": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Nigeria",
-      "lat": 9.1,
-      "lon": 8.7,
-      "count": 1,
-      "story": {
-        "title": "Why Mahamid Arabs are fleeing Niger for Nigeria",
-        "description": "Families sheltering in northeastern Nigeria say they were forced to abandon their homes and livelihoods.",
-        "link": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Brazil",
-      "lat": -14.2,
-      "lon": -51.9,
-      "count": 1,
-      "story": {
-        "title": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
-        "description": "Re-elected Brazilian president appoints three other cabinet members, all of whom are current ministers.",
-        "link": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Jerusalem",
-      "lat": 31.78,
-      "lon": 35.22,
-      "count": 1,
-      "story": {
-        "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
-        "description": "Jerusalem&#039;s Latin Patriarch Cardinal Pizzaballa led Gaza&#039;s pre-Christmas Mass.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Taiwan",
-      "lat": 23.7,
-      "lon": 121.0,
-      "count": 1,
-      "story": {
-        "title": "Taiwanese lychees could extend summer harvest",
-        "description": "Growers say the lychees are easier to open and can extend the season for the fruit.",
-        "link": "https://www.abc.net.au/news/2026-12-21/taiwanese-lychees-could-extend-harvest-season/107506658",
+        "title": "AI to scan CCTV footage for weapons and violence at Perth beach",
+        "description": "Police welcome the trial of an artificial intelligence-based video analytics platform as a major step in keeping people safe, as fears are raised of Big Brother-style surveillance.",
+        "link": "https://www.abc.net.au/news/2026-12-21/wa-police-hail-trial-of-ai-surveillance-system-scarborough/107525208",
         "source": "ABC News AU"
       }
     },
     {
-      "name": "Melbourne",
-      "lat": -37.81,
-      "lon": 144.96,
+      "name": "Indonesia",
+      "lat": -2.5,
+      "lon": 118.0,
       "count": 1,
       "story": {
-        "title": "Woman fatally stabbed in Melbourne's west",
-        "description": "Homicide detectives are investigating a fatal stabbing of a woman on a street in St Albans last night.",
-        "link": "https://www.abc.net.au/news/2026-12-21/woman-fatally-stabbed-in-st-albans-melbournes-west/107523230",
-        "source": "ABC News AU"
+        "title": "Why Asia continues to struggle with deadly mining accidents",
+        "description": "From India and Pakistan to Indonesia, being a miner often means putting your life on the line. DW looks into safety and oversight issues contributing to the human cost of resource extraction.",
+        "link": "https://www.dw.com/en/why-asia-continues-to-struggle-with-deadly-mining-accidents/a-80270270?maca=en-rss-en-all-1573-rdf",
+        "source": "DW"
+      }
+    },
+    {
+      "name": "Thailand",
+      "lat": 15.87,
+      "lon": 100.99,
+      "count": 1,
+      "story": {
+        "title": "Over 120 migrants found on Thai island in human trafficking probe",
+        "description": "Groups of migrants from Bangladesh and Myanmar were found on islands in southern Thailand. The police had earlier discovered a suspected makeshift detention camp after two men escaped from it.",
+        "link": "https://www.dw.com/en/over-120-migrants-found-on-thai-island-in-human-trafficking-probe/a-80269129?maca=en-rss-en-all-1573-rdf",
+        "source": "DW"
+      }
+    },
+    {
+      "name": "United States",
+      "lat": 39.8,
+      "lon": -98.5,
+      "count": 1,
+      "story": {
+        "title": "Frankie Valli, lead singer of the Four Seasons, dies at 92",
+        "description": "Frankie Valli was the lead vocalist for the Four Seasons, one of the most popular pop bands of the 1960s and '70s in the United States.",
+        "link": "https://www.dw.com/en/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92/a-80268729?maca=en-rss-en-all-1573-rdf",
+        "source": "DW"
       }
     },
     {
