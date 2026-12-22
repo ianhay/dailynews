@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T18:09:40+00:00",
+  "generated_at": "2026-12-22T23:28:05+00:00",
   "sources_ok": [
     "BBC News",
     "BBC Business",
@@ -18,7 +18,7 @@
       "source": "BBC News"
     },
     {
-      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
       "description": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
       "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
@@ -32,6 +32,12 @@
   ],
   "australia": [
     {
+      "title": "What we know about Ukraine's new ballistic missile",
+      "description": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+      "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
       "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
       "description": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
       "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
@@ -41,12 +47,6 @@
       "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
       "description": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
       "link": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "title": "Houthis and Yemen government trade blame after strike kills 17",
-      "description": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
-      "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ],
@@ -75,11 +75,11 @@
       "name": "Australia",
       "lat": -25.0,
       "lon": 133.0,
-      "count": 16,
+      "count": 11,
       "story": {
-        "title": "Australians risk disease and death due to cooling costs in extreme heat",
-        "description": "Heatwaves could cause disease and death this summer as rising electricity costs pressure Australians to ration their air conditioning use, experts warn.",
-        "link": "https://www.abc.net.au/news/2026-12-23/heatwave-electricity-price-summer-health/107512098",
+        "title": "Queensland reclaims mango crown from NT for first time in decade",
+        "description": "The Northern Territory has long been Australia's largest producer of mangoes. But this year, it has lost the crown to the state with the Big Mango.",
+        "link": "https://www.abc.net.au/news/2026-12-23/queensland-reclaims-mango-crown-producing-more-fruit-than-nt/107529068",
         "source": "ABC News AU"
       }
     },
@@ -87,9 +87,9 @@
       "name": "Israel",
       "lat": 31.5,
       "lon": 34.75,
-      "count": 12,
+      "count": 10,
       "story": {
-        "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+        "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
         "description": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
         "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
@@ -99,47 +99,23 @@
       "name": "Iran",
       "lat": 32.0,
       "lon": 53.0,
-      "count": 11,
+      "count": 9,
       "story": {
-        "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+        "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
         "description": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
         "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
     {
-      "name": "India",
-      "lat": 21.0,
-      "lon": 78.0,
-      "count": 7,
-      "story": {
-        "title": "India bans foreigners from joining anti-government protests",
-        "description": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
-        "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Gaza",
-      "lat": 31.5,
-      "lon": 34.47,
-      "count": 7,
-      "story": {
-        "title": "Israeli attacks kill five Palestinians across Gaza",
-        "description": "Israeli fire and air strikes have killed five Palestinians, including two women, and wounded 18 others in Gaza.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
       "name": "Russia",
       "lat": 61.5,
       "lon": 90.0,
-      "count": 5,
+      "count": 8,
       "story": {
-        "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-        "description": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-        "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+        "title": "What we know about Ukraine's new ballistic missile",
+        "description": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+        "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -147,11 +123,23 @@
       "name": "Ukraine",
       "lat": 49.0,
       "lon": 31.0,
+      "count": 8,
+      "story": {
+        "title": "What we know about Ukraine's new ballistic missile",
+        "description": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+        "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "White House",
+      "lat": 38.9,
+      "lon": -77.03,
       "count": 5,
       "story": {
-        "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-        "description": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-        "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+        "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+        "description": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+        "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -159,7 +147,7 @@
       "name": "China",
       "lat": 35.0,
       "lon": 105.0,
-      "count": 5,
+      "count": 4,
       "story": {
         "title": "China and EU criticise US move to restrict AI chip exports",
         "description": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
@@ -168,27 +156,27 @@
       }
     },
     {
-      "name": "Iraq",
-      "lat": 33.22,
-      "lon": 43.68,
+      "name": "Spain",
+      "lat": 40.46,
+      "lon": -3.7,
       "count": 4,
       "story": {
-        "title": "Iran blames US for deadly drone strike in Iraq",
-        "description": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
-        "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+        "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+        "description": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
+        "link": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
     {
-      "name": "Sydney",
-      "lat": -33.87,
-      "lon": 151.21,
+      "name": "Beirut",
+      "lat": 33.9,
+      "lon": 35.5,
       "count": 4,
       "story": {
-        "title": "Renegades's Fraser-McGurk hits 32-ball century to break BBL record",
-        "description": "The opener blasted his way to the fastest century in the competition's history, scoring his ton off 32 balls against the Sydney Sixers.",
-        "link": "https://www.abc.net.au/news/2026-12-22/bbl-record-breaking-century-renegades-sixers-fraser-mcgurk/107530158",
-        "source": "ABC News AU"
+        "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
+        "description": "Thirty people, including a former prime minister, have already been summoned to appear before a judge.",
+        "link": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
       }
     },
     {
@@ -197,29 +185,77 @@
       "lon": 10.4,
       "count": 4,
       "story": {
-        "title": "Germany: Two arrested over plot to attack weapons factory",
-        "description": "Two suspects have been detained due to suspicions they were planning an arson attack on an arms plant in southern Germany. Police said both are Latvian nationals.",
-        "link": "https://www.dw.com/en/germany-two-arrested-over-plot-to-attack-weapons-factory/a-80275113?maca=en-rss-en-all-1573-rdf",
-        "source": "DW"
+        "title": "More than 70 quarantined in Swiss border city after measles outbreak",
+        "description": "More than 350 people across Switzerland, France and Germany traced after three cases were identified in Basel last week.",
+        "link": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
+        "source": "Al Jazeera"
       }
     },
     {
-      "name": "Serbia",
-      "lat": 44.02,
-      "lon": 21.01,
+      "name": "Gaza",
+      "lat": 31.5,
+      "lon": 34.47,
+      "count": 4,
+      "story": {
+        "title": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
+        "description": "UN boosts 2027 request to $4.6bn for the occupied West Bank and Gaza as Israeli restrictions drive up aid costs.",
+        "link": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "France",
+      "lat": 46.6,
+      "lon": 2.2,
       "count": 3,
       "story": {
-        "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-        "description": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-        "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
+        "title": "More than 70 quarantined in Swiss border city after measles outbreak",
+        "description": "More than 350 people across Switzerland, France and Germany traced after three cases were identified in Basel last week.",
+        "link": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Washington",
+      "lat": 38.9,
+      "lon": -77.03,
+      "count": 3,
+      "story": {
+        "title": "Live: Israel’s Eisenkot meets Trump, marking first foreign trip as PM",
+        "description": "Eisenkot will meet Trump at his Florida home, bypassing the White House and Washington in first visit to the US.",
+        "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Lebanon",
+      "lat": 33.85,
+      "lon": 35.86,
+      "count": 3,
+      "story": {
+        "title": "France’s Macron proposes new multinational force in Lebanon",
+        "description": "Macron calls for Israeli withdrawal from southern Lebanon, pledges support for Beirut as end of UN peacekeeping mission lo",
+        "link": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Sydney",
+      "lat": -33.87,
+      "lon": 151.21,
+      "count": 3,
+      "story": {
+        "title": "'Second chance at life': Sydney woman speaks publicly after surviving shark attack",
+        "description": "Leah Stewart, 34, says she has been grateful for the support she has received while she focuses on her recovery.",
+        "link": "https://www.sbs.com.au/news/article/sydney-woman-leah-stewart-speaks-publicly-after-surviving-shark-attack-at-coogee/jkhc0zbaj",
+        "source": "SBS News"
       }
     },
     {
       "name": "Beijing",
       "lat": 39.9,
       "lon": 116.4,
-      "count": 3,
+      "count": 2,
       "story": {
         "title": "China and EU criticise US move to restrict AI chip exports",
         "description": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
@@ -228,45 +264,9 @@
       }
     },
     {
-      "name": "Canada",
-      "lat": 56.1,
-      "lon": -106.3,
-      "count": 3,
-      "story": {
-        "title": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
-        "description": "While many Africans are seeking to leave, some of those with roots on the continent are going in the other direction.",
-        "link": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Palestinian",
-      "lat": 31.9,
-      "lon": 35.2,
-      "count": 3,
-      "story": {
-        "title": "‘I’m a Nazi’: Israeli students call Palestinian prisoners ‘animals’",
-        "description": "Students shout down a teacher who argued Palestinian detainees have basic rights and should be protected from abuse.",
-        "link": "https://www.aljazeera.com/news/2026/12/22/im-a-nazi-israeli-students-call-palestinian-prisoners-animals?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Melbourne",
-      "lat": -37.81,
-      "lon": 144.96,
-      "count": 3,
-      "story": {
-        "title": "Man charged with murder over Melbourne shopping strip stabbing",
-        "description": "A 44-year-old man was arrested on Sunday and has remained under police guard, with police alleging he stabbed Maidstone woman Angela Cima after an argument.",
-        "link": "https://www.abc.net.au/news/2026-12-22/victoria-st-albans-stabbing-angela-cima/107529760",
-        "source": "ABC News AU"
-      }
-    },
-    {
-      "name": "Kremlin",
-      "lat": 55.75,
-      "lon": 37.62,
+      "name": "Serbia",
+      "lat": 44.02,
+      "lon": 21.01,
       "count": 2,
       "story": {
         "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
@@ -276,14 +276,26 @@
       }
     },
     {
-      "name": "Spain",
-      "lat": 40.46,
-      "lon": -3.7,
+      "name": "Iraq",
+      "lat": 33.22,
+      "lon": 43.68,
       "count": 2,
       "story": {
-        "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-        "description": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
-        "link": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+        "title": "Iran blames US for deadly drone strike in Iraq",
+        "description": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
+        "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "India",
+      "lat": 21.0,
+      "lon": 78.0,
+      "count": 2,
+      "story": {
+        "title": "India bans foreigners from joining anti-government protests",
+        "description": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
+        "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -300,63 +312,63 @@
       }
     },
     {
-      "name": "Beirut",
-      "lat": 33.9,
-      "lon": 35.5,
+      "name": "Canada",
+      "lat": 56.1,
+      "lon": -106.3,
       "count": 2,
       "story": {
-        "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
-        "description": "Thirty people, including a former prime minister, have already been summoned to appear before a judge.",
-        "link": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Japan",
-      "lat": 36.2,
-      "lon": 138.25,
-      "count": 2,
-      "story": {
-        "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-        "description": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
-        "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+        "title": "'Dunesday' helps smash US box office record with $465m weekend",
+        "description": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+        "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business"
       }
     },
     {
-      "name": "Tehran",
-      "lat": 35.7,
-      "lon": 51.4,
+      "name": "Ethiopia",
+      "lat": 9.15,
+      "lon": 40.49,
       "count": 2,
       "story": {
-        "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
-        "description": "Iraq has been caught between the competing ambitions of Tehran and Washington as it aims to strengthen its sovereignty.",
-        "link": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
+        "title": "Ethiopia seeks $22.5bn compensation from Egypt over Nile projects",
+        "description": "Ethiopia is demanding more than $22.5bn from Egypt, accusing Cairo of obstructing over 23 water projects.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Hong Kong",
-      "lat": 22.32,
-      "lon": 114.17,
+      "name": "Palestinian",
+      "lat": 31.9,
+      "lon": 35.2,
       "count": 2,
       "story": {
-        "title": "Fears for jailed Hong Kong tycoon Jimmy Lai after reported hospitalisation",
-        "description": "Rights groups have expressed \"grave concern\" over Lai's \"rapidly worsening\" condition and \"serious fears for his life\".",
-        "link": "https://www.abc.net.au/news/2026-12-23/jimmy-lai-reportedly-hospitalised/107530304",
-        "source": "ABC News AU"
+        "title": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
+        "description": "UN boosts 2027 request to $4.6bn for the occupied West Bank and Gaza as Israeli restrictions drive up aid costs.",
+        "link": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
+        "source": "Al Jazeera"
       }
     },
     {
-      "name": "Adelaide",
-      "lat": -34.93,
-      "lon": 138.6,
+      "name": "Sudan",
+      "lat": 12.86,
+      "lon": 30.22,
       "count": 2,
       "story": {
-        "title": "Adelaide United sacks men's head coach",
-        "description": "Adelaide United is looking for a new head coach for its men's team after confirming Airton Andrioli's contract had been terminated.",
-        "link": "https://www.abc.net.au/news/2026-12-22/adelaide-united-terminates-contract-of-men-head-coach-andrioli/107530054",
-        "source": "ABC News AU"
+        "title": "Can the war in Sudan widen into a regional conflict?",
+        "description": "Fighting spreads across the country causing more deaths and displacement.",
+        "link": "https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Kyiv",
+      "lat": 50.45,
+      "lon": 30.52,
+      "count": 2,
+      "story": {
+        "title": "Russia strikes Kyiv ahead of Christmas ceasefire — mayor",
+        "description": "Russian attacks on the southern Ukrainian city of Zaporizhzhia killed six people and wounded nine others, including a child, Ukraine’s State Emergency Service said.",
+        "link": "https://www.dw.com/en/russia-strikes-kyiv-ahead-of-christmas-ceasefire-mayor/a-80282545?maca=en-rss-en-all-1573-rdf",
+        "source": "DW"
       }
     },
     {
@@ -372,15 +384,15 @@
       }
     },
     {
-      "name": "Netherlands",
-      "lat": 52.13,
-      "lon": 5.29,
-      "count": 2,
+      "name": "Kremlin",
+      "lat": 55.75,
+      "lon": 37.62,
+      "count": 1,
       "story": {
-        "title": "US Congress approves restrictions on AI chip exports",
-        "description": "The measures aim to keep China from acquiring chips vital to the artificial intelligence industry. Beijing called the US measures \"egregious,\" and leaders in the EU and the Netherlands were also critical of the decision.",
-        "link": "https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
-        "source": "DW"
+        "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+        "description": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+        "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
       }
     },
     {
@@ -432,27 +444,15 @@
       }
     },
     {
-      "name": "Washington",
-      "lat": 38.9,
-      "lon": -77.03,
+      "name": "Japan",
+      "lat": 36.2,
+      "lon": 138.25,
       "count": 1,
       "story": {
-        "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
-        "description": "Iraq has been caught between the competing ambitions of Tehran and Washington as it aims to strengthen its sovereignty.",
-        "link": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Riyadh",
-      "lat": 24.71,
-      "lon": 46.68,
-      "count": 1,
-      "story": {
-        "title": "US approves $12bn ballistic warning system sale to Saudi Arabia",
-        "description": "Riyadh has contended with onslaught of attacks from Yemen-based Houthis, raising questions about air defence.",
-        "link": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+        "description": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+        "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
       }
     },
     {
@@ -461,45 +461,57 @@
       "lon": 45.1,
       "count": 1,
       "story": {
-        "title": "US approves $12bn ballistic warning system sale to Saudi Arabia",
-        "description": "Riyadh has contended with onslaught of attacks from Yemen-based Houthis, raising questions about air defence.",
-        "link": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
+        "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+        "description": "The State Department said the proposed sale would advance US foreign policy and national security goals.",
+        "link": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Chile",
-      "lat": -35.68,
-      "lon": -71.54,
+      "name": "Istanbul",
+      "lat": 41.0,
+      "lon": 28.98,
       "count": 1,
       "story": {
-        "title": "Chilean police use water cannons against river pollution protesters",
-        "description": "Chilean police use water cannons against river pollution protesters",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/chilean-police-use-water-cannons-against-river-pollution-protesters?traffic_source=rss",
+        "title": "Crane falls onto six-storey apartment building in Istanbul",
+        "description": "A construction crane toppled onto a six-storey apartment building in Istanbul’s Silivri district.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Jerusalem",
-      "lat": 31.78,
-      "lon": 35.22,
+      "name": "Mexico",
+      "lat": 23.6,
+      "lon": -102.5,
       "count": 1,
       "story": {
-        "title": "Israeli students shave heads in solidarity with detained Palestinian",
-        "description": "Israeli students at the Hebrew University of Jerusalem shaved their heads in solidarity with Palestinian student Mahdi",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-students-shave-heads-in-solidarity-with-detained-palestinian?traffic_source=rss",
+        "title": "Mexico’s president condemns death of another Mexican in US ICE custody",
+        "description": "‘It is outrageous’\nMexico’s President Claudia Sheinbaum has condemned the death of Ricardo Rojas-Morales.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Havana",
-      "lat": 23.13,
-      "lon": -82.38,
+      "name": "Switzerland",
+      "lat": 46.8,
+      "lon": 8.2,
       "count": 1,
       "story": {
-        "title": "China warns the US over threats to Cuba. What can it do?",
-        "description": "Beijing and Havana have long been allies but a US fuel blockade on Cuba has pushed them closer together.",
-        "link": "https://www.aljazeera.com/news/2026/12/22/china-warns-the-us-over-threats-to-cuba-what-can-it-do?traffic_source=rss",
+        "title": "More than 70 quarantined in Swiss border city after measles outbreak",
+        "description": "More than 350 people across Switzerland, France and Germany traced after three cases were identified in Basel last week.",
+        "link": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Argentina",
+      "lat": -38.4,
+      "lon": -63.6,
+      "count": 1,
+      "story": {
+        "title": "Maradona’s medical team sentenced over football legend’s death",
+        "description": "A court in Argentina has sentenced three members of Diego Maradona’s medical team to prison over his death in 2020.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
@@ -509,46 +521,34 @@
       "lon": -77.78,
       "count": 1,
       "story": {
-        "title": "China warns the US over threats to Cuba. What can it do?",
-        "description": "Beijing and Havana have long been allies but a US fuel blockade on Cuba has pushed them closer together.",
-        "link": "https://www.aljazeera.com/news/2026/12/22/china-warns-the-us-over-threats-to-cuba-what-can-it-do?traffic_source=rss",
+        "title": "Blackouts and high prices dim Christmas in Cuba",
+        "description": "Residents in Cuba say soaring prices and blackouts are making it harder to celebrate Christmas.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Belgrade",
-      "lat": 44.79,
-      "lon": 20.45,
+      "name": "Cairo",
+      "lat": 30.04,
+      "lon": 31.24,
       "count": 1,
       "story": {
-        "title": "Serbia blast death toll climbs to 20, as Russia continues to deny involvement",
-        "description": "US intelligence believes Russia was involved in the explosions that caused extensive damage near the capital Belgrade.",
-        "link": "https://www.abc.net.au/news/2026-12-23/serbia-blast-russian-involvement/107530198",
-        "source": "ABC News AU"
+        "title": "Ethiopia seeks $22.5bn compensation from Egypt over Nile projects",
+        "description": "Ethiopia is demanding more than $22.5bn from Egypt, accusing Cairo of obstructing over 23 water projects.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects?traffic_source=rss",
+        "source": "Al Jazeera"
       }
     },
     {
-      "name": "Brisbane",
-      "lat": -27.47,
-      "lon": 153.03,
+      "name": "Egypt",
+      "lat": 26.8,
+      "lon": 30.8,
       "count": 1,
       "story": {
-        "title": "Search for missing light plane west of Brisbane to resume in morning",
-        "description": "A search and rescue operation for a small private plane that failed to reach its destination in the Darling Downs, west of Brisbane, has been stood down for the evening.",
-        "link": "https://www.abc.net.au/news/2026-12-22/light-plane-missing-darling-downs/107529056",
-        "source": "ABC News AU"
-      }
-    },
-    {
-      "name": "Lebanon",
-      "lat": 33.85,
-      "lon": 35.86,
-      "count": 1,
-      "story": {
-        "title": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
-        "description": "As Hezbollah calls on Lebanon's prime minister and president to step down, the confrontation between the two sides intensifies over government efforts to force the Iran-backed group to disarm.",
-        "link": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-all-1573-rdf",
-        "source": "DW"
+        "title": "Ethiopia seeks $22.5bn compensation from Egypt over Nile projects",
+        "description": "Ethiopia is demanding more than $22.5bn from Egypt, accusing Cairo of obstructing over 23 water projects.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects?traffic_source=rss",
+        "source": "Al Jazeera"
       }
     }
   ]
