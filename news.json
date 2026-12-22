@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:57:05+00:00",
+  "generated_at": "2026-12-22T03:47:43+00:00",
   "sources_ok": [
     "BBC News",
     "BBC Business",
@@ -52,6 +52,12 @@
   ],
   "economy": [
     {
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "description": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+      "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business"
+    },
+    {
       "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
       "description": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
       "link": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
@@ -62,12 +68,6 @@
       "description": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
       "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business"
-    },
-    {
-      "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
-      "description": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
-      "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business"
     }
   ],
   "places": [
@@ -75,7 +75,7 @@
       "name": "Australia",
       "lat": -25.0,
       "lon": 133.0,
-      "count": 16,
+      "count": 17,
       "story": {
         "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
         "description": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
@@ -87,7 +87,7 @@
       "name": "China",
       "lat": 35.0,
       "lon": 105.0,
-      "count": 7,
+      "count": 8,
       "story": {
         "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
         "description": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
@@ -96,14 +96,14 @@
       }
     },
     {
-      "name": "Russia",
-      "lat": 61.5,
-      "lon": 90.0,
+      "name": "Ukraine",
+      "lat": 49.0,
+      "lon": 31.0,
       "count": 7,
       "story": {
-        "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-        "description": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
-        "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+        "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+        "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+        "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -120,69 +120,33 @@
       }
     },
     {
+      "name": "Russia",
+      "lat": 61.5,
+      "lon": 90.0,
+      "count": 5,
+      "story": {
+        "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+        "description": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+        "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Iraq",
+      "lat": 33.22,
+      "lon": 43.68,
+      "count": 5,
+      "story": {
+        "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+        "description": "IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad.",
+        "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
       "name": "Israel",
       "lat": 31.5,
       "lon": 34.75,
-      "count": 6,
-      "story": {
-        "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-        "description": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-        "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Ukraine",
-      "lat": 49.0,
-      "lon": 31.0,
-      "count": 6,
-      "story": {
-        "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-        "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-        "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Serbia",
-      "lat": 44.02,
-      "lon": 21.01,
-      "count": 5,
-      "story": {
-        "title": "European investigators to help Serbia establish cause of deadly explosion",
-        "description": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
-        "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Sudan",
-      "lat": 12.86,
-      "lon": 30.22,
-      "count": 5,
-      "story": {
-        "title": "Famine threatens South Sudan as millions face worsening hunger",
-        "description": "A UN-backed panel warns famine could hit parts of South Sudan by March 2027, as millions face severe hunger.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Sydney",
-      "lat": -33.87,
-      "lon": 151.21,
-      "count": 5,
-      "story": {
-        "title": "Endangered seahorses find new home beneath Sydney Harbour's boats",
-        "description": "Scientists are celebrating the find of two White's seahorses, one female and one pregnant male, just 10 months after seagrass restoration works.",
-        "link": "https://www.abc.net.au/news/2026-12-22/nsw-endangered-seahorse-discovery-sydney-harbour/107523430",
-        "source": "ABC News AU"
-      }
-    },
-    {
-      "name": "Gaza",
-      "lat": 31.5,
-      "lon": 34.47,
       "count": 4,
       "story": {
         "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
@@ -192,15 +156,15 @@
       }
     },
     {
-      "name": "Palestinian",
-      "lat": 31.9,
-      "lon": 35.2,
+      "name": "India",
+      "lat": 21.0,
+      "lon": 78.0,
       "count": 4,
       "story": {
-        "title": "Israel orders Palestinians near Jerusalem to demolish their own homes",
-        "description": "Residents of Anata have until January 7 to tear down homes and businesses they say were built with Palestinian permits.",
-        "link": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+        "description": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+        "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
       }
     },
     {
@@ -216,9 +180,33 @@
       }
     },
     {
-      "name": "India",
-      "lat": 21.0,
-      "lon": 78.0,
+      "name": "Singapore",
+      "lat": 1.35,
+      "lon": 103.82,
+      "count": 4,
+      "story": {
+        "title": "PM Wong offers condolences over death of former Thai PM Chavalit Yongchaiyudh",
+        "description": "Prime Minister Lawrence Wong described Mr Chavalit as a “longstanding and valued friend of Singapore”, highlighting his contributions to bilateral defence cooperation and regional stability.",
+        "link": "https://www.channelnewsasia.com/singapore/pm-wong-condolences-chavalit-yongchaiyudh-thailand-6731076",
+        "source": "CNA"
+      }
+    },
+    {
+      "name": "Gaza",
+      "lat": 31.5,
+      "lon": 34.47,
+      "count": 3,
+      "story": {
+        "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+        "description": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+        "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Pakistan",
+      "lat": 30.4,
+      "lon": 69.3,
       "count": 3,
       "story": {
         "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
@@ -240,10 +228,58 @@
       }
     },
     {
+      "name": "Canada",
+      "lat": 56.1,
+      "lon": -106.3,
+      "count": 3,
+      "story": {
+        "title": "Why Canada is asking citizens to keep cash on hand",
+        "description": "New cyber-attack preparedness guidelines in Canada have sparked a conversation  on how to best be ready for possible AI-enabled attacks.",
+        "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Melbourne",
+      "lat": -37.81,
+      "lon": 144.96,
+      "count": 3,
+      "story": {
+        "title": "Cummins confident he will be 'good to go' in Boxing Day Test",
+        "description": "Pat Cummins and Josh Hazlewood are put through their paces in Melbourne, as they both attempt to prove their fitness for the Boxing Day Test.",
+        "link": "https://www.abc.net.au/news/2026-12-22/australia-pat-cummins-boxing-day-test-new-zealand-melbourne/107528464",
+        "source": "ABC News AU"
+      }
+    },
+    {
+      "name": "Sydney",
+      "lat": -33.87,
+      "lon": 151.21,
+      "count": 3,
+      "story": {
+        "title": "'Second chance at life': Sydney woman speaks publicly after surviving shark attack",
+        "description": "Leah Stewart, 34, says she has been grateful for the support she has received while she focuses on her recovery.",
+        "link": "https://www.sbs.com.au/news/article/sydney-woman-leah-stewart-speaks-publicly-after-surviving-shark-attack-at-coogee/jkhc0zbaj",
+        "source": "SBS News"
+      }
+    },
+    {
+      "name": "Serbia",
+      "lat": 44.02,
+      "lon": 21.01,
+      "count": 2,
+      "story": {
+        "title": "European investigators to help Serbia establish cause of deadly explosion",
+        "description": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+        "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
       "name": "Japan",
       "lat": 36.2,
       "lon": 138.25,
-      "count": 3,
+      "count": 2,
       "story": {
         "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
         "description": "The \"big three\" of Japanese comics and animation lead announcements at the fan convention.",
@@ -252,62 +288,62 @@
       }
     },
     {
-      "name": "Adelaide",
-      "lat": -34.93,
-      "lon": 138.6,
-      "count": 3,
-      "story": {
-        "title": "Green run-out 'changed the momentum' leading to famous NZ win",
-        "description": "The costly run-out of Cameron Green during Australia's failed run chase in Adelaide  \"changed the momentum\" of the Test, according to Green's batting partner and captain Steve Smith.",
-        "link": "https://www.abc.net.au/news/2026-12-22/australia-new-zealand-adelaide-test-cam-green-run-out/107526536",
-        "source": "ABC News AU"
-      }
-    },
-    {
-      "name": "Pakistan",
-      "lat": 30.4,
-      "lon": 69.3,
+      "name": "Malaysia",
+      "lat": 4.21,
+      "lon": 101.98,
       "count": 2,
       "story": {
-        "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-        "description": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
-        "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+        "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
+        "description": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
+        "link": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
     {
-      "name": "Canada",
-      "lat": 56.1,
-      "lon": -106.3,
+      "name": "Congo",
+      "lat": -4.04,
+      "lon": 21.76,
       "count": 2,
       "story": {
-        "title": "'Dunesday' helps smash US box office record with $465m weekend",
-        "description": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
-        "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business"
+        "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
+        "description": "Army spokesman Brigadier General Gaspard Baratuza accused the rebels of making threats against Burundi.",
+        "link": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
       }
     },
     {
-      "name": "Jerusalem",
-      "lat": 31.78,
-      "lon": 35.22,
+      "name": "Kuwait",
+      "lat": 29.31,
+      "lon": 47.48,
       "count": 2,
       "story": {
-        "title": "Israel orders Palestinians near Jerusalem to demolish their own homes",
-        "description": "Residents of Anata have until January 7 to tear down homes and businesses they say were built with Palestinian permits.",
-        "link": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss",
+        "title": "Sirens sound as Kuwait comes under Iranian attack",
+        "description": "Sirens sounded across Kuwait City as the military responded to missile and drone threats.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Iraq",
-      "lat": 33.22,
-      "lon": 43.68,
+      "name": "North Korea",
+      "lat": 40.3,
+      "lon": 127.5,
       "count": 2,
       "story": {
-        "title": "Four people killed in drone attack on Iraq highway",
-        "description": "At least four people were killed in a car explosion on a highway in Al-Batha, southern Iraq.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
+        "title": "North Korea adopts new measures to strengthen nuclear arsenal",
+        "description": "Leader Kim Jong Un reaffirms stance that North&#039;s nuclear status is irreversible.",
+        "link": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Sudan",
+      "lat": 12.86,
+      "lon": 30.22,
+      "count": 2,
+      "story": {
+        "title": "Famine threatens South Sudan as millions face worsening hunger",
+        "description": "A UN-backed panel warns famine could hit parts of South Sudan by March 2027, as millions face severe hunger.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
@@ -324,39 +360,39 @@
       }
     },
     {
-      "name": "United States",
-      "lat": 39.8,
-      "lon": -98.5,
+      "name": "Adelaide",
+      "lat": -34.93,
+      "lon": 138.6,
       "count": 2,
       "story": {
-        "title": "Rory Stewart: The United States may no longer be on our side",
-        "description": "UK political pundit Rory Stewart says middle powers must understand that the US could no longer be on their side.",
-        "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/21/rory-stewart-the-united-states-may-no-longer-be-on-our-side?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "Woman dies in workplace incident in Adelaide parklands",
+        "description": "Emergency services were called to the site on East Terrace on this morning following reports a worker had been struck by an excavator.",
+        "link": "https://www.abc.net.au/news/2026-12-22/adelaide-parklands-emergency-services-workplace-incident-sa/107527232",
+        "source": "ABC News AU"
       }
     },
     {
-      "name": "France",
-      "lat": 46.6,
-      "lon": 2.2,
+      "name": "Canberra",
+      "lat": -35.28,
+      "lon": 149.13,
       "count": 2,
       "story": {
-        "title": "France’s foreign minister briefly visits Gaza",
-        "description": "The French foreign minister visited Gaza alongside a convoy of seven trucks delivering aid to Palestinian families.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "Four arrested after police chase through Canberra's north ends in flames",
+        "description": "Locals have captured dramatic footage of a police pursuit through multiple suburbs this morning.",
+        "link": "https://www.abc.net.au/news/2026-12-22/public-captures-police-car-chase-though-canberra/107526890",
+        "source": "ABC News AU"
       }
     },
     {
-      "name": "Indonesia",
-      "lat": -2.5,
-      "lon": 118.0,
+      "name": "Washington",
+      "lat": 38.9,
+      "lon": -77.03,
       "count": 2,
       "story": {
-        "title": "Why Asia continues to struggle with deadly mining accidents",
-        "description": "From India and Pakistan to Indonesia, being a miner often means putting your life on the line. DW looks into safety and oversight issues contributing to the human cost of resource extraction.",
-        "link": "https://www.dw.com/en/why-asia-continues-to-struggle-with-deadly-mining-accidents/a-80270270?maca=en-rss-en-all-1573-rdf",
-        "source": "DW"
+        "title": "Trump administration agrees to sell Red Cross HQ to Trump's library foundation, Washington Post reports",
+        "description": "",
+        "link": "https://www.channelnewsasia.com/world/trump-administration-agrees-sell-red-cross-hq-trumps-library-foundation-washington-post-reports-6731041",
+        "source": "CNA"
       }
     },
     {
@@ -420,30 +456,6 @@
       }
     },
     {
-      "name": "Malaysia",
-      "lat": 4.21,
-      "lon": 101.98,
-      "count": 1,
-      "story": {
-        "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
-        "description": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
-        "link": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Congo",
-      "lat": -4.04,
-      "lon": 21.76,
-      "count": 1,
-      "story": {
-        "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
-        "description": "Army spokesman Brigadier General Gaspard Baratuza accused the rebels of making threats against Burundi.",
-        "link": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
       "name": "Ireland",
       "lat": 53.14,
       "lon": -7.69,
@@ -456,6 +468,78 @@
       }
     },
     {
+      "name": "Poland",
+      "lat": 51.9,
+      "lon": 19.1,
+      "count": 1,
+      "story": {
+        "title": "Poland detains four suspected of Russia-linked arson plots",
+        "description": "Poland thwarts arson plot on a warehouse for Ukraine aid, catching suspects in a &#039;prepared ambush&#039;.",
+        "link": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Kuwait City",
+      "lat": 29.38,
+      "lon": 47.99,
+      "count": 1,
+      "story": {
+        "title": "Sirens sound as Kuwait comes under Iranian attack",
+        "description": "Sirens sounded across Kuwait City as the military responded to missile and drone threats.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Baghdad",
+      "lat": 33.31,
+      "lon": 44.36,
+      "count": 1,
+      "story": {
+        "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+        "description": "IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad.",
+        "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Libya",
+      "lat": 26.34,
+      "lon": 17.23,
+      "count": 1,
+      "story": {
+        "title": "Who is Saddam Haftar, eastern Libya’s new military commander?",
+        "description": "Son of powerful commander of Libya&#039;s eastern military forces eyes presidency amid efforts to reunify country.",
+        "link": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Jerusalem",
+      "lat": 31.78,
+      "lon": 35.22,
+      "count": 1,
+      "story": {
+        "title": "Israel orders Palestinians near Jerusalem to demolish their own homes",
+        "description": "Residents of Anata have until January 7 to tear down homes and businesses they say were built with Palestinian permits.",
+        "link": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Palestinian",
+      "lat": 31.9,
+      "lon": 35.2,
+      "count": 1,
+      "story": {
+        "title": "Israel orders Palestinians near Jerusalem to demolish their own homes",
+        "description": "Residents of Anata have until January 7 to tear down homes and businesses they say were built with Palestinian permits.",
+        "link": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
       "name": "Spain",
       "lat": 40.46,
       "lon": -3.7,
@@ -465,90 +549,6 @@
         "description": "Authority says citizens&#039; information was protected, just days after a cyberattack on Spain&#039;s rail operator.",
         "link": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss",
         "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Melbourne",
-      "lat": -37.81,
-      "lon": 144.96,
-      "count": 1,
-      "story": {
-        "title": "Fifty-one dogs rescued from 'abhorrent' conditions",
-        "description": "The RSPCA says many of the dogs are in \"extremely poor physical condition\" after being rescued from a property west of Melbourne.",
-        "link": "https://www.abc.net.au/news/2026-12-22/rspca-dog-rescue/107525730",
-        "source": "ABC News AU"
-      }
-    },
-    {
-      "name": "Moscow",
-      "lat": 55.75,
-      "lon": 37.6,
-      "count": 1,
-      "story": {
-        "title": "EU investigators visit Serbia to review blasts at explosives factory",
-        "description": "Acting President Aleksandar Cupic said he had asked for international assistance to determine how the explosives plant was destroyed. Moscow has denied involvement despite US intelligence reports to the contrary.",
-        "link": "https://www.dw.com/en/eu-investigators-visit-serbia-to-review-blasts-at-explosives-factory/a-80270452?maca=en-rss-en-all-1573-rdf",
-        "source": "DW"
-      }
-    },
-    {
-      "name": "Thailand",
-      "lat": 15.87,
-      "lon": 100.99,
-      "count": 1,
-      "story": {
-        "title": "Over 120 migrants found on Thai island in human trafficking probe",
-        "description": "Groups of migrants from Bangladesh and Myanmar were found on islands in southern Thailand. The police had earlier discovered a suspected makeshift detention camp after two men escaped from it.",
-        "link": "https://www.dw.com/en/over-120-migrants-found-on-thai-island-in-human-trafficking-probe/a-80269129?maca=en-rss-en-all-1573-rdf",
-        "source": "DW"
-      }
-    },
-    {
-      "name": "Bangladesh",
-      "lat": 23.68,
-      "lon": 90.36,
-      "count": 1,
-      "story": {
-        "title": "Over 120 migrants found on Thai island in human trafficking probe",
-        "description": "Groups of migrants from Bangladesh and Myanmar were found on islands in southern Thailand. The police had earlier discovered a suspected makeshift detention camp after two men escaped from it.",
-        "link": "https://www.dw.com/en/over-120-migrants-found-on-thai-island-in-human-trafficking-probe/a-80269129?maca=en-rss-en-all-1573-rdf",
-        "source": "DW"
-      }
-    },
-    {
-      "name": "Myanmar",
-      "lat": 21.9,
-      "lon": 95.96,
-      "count": 1,
-      "story": {
-        "title": "Over 120 migrants found on Thai island in human trafficking probe",
-        "description": "Groups of migrants from Bangladesh and Myanmar were found on islands in southern Thailand. The police had earlier discovered a suspected makeshift detention camp after two men escaped from it.",
-        "link": "https://www.dw.com/en/over-120-migrants-found-on-thai-island-in-human-trafficking-probe/a-80269129?maca=en-rss-en-all-1573-rdf",
-        "source": "DW"
-      }
-    },
-    {
-      "name": "Colombia",
-      "lat": 4.57,
-      "lon": -74.3,
-      "count": 1,
-      "story": {
-        "title": "Gunmen kill several in shooting as Colombia sees surge in violence",
-        "description": "Seven others were wounded when gunmen opened fire in western Colombia. President Abelardo de la Espriella has been hit with a wave of violence since taking office in August.",
-        "link": "https://www.dw.com/en/gunmen-kill-several-in-shooting-as-colombia-sees-surge-in-violence/a-80268645?maca=en-rss-en-all-1573-rdf",
-        "source": "DW"
-      }
-    },
-    {
-      "name": "Austria",
-      "lat": 47.52,
-      "lon": 14.55,
-      "count": 1,
-      "story": {
-        "title": "Austrian aid group supports Romania's poorest children",
-        "description": "Romania has largely ended its notorious system of institutional childcare, but poverty and lack of education continue to be a problem for more than a million children. An Austrian aid organization is trying to help.",
-        "link": "https://www.dw.com/en/austrian-aid-group-supports-romania-s-poorest-children/a-80266729?maca=en-rss-en-all-1573-rdf",
-        "source": "DW"
       }
     }
   ]
