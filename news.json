@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T18:06:08+00:00",
+  "generated_at": "2026-12-23T23:25:04+00:00",
   "sources_ok": [
     "BBC News",
     "BBC Business",
@@ -72,10 +72,22 @@
   ],
   "places": [
     {
+      "name": "Australia",
+      "lat": -25.0,
+      "lon": 133.0,
+      "count": 16,
+      "story": {
+        "title": "Australia's new lobster rival in China is growing fast",
+        "description": "Within two years Vietnam has become the largest supplier of lobster into China, pushing down prices of some Australian grades.",
+        "link": "https://www.abc.net.au/news/2026-12-24/vietnam-lobster-growth-australian-fishers-investigating/107529638",
+        "source": "ABC News AU"
+      }
+    },
+    {
       "name": "Russia",
       "lat": 61.5,
       "lon": 90.0,
-      "count": 10,
+      "count": 12,
       "story": {
         "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
         "description": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
@@ -84,34 +96,10 @@
       }
     },
     {
-      "name": "Israel",
-      "lat": 31.5,
-      "lon": 34.75,
-      "count": 10,
-      "story": {
-        "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-        "description": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-        "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Australia",
-      "lat": -25.0,
-      "lon": 133.0,
-      "count": 10,
-      "story": {
-        "title": "Man flown to Australia as baby for transplant reconnects with lifesaving surgeon",
-        "description": "Janika Simon was flown to Australia from Hungary for a fundraised liver transplant as a baby 36 years ago. He has reconnected with the surgeon who saved his life.",
-        "link": "https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528",
-        "source": "ABC News AU"
-      }
-    },
-    {
       "name": "Ukraine",
       "lat": 49.0,
       "lon": 31.0,
-      "count": 9,
+      "count": 11,
       "story": {
         "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
         "description": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
@@ -123,7 +111,7 @@
       "name": "Iran",
       "lat": 32.0,
       "lon": 53.0,
-      "count": 8,
+      "count": 7,
       "story": {
         "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
         "description": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
@@ -156,38 +144,14 @@
       }
     },
     {
-      "name": "Gaza",
+      "name": "Israel",
       "lat": 31.5,
-      "lon": 34.47,
+      "lon": 34.75,
       "count": 5,
       "story": {
-        "title": "Spain withdraws from Eurovision over Gaza for second consecutive year",
-        "description": "The country is the third to boycott next year&#039;s competition after Ireland and the Netherlands.",
-        "link": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Kenya",
-      "lat": -0.02,
-      "lon": 37.9,
-      "count": 4,
-      "story": {
-        "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-        "description": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
-        "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Spain",
-      "lat": 40.46,
-      "lon": -3.7,
-      "count": 4,
-      "story": {
-        "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-        "description": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
-        "link": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+        "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+        "description": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+        "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -195,12 +159,60 @@
       "name": "Sydney",
       "lat": -33.87,
       "lon": 151.21,
+      "count": 5,
+      "story": {
+        "title": "Star sailor Jackson returns to Sydney to Hobart hunting more success",
+        "description": "Australia's reigning female sailor of the year Stacey Jackson is back to contest the bluewater classic on board Mark Richards's Palm Beach XI, after her record-breaking journey around the world.",
+        "link": "https://www.abc.net.au/news/2026-12-24/stacey-jackson-on-palm-beach-xi-for-sydney-hobart-yacht-race/107534004",
+        "source": "ABC News AU"
+      }
+    },
+    {
+      "name": "Peru",
+      "lat": -9.19,
+      "lon": -75.02,
       "count": 4,
       "story": {
-        "title": "Wastewater blockage leads to 'unpleasant' smell that woke riverside Sydney residents",
-        "description": "Sydney Water says it has located and remedied the source of an unpleasant stench that has been noticed across several suburbs along the Cooks River in the city's south-west.",
-        "link": "https://www.abc.net.au/news/2026-12-23/cooks-river-stench-keeping-sydney-residents-awake/107532128",
-        "source": "ABC News AU"
+        "title": "Dozens killed in second deadly mudslide in Peru in a week",
+        "description": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
+        "link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "India",
+      "lat": 21.0,
+      "lon": 78.0,
+      "count": 4,
+      "story": {
+        "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+        "description": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
+        "link": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Washington",
+      "lat": 38.9,
+      "lon": -77.03,
+      "count": 4,
+      "story": {
+        "title": "Inside Trump's $25m deal to buy American Red Cross building",
+        "description": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is re",
+        "link": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Canada",
+      "lat": 56.1,
+      "lon": -106.3,
+      "count": 4,
+      "story": {
+        "title": "'Dunesday' helps smash US box office record with $465m weekend",
+        "description": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+        "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
       }
     },
     {
@@ -216,14 +228,26 @@
       }
     },
     {
-      "name": "India",
-      "lat": 21.0,
-      "lon": 78.0,
+      "name": "Bangladesh",
+      "lat": 23.68,
+      "lon": 90.36,
       "count": 3,
       "story": {
         "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
         "description": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
         "link": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Spain",
+      "lat": 40.46,
+      "lon": -3.7,
+      "count": 3,
+      "story": {
+        "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+        "description": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
+        "link": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -240,38 +264,14 @@
       }
     },
     {
-      "name": "Argentina",
-      "lat": -38.4,
-      "lon": -63.6,
+      "name": "Gaza",
+      "lat": 31.5,
+      "lon": 34.47,
       "count": 3,
       "story": {
-        "title": "Argentina approves tax breaks to attract AI data centre investment",
-        "description": "Milei seeks to boost the economy ahead of next year&#039;s elections, but critics warn of risks to water and energy supplies.",
-        "link": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "France",
-      "lat": 46.6,
-      "lon": 2.2,
-      "count": 3,
-      "story": {
-        "title": "French students from Jewish schools ‘volunteered at Israeli bases’",
-        "description": "France has launched an inquiry after reports say Jewish students helped Israeli soldiers on active duty.",
-        "link": "https://www.aljazeera.com/news/2026/12/23/french-students-from-jewish-schools-volunteered-at-israeli-bases?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Syria",
-      "lat": 34.8,
-      "lon": 38.9,
-      "count": 3,
-      "story": {
-        "title": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
-        "description": "Prime Minister Shah honours the fallen soldiers at Kathmandu airport, draping national flags over their coffins.",
-        "link": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria?traffic_source=rss",
+        "title": "International force to deploy to Gaza by February: Board of Peace official",
+        "description": "Board of Peace senior adviser Gruenbaum says Hamas must demilitarise, diplomatic pathway has &#039;concrete timeline&#039;.",
+        "link": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
@@ -288,110 +288,98 @@
       }
     },
     {
-      "name": "Bangladesh",
-      "lat": 23.68,
-      "lon": 90.36,
+      "name": "Finland",
+      "lat": 61.92,
+      "lon": 25.75,
       "count": 2,
       "story": {
-        "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-        "description": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
-        "link": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+        "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+        "description": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+        "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
     {
-      "name": "Canada",
-      "lat": 56.1,
-      "lon": -106.3,
+      "name": "Kenya",
+      "lat": -0.02,
+      "lon": 37.9,
       "count": 2,
       "story": {
-        "title": "'Dunesday' helps smash US box office record with $465m weekend",
-        "description": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
-        "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business"
+        "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+        "description": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
+        "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
       }
     },
     {
-      "name": "Lebanon",
-      "lat": 33.85,
-      "lon": 35.86,
+      "name": "Chile",
+      "lat": -35.68,
+      "lon": -71.54,
       "count": 2,
       "story": {
-        "title": "People in Lebanon adapt to protests and road closures",
-        "description": "People in Lebanon are affected by road closures as pro-Hezbollah protests enter their fourth week.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
+        "title": "Chile shuts down major copper mine amid environmental contamination crisis",
+        "description": "Anglo American executives face legal scrutiny over the country&#039;s &#039;greatest environmental tragedy&#039;.",
+        "link": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Jerusalem",
-      "lat": 31.78,
-      "lon": 35.22,
+      "name": "Cuba",
+      "lat": 21.52,
+      "lon": -77.78,
       "count": 2,
       "story": {
-        "title": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
-        "description": "Masked settler attacks, home demolitions and &#039;Greater Jerusalem&#039; settlement plans squeeze West Bank Palestinians.",
-        "link": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
+        "title": "Is Trump planning to invade Cuba? What we know",
+        "description": "US military drills near Guantanamo Bay raise tensions as Cuba&#039;s top envoy in Washington says Havana is &#039;not a threat&#039;.",
+        "link": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Palestinian",
-      "lat": 31.9,
-      "lon": 35.2,
+      "name": "Iraq",
+      "lat": 33.22,
+      "lon": 43.68,
       "count": 2,
       "story": {
-        "title": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
-        "description": "Masked settler attacks, home demolitions and &#039;Greater Jerusalem&#039; settlement plans squeeze West Bank Palestinians.",
-        "link": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
+        "title": "Is Iran’s influence in the Middle East waning?",
+        "description": "Drone strike near Baghdad kills commander of an Iran-aligned Iraqi armed group.",
+        "link": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Netherlands",
-      "lat": 52.13,
-      "lon": 5.29,
+      "name": "Vietnam",
+      "lat": 14.06,
+      "lon": 108.28,
       "count": 2,
       "story": {
-        "title": "Spain withdraws from Eurovision over Gaza for second consecutive year",
-        "description": "The country is the third to boycott next year&#039;s competition after Ireland and the Netherlands.",
-        "link": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "Australia's new lobster rival in China is growing fast",
+        "description": "Within two years Vietnam has become the largest supplier of lobster into China, pushing down prices of some Australian grades.",
+        "link": "https://www.abc.net.au/news/2026-12-24/vietnam-lobster-growth-australian-fishers-investigating/107529638",
+        "source": "ABC News AU"
       }
     },
     {
-      "name": "London",
-      "lat": 51.5,
-      "lon": -0.12,
+      "name": "Melbourne",
+      "lat": -37.81,
+      "lon": 144.96,
       "count": 2,
       "story": {
-        "title": "Chelsea’s Cole Palmer has home burgled during Premier League game",
-        "description": "England forward&#039;s house on London&#039;s outskirts burgled while playing game against Aston Villa in Premier League.",
-        "link": "https://www.aljazeera.com/sports/2026/12/23/chelseas-cole-palmer-has-london-home-burgled-during-premier-league-game?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "What Victoria can learn from sewerage privatisation in the UK",
+        "description": "Victoria's new government is set to privatise Melbourne's sewerage network to pay down debt. Opponents say the English experience provides a cautionary tale.",
+        "link": "https://www.abc.net.au/news/2026-12-24/how-the-uk-privatised-its-water-and-sewerage/107480722",
+        "source": "ABC News AU"
       }
     },
     {
-      "name": "Japan",
-      "lat": 36.2,
-      "lon": 138.25,
+      "name": "Pakistan",
+      "lat": 30.4,
+      "lon": 69.3,
       "count": 2,
       "story": {
-        "title": "Japan’s Akira Santillan given record seven-year tennis doping ban",
-        "description": "The ban expires in December 2033 and is the largest suspension given by the ITIA for anti-doping violations.",
-        "link": "https://www.aljazeera.com/sports/2026/12/23/japans-akira-santillan-given-record-seven-year-tennis-doping-ban?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Taiwan",
-      "lat": 23.7,
-      "lon": 121.0,
-      "count": 2,
-      "story": {
-        "title": "A leaked G20 note shows China's true position on Taiwan",
-        "description": "A simple photograph has accidentally shown just how important the issue of Taiwan is to China, and an off-the-cuff comment has indicated the US might be changing its stance.",
-        "link": "https://www.abc.net.au/news/2026-12-24/china-rewrite-the-rules-on-taiwan-for-reunification-strategy/107523702",
+        "title": "Steve Smith signs deal worth reported $1.1m in Pakistan Super League",
+        "description": "Pakistan Super League franchise Multan Sultans have announced the retention of Australian batter Steve Smith, making him their third direct signing ahead of the 2027 season.",
+        "link": "https://www.abc.net.au/news/2026-12-24/steve-smith-multan-sultans-pakistan-super-league/107534042",
         "source": "ABC News AU"
       }
     },
@@ -420,18 +408,6 @@
       }
     },
     {
-      "name": "Finland",
-      "lat": 61.92,
-      "lon": 25.75,
-      "count": 1,
-      "story": {
-        "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-        "description": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
-        "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
       "name": "White House",
       "lat": 38.9,
       "lon": -77.03,
@@ -444,38 +420,14 @@
       }
     },
     {
-      "name": "Peru",
-      "lat": -9.19,
-      "lon": -75.02,
+      "name": "Japan",
+      "lat": 36.2,
+      "lon": 138.25,
       "count": 1,
       "story": {
-        "title": "Dozens killed in second deadly mudslide in Peru in a week",
-        "description": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
-        "link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Washington",
-      "lat": 38.9,
-      "lon": -77.03,
-      "count": 1,
-      "story": {
-        "title": "Inside Trump's $25m deal to buy American Red Cross building",
-        "description": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is re",
-        "link": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Brazil",
-      "lat": -14.2,
-      "lon": -51.9,
-      "count": 1,
-      "story": {
-        "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-        "description": "The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy",
-        "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+        "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+        "description": "Japan has its version of Christmas - with lights, cake and, often, a date",
+        "link": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -492,63 +444,111 @@
       }
     },
     {
-      "name": "Ireland",
-      "lat": 53.14,
-      "lon": -7.69,
+      "name": "South Korea",
+      "lat": 36.5,
+      "lon": 127.9,
       "count": 1,
       "story": {
-        "title": "Spain withdraws from Eurovision over Gaza for second consecutive year",
-        "description": "The country is the third to boycott next year&#039;s competition after Ireland and the Netherlands.",
-        "link": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss",
+        "title": "South Korean students protest ousting of Supreme Court chief justice",
+        "description": "Thousands of South Korean students protest the government&#039;s push to oust the Supreme Court chief justice.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Tehran",
-      "lat": 35.7,
-      "lon": 51.4,
+      "name": "Havana",
+      "lat": 23.13,
+      "lon": -82.38,
       "count": 1,
       "story": {
-        "title": "Iran’s strategy for a wider war and building economic resilience",
-        "description": "Tehran is expanding the scope of military deterrence while restructuring the economy to withstand the US sanctions.",
-        "link": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
+        "title": "Is Trump planning to invade Cuba? What we know",
+        "description": "US military drills near Guantanamo Bay raise tensions as Cuba&#039;s top envoy in Washington says Havana is &#039;not a threat&#039;.",
+        "link": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Italy",
-      "lat": 42.5,
-      "lon": 12.5,
+      "name": "Moscow",
+      "lat": 55.75,
+      "lon": 37.6,
       "count": 1,
       "story": {
-        "title": "Man City’s Maresca defends under-fire Donnarumma as Newcastle trip looms",
-        "description": "Italy&#039;s Gianluigi Donnarumma has made five errors ​leading directly to goals this season, threatening City&#039;s title tilt.",
-        "link": "https://www.aljazeera.com/sports/2026/12/23/man-citys-maresca-defends-under-fire-keeper-donnarumma-mistakes-happen?traffic_source=rss",
+        "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
+        "description": "Canada summons Moscow&#039;s ambassador after a Russian drone hit a Canadian diplomatic residential building in Kyiv.",
+        "link": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Hungary",
-      "lat": 47.16,
-      "lon": 19.5,
+      "name": "Baghdad",
+      "lat": 33.31,
+      "lon": 44.36,
       "count": 1,
       "story": {
-        "title": "Man flown to Australia as baby for transplant reconnects with lifesaving surgeon",
-        "description": "Janika Simon was flown to Australia from Hungary for a fundraised liver transplant as a baby 36 years ago. He has reconnected with the surgeon who saved his life.",
-        "link": "https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528",
-        "source": "ABC News AU"
+        "title": "Is Iran’s influence in the Middle East waning?",
+        "description": "Drone strike near Baghdad kills commander of an Iran-aligned Iraqi armed group.",
+        "link": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss",
+        "source": "Al Jazeera"
       }
     },
     {
-      "name": "Adelaide",
-      "lat": -34.93,
-      "lon": 138.6,
+      "name": "Madrid",
+      "lat": 40.42,
+      "lon": -3.7,
       "count": 1,
       "story": {
-        "title": "Adelaide MotoGP works paused after security guard's death in parklands",
-        "description": "The South Australian premier says works for the MotoGP street circuit have halted temporarily after a security officer was fatally struck by an excavator in the Adelaide parklands yesterday.",
-        "link": "https://www.abc.net.au/news/2026-12-23/adelaide-motogp-works-paused-after-security-guard-died/107530896",
-        "source": "ABC News AU"
+        "title": "Cristiano Ronaldo goal helps Al-Nassr beat Al-Ahli to win Saudi Super Cup",
+        "description": "Al-Nassr beat Al-Ahli 3-1 in Saudi Super Cup final as former Manchester United and Real Madrid star nears 1,000 goals.",
+        "link": "https://www.aljazeera.com/sports/2026/12/23/cristiano-ronaldo-goal-helps-al-nassr-beat-al-ahli-to-win-saudi-super-cup?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "South Africa",
+      "lat": -30.6,
+      "lon": 22.9,
+      "count": 1,
+      "story": {
+        "title": "Six killed in South Africa by lightning strike during football match",
+        "description": "The tragedy occurred at a sports ground in Raphahlelo village, in Limpopo province, northeast of Johannesburg.",
+        "link": "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Palestinian",
+      "lat": 31.9,
+      "lon": 35.2,
+      "count": 1,
+      "story": {
+        "title": "The ‘Arab Hunt’: Palestinians targeted amid pro-Netanyahu protests",
+        "description": "Palestinian citizens of Israel face racist attacks, threats and intimidation by pro-Netanyahu protesters.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Santiago",
+      "lat": -33.45,
+      "lon": -70.67,
+      "count": 1,
+      "story": {
+        "title": "Did Anglo American bosses hide the cause of Chile’s toxic river spill?",
+        "description": "Two managers face a criminal complaint after a spill seeped into a river supplying water to 500,00 people in Santiago.",
+        "link": "https://www.aljazeera.com/news/2026/12/23/did-anglo-american-bosses-hide-the-cause-of-chiles-toxic-river-spill?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Argentina",
+      "lat": -38.4,
+      "lon": -63.6,
+      "count": 1,
+      "story": {
+        "title": "Argentina approves tax breaks to attract AI data centre investment",
+        "description": "Milei seeks to boost the economy ahead of next year&#039;s elections, but critics warn of risks to water and energy supplies.",
+        "link": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
+        "source": "Al Jazeera"
       }
     }
   ]
