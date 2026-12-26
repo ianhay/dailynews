@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:17:19+00:00",
+  "generated_at": "2026-12-26T23:55:14+00:00",
   "sources_ok": [
     "BBC News",
     "BBC Business",
@@ -32,21 +32,21 @@
   ],
   "australia": [
     {
-      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-      "description": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "description": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
       "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
       "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "description": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
+      "description": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
       "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-      "description": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
-      "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ],
@@ -72,26 +72,38 @@
   ],
   "places": [
     {
-      "name": "Australia",
-      "lat": -25.0,
-      "lon": 133.0,
-      "count": 13,
-      "story": {
-        "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-        "description": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
-        "link": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
       "name": "Russia",
       "lat": 61.5,
       "lon": 90.0,
-      "count": 11,
+      "count": 12,
       "story": {
         "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
         "description": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
         "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Australia",
+      "lat": -25.0,
+      "lon": 133.0,
+      "count": 12,
+      "story": {
+        "title": "Live: Australia rocked by double-strike as Smith falls to freakish catch",
+        "description": "Steve Smith and Cameron Green are both dismissed in quick succession as New Zealand gets on top of Australia early on day two. Follow live.",
+        "link": "https://www.abc.net.au/news/2026-12-27/australia-vs-new-zealand-boxing-day-test-live-updates-day-two/107534702",
+        "source": "ABC News AU"
+      }
+    },
+    {
+      "name": "Israel",
+      "lat": 31.5,
+      "lon": 34.75,
+      "count": 9,
+      "story": {
+        "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+        "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+        "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -132,22 +144,22 @@
       }
     },
     {
-      "name": "India",
-      "lat": 21.0,
-      "lon": 78.0,
-      "count": 6,
+      "name": "Beirut",
+      "lat": 33.9,
+      "lon": 35.5,
+      "count": 5,
       "story": {
-        "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
-        "description": "Supporters of Bangladesh’s ousted prime minister Sheikh Hasina have rallied ahead of her anticipated return from India.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+        "description": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+        "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
       }
     },
     {
       "name": "Kyiv",
       "lat": 50.45,
       "lon": 30.52,
-      "count": 5,
+      "count": 4,
       "story": {
         "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
         "description": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
@@ -159,7 +171,7 @@
       "name": "Bangladesh",
       "lat": 23.68,
       "lon": 90.36,
-      "count": 5,
+      "count": 4,
       "story": {
         "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
         "description": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
@@ -168,86 +180,38 @@
       }
     },
     {
-      "name": "Israel",
-      "lat": 31.5,
-      "lon": 34.75,
+      "name": "Sydney",
+      "lat": -33.87,
+      "lon": 151.21,
       "count": 4,
       "story": {
-        "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-        "description": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-        "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
+        "title": "Defending line honours champ leads Sydney Hobart fleet",
+        "description": "Defending line honours champion Tribeca Loyal is leading the Sydney Hobart fleet as the yachts make their way along the New South Wales south coast.",
+        "link": "https://www.abc.net.au/news/2026-12-27/sydney-hobart-day-two-tribeca-loyal/107538624",
+        "source": "ABC News AU"
+      }
+    },
+    {
+      "name": "Germany",
+      "lat": 51.2,
+      "lon": 10.4,
+      "count": 4,
+      "story": {
+        "title": "Germany deports Syrian mother, child stuck at Munich Airport for weeks",
+        "description": "A woman and her four-year-old daughter had been detained at Munich Airport since November. The case has attracted national attention and even an intervention from a UN committee.",
+        "link": "https://www.dw.com/en/germany-deports-syrian-mother-child-stuck-at-munich-airport-for-weeks/a-80298655?maca=en-rss-en-all-1573-rdf",
+        "source": "DW"
       }
     },
     {
       "name": "Nigeria",
       "lat": 9.1,
       "lon": 8.7,
-      "count": 4,
+      "count": 3,
       "story": {
         "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-        "description": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
+        "description": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
         "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "South Africa",
-      "lat": -30.6,
-      "lon": 22.9,
-      "count": 4,
-      "story": {
-        "title": "Love Is Blind South Africa fuels debate over paying bride prices",
-        "description": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
-        "link": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Gaza",
-      "lat": 31.5,
-      "lon": 34.47,
-      "count": 4,
-      "story": {
-        "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-        "description": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
-        "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Congo",
-      "lat": -4.04,
-      "lon": 21.76,
-      "count": 4,
-      "story": {
-        "title": "DR Congo floods kill at least 115 in Kinshasa",
-        "description": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
-        "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Palestinian",
-      "lat": 31.9,
-      "lon": 35.2,
-      "count": 3,
-      "story": {
-        "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-        "description": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-        "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Beirut",
-      "lat": 33.9,
-      "lon": 35.5,
-      "count": 3,
-      "story": {
-        "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-        "description": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
-        "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -264,14 +228,26 @@
       }
     },
     {
-      "name": "Pakistan",
-      "lat": 30.4,
-      "lon": 69.3,
+      "name": "South Africa",
+      "lat": -30.6,
+      "lon": 22.9,
       "count": 3,
       "story": {
-        "title": "Al Jazeera network banned from operating in Pakistan",
-        "description": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
-        "link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+        "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+        "description": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
+        "link": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Gaza",
+      "lat": 31.5,
+      "lon": 34.47,
+      "count": 3,
+      "story": {
+        "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+        "description": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+        "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -284,6 +260,18 @@
         "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
         "description": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
         "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Indonesia",
+      "lat": -2.5,
+      "lon": 118.0,
+      "count": 3,
+      "story": {
+        "title": "Watch: Landslide captured on CCTV in Indonesia",
+        "description": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
+        "link": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -312,18 +300,6 @@
       }
     },
     {
-      "name": "North Korea",
-      "lat": 40.3,
-      "lon": 127.5,
-      "count": 3,
-      "story": {
-        "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-        "description": "Zelenskyy warns that Moscow is stockpiling missiles for a new &#039;massive&#039; strike before the end of the year.",
-        "link": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
       "name": "Riyadh",
       "lat": 24.71,
       "lon": 46.68,
@@ -336,74 +312,62 @@
       }
     },
     {
-      "name": "Baghdad",
-      "lat": 33.31,
-      "lon": 44.36,
-      "count": 3,
-      "story": {
-        "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
-        "description": "Interior minister orders security units to deploy after Kataib Hezbollah threatened United States embassy.",
-        "link": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Iraq",
-      "lat": 33.22,
-      "lon": 43.68,
-      "count": 3,
-      "story": {
-        "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
-        "description": "Interior minister orders security units to deploy after Kataib Hezbollah threatened United States embassy.",
-        "link": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Germany",
-      "lat": 51.2,
-      "lon": 10.4,
-      "count": 3,
-      "story": {
-        "title": "Far right in power: How Europe's parties compare to AfD",
-        "description": "The AfD in Germany is not alone: In many European countries, parties far to the right of the political spectrum are on the rise or even in government. What explains their success and how do they differ from one another?",
-        "link": "https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507?maca=en-rss-en-all-1573-rdf",
-        "source": "DW"
-      }
-    },
-    {
-      "name": "Sydney",
-      "lat": -33.87,
-      "lon": 151.21,
-      "count": 3,
-      "story": {
-        "title": "'Second chance at life': Sydney woman speaks publicly after surviving shark attack",
-        "description": "Leah Stewart, 34, says she has been grateful for the support she has received while she focuses on her recovery.",
-        "link": "https://www.sbs.com.au/news/article/sydney-woman-leah-stewart-speaks-publicly-after-surviving-shark-attack-at-coogee/jkhc0zbaj",
-        "source": "SBS News"
-      }
-    },
-    {
-      "name": "Japan",
-      "lat": 36.2,
-      "lon": 138.25,
+      "name": "Finland",
+      "lat": 61.92,
+      "lon": 25.75,
       "count": 2,
       "story": {
-        "title": "Japan's defence minister admits failures over soldier's death",
-        "description": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
-        "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+        "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+        "description": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+        "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
     {
-      "name": "Netherlands",
-      "lat": 52.13,
-      "lon": 5.29,
+      "name": "Palestinian",
+      "lat": 31.9,
+      "lon": 35.2,
       "count": 2,
       "story": {
-        "title": "Sale of Meta smart glasses banned in Netherlands",
-        "description": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-        "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+        "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+        "description": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+        "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Tel Aviv",
+      "lat": 32.08,
+      "lon": 34.78,
+      "count": 2,
+      "story": {
+        "title": "Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured",
+        "description": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+        "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Pakistan",
+      "lat": 30.4,
+      "lon": 69.3,
+      "count": 2,
+      "story": {
+        "title": "Al Jazeera network banned from operating in Pakistan",
+        "description": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+        "link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Congo",
+      "lat": -4.04,
+      "lon": 21.76,
+      "count": 2,
+      "story": {
+        "title": "DR Congo floods kill at least 115 in Kinshasa",
+        "description": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+        "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -420,6 +384,54 @@
       }
     },
     {
+      "name": "Netherlands",
+      "lat": 52.13,
+      "lon": 5.29,
+      "count": 2,
+      "story": {
+        "title": "Sale of Meta smart glasses banned in Netherlands",
+        "description": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+        "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      }
+    },
+    {
+      "name": "Lebanon",
+      "lat": 33.85,
+      "lon": 35.86,
+      "count": 2,
+      "story": {
+        "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+        "description": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Poland",
+      "lat": 51.9,
+      "lon": 19.1,
+      "count": 2,
+      "story": {
+        "title": "Poland and Finland report new Russian military airspace violations",
+        "description": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
+        "link": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Iraq",
+      "lat": 33.22,
+      "lon": 43.68,
+      "count": 2,
+      "story": {
+        "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+        "description": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
       "name": "Moscow",
       "lat": 55.75,
       "lon": 37.6,
@@ -432,75 +444,27 @@
       }
     },
     {
-      "name": "Indonesia",
-      "lat": -2.5,
-      "lon": 118.0,
+      "name": "North Korea",
+      "lat": 40.3,
+      "lon": 127.5,
       "count": 2,
       "story": {
-        "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
-        "description": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
+        "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+        "description": "Zelenskyy warns that Moscow is stockpiling missiles for a new &#039;massive&#039; strike before the end of the year.",
+        "link": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Cuba",
-      "lat": 21.52,
-      "lon": -77.78,
+      "name": "India",
+      "lat": 21.0,
+      "lon": 78.0,
       "count": 2,
       "story": {
-        "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
-        "description": "President Trump&#039;s escalating pressure on Havana has raised fears of another US military intervention in Latin America.",
-        "link": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
+        "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
+        "description": "Supporters of Bangladesh’s ousted prime minister Sheikh Hasina have rallied ahead of her anticipated return from India.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
         "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Melbourne",
-      "lat": -37.81,
-      "lon": 144.96,
-      "count": 2,
-      "story": {
-        "title": "Boxing Day rain saves Australia from another probing batting exam",
-        "description": "Set for a tricky day on a tough pitch against New Zealand's probing pace attack, Australia's batting exam is postponed by some frustrating Melbourne rain.",
-        "link": "https://www.abc.net.au/news/2026-12-26/australia-new-zealand-boxing-day-test-day-one-analysis/107537834",
-        "source": "ABC News AU"
-      }
-    },
-    {
-      "name": "New Zealand",
-      "lat": -41.0,
-      "lon": 174.0,
-      "count": 2,
-      "story": {
-        "title": "Boxing Day rain saves Australia from another probing batting exam",
-        "description": "Set for a tricky day on a tough pitch against New Zealand's probing pace attack, Australia's batting exam is postponed by some frustrating Melbourne rain.",
-        "link": "https://www.abc.net.au/news/2026-12-26/australia-new-zealand-boxing-day-test-day-one-analysis/107537834",
-        "source": "ABC News AU"
-      }
-    },
-    {
-      "name": "Saudi Arabia",
-      "lat": 23.9,
-      "lon": 45.1,
-      "count": 2,
-      "story": {
-        "title": "Two women killed in Riyadh as Yemen fighting escalates",
-        "description": "In Saudi Arabia, two women were killed by falling shrapnel from an intercepted Houthi missile in Riyadh. Fighting between Houthis and government forces in Yemen has also intensified, killing seven civilians in Taiz.",
-        "link": "https://www.dw.com/en/two-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf",
-        "source": "DW"
-      }
-    },
-    {
-      "name": "Finland",
-      "lat": 61.92,
-      "lon": 25.75,
-      "count": 1,
-      "story": {
-        "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-        "description": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-        "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
       }
     },
     {
@@ -512,6 +476,18 @@
         "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
         "description": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
         "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Japan",
+      "lat": 36.2,
+      "lon": 138.25,
+      "count": 1,
+      "story": {
+        "title": "Japan's defence minister admits failures over soldier's death",
+        "description": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+        "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -549,6 +525,30 @@
         "description": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
         "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business"
+      }
+    },
+    {
+      "name": "Vienna",
+      "lat": 48.21,
+      "lon": 16.37,
+      "count": 1,
+      "story": {
+        "title": "How Europe’s security organisation narrowly avoided a breakdown",
+        "description": "An eleventh-hour diplomatic compromise in Vienna has pulled the OSCE back from the brink of institutional paralysis.",
+        "link": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "France",
+      "lat": 46.6,
+      "lon": 2.2,
+      "count": 1,
+      "story": {
+        "title": "Halal butchery in France faces online Islamophobic attacks",
+        "description": "A halal butchery in Bordeaux, France, has been the target of online anti-Muslim attacks.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
+        "source": "Al Jazeera"
       }
     }
   ]
