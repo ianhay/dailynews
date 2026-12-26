@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:37:35+00:00",
+  "generated_at": "2026-12-26T16:08:37+00:00",
   "sources_ok": [
     "BBC News",
     "BBC Business",
@@ -13,34 +13,34 @@
   "political": [
     {
       "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-      "description": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+      "description": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
       "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
-      "title": "Japan's defence minister admits communication failures over soldier's death",
-      "description": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
-      "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "description": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+      "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
-      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-      "description": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
-      "link": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+      "title": "Japan's defence minister admits failures over soldier's death",
+      "description": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+      "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ],
   "australia": [
     {
-      "title": "Al Jazeera network banned from operating in Pakistan",
-      "description": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
-      "link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "description": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+      "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
-      "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
-      "description": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
-      "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+      "title": "Al Jazeera network banned from operating in Pakistan",
+      "description": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+      "link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -72,10 +72,22 @@
   ],
   "places": [
     {
+      "name": "Russia",
+      "lat": 61.5,
+      "lon": 90.0,
+      "count": 12,
+      "story": {
+        "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+        "description": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+        "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
       "name": "Australia",
       "lat": -25.0,
       "lon": 133.0,
-      "count": 13,
+      "count": 11,
       "story": {
         "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
         "description": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
@@ -84,25 +96,13 @@
       }
     },
     {
-      "name": "Russia",
-      "lat": 61.5,
-      "lon": 90.0,
-      "count": 12,
-      "story": {
-        "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-        "description": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
-        "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
       "name": "Ukraine",
       "lat": 49.0,
       "lon": 31.0,
-      "count": 11,
+      "count": 10,
       "story": {
         "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-        "description": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+        "description": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
         "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
@@ -111,7 +111,7 @@
       "name": "China",
       "lat": 35.0,
       "lon": 105.0,
-      "count": 6,
+      "count": 7,
       "story": {
         "title": "China warns of global economic chaos over US chip law",
         "description": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
@@ -120,26 +120,38 @@
       }
     },
     {
-      "name": "Sydney",
-      "lat": -33.87,
-      "lon": 151.21,
-      "count": 6,
+      "name": "India",
+      "lat": 21.0,
+      "lon": 78.0,
+      "count": 7,
       "story": {
-        "title": "Palm Beach XI takes the lead late on day one",
-        "description": "Supermaxi Tribeca Loyal makes most of the running down the NSW coast but Palm Beach XI takes the lead late on day one of the Sydney to Hobart race.",
-        "link": "https://www.abc.net.au/news/2026-12-26/sydney-hobart-2026-live-race-start/107531270",
-        "source": "ABC News AU"
+        "title": "Cockroaches, memes and cricket: What got India talking in 2026",
+        "description": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
+        "link": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
       }
     },
     {
-      "name": "Kyiv",
-      "lat": 50.45,
-      "lon": 30.52,
+      "name": "Bangladesh",
+      "lat": 23.68,
+      "lon": 90.36,
+      "count": 6,
+      "story": {
+        "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+        "description": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+        "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Sudan",
+      "lat": 12.86,
+      "lon": 30.22,
       "count": 5,
       "story": {
-        "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-        "description": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
-        "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+        "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+        "description": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+        "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -156,86 +168,74 @@
       }
     },
     {
-      "name": "Ecuador",
-      "lat": -1.83,
-      "lon": -78.18,
-      "count": 4,
-      "story": {
-        "title": "Rescuers search for survivors after deadly Ecuador landslides",
-        "description": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
-        "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "India",
-      "lat": 21.0,
-      "lon": 78.0,
-      "count": 4,
-      "story": {
-        "title": "Cockroaches, memes and cricket: What got India talking in 2026",
-        "description": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
-        "link": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
       "name": "Iran",
       "lat": 32.0,
       "lon": 53.0,
-      "count": 4,
+      "count": 5,
       "story": {
-        "title": "War and inflation define uncertain future prospects for Iranians",
-        "description": "Job losses, energy crises, and food shortages amplify hardships for Iranians caught in a cycle of economic instability.",
-        "link": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
+        "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
+        "description": "Interior minister orders security units to deploy after Kataib Hezbollah threatened United States embassy.",
+        "link": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "New Zealand",
-      "lat": -41.0,
-      "lon": 174.0,
-      "count": 4,
+      "name": "Sydney",
+      "lat": -33.87,
+      "lon": 151.21,
+      "count": 5,
       "story": {
-        "title": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
-        "description": "More than 600 people forced to evacuate on Christmas Day, while almost 100 firefighters deployed to contain blaze.",
-        "link": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Melbourne",
-      "lat": -37.81,
-      "lon": 144.96,
-      "count": 4,
-      "story": {
-        "title": "Boxing Day rain saves Australia from another probing batting exam",
-        "description": "Set for a tricky day on a tough pitch against New Zealand's probing pace attack, Australia's batting exam is postponed by some frustrating Melbourne rain.",
-        "link": "https://www.abc.net.au/news/2026-12-26/australia-new-zealand-boxing-day-test-day-one-analysis/107537834",
+        "title": "Tribeca Loyal reclaims the lead late on day one",
+        "description": "Supermaxi Tribeca Loyal reclaims the top spot at the end of day one of the Sydney to Hobart race.",
+        "link": "https://www.abc.net.au/news/2026-12-26/sydney-hobart-2026-live-race-start/107531270",
         "source": "ABC News AU"
+      }
+    },
+    {
+      "name": "Kyiv",
+      "lat": 50.45,
+      "lon": 30.52,
+      "count": 4,
+      "story": {
+        "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+        "description": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+        "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
       }
     },
     {
       "name": "South Africa",
       "lat": -30.6,
       "lon": 22.9,
-      "count": 3,
+      "count": 4,
       "story": {
-        "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-        "description": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-        "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+        "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+        "description": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
+        "link": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
     {
-      "name": "Bangladesh",
-      "lat": 23.68,
-      "lon": 90.36,
+      "name": "Congo",
+      "lat": -4.04,
+      "lon": 21.76,
+      "count": 4,
+      "story": {
+        "title": "DR Congo floods kill at least 115 in Kinshasa",
+        "description": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+        "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Finland",
+      "lat": 61.92,
+      "lon": 25.75,
       "count": 3,
       "story": {
-        "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-        "description": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
-        "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+        "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+        "description": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+        "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -245,16 +245,28 @@
       "lon": -51.9,
       "count": 3,
       "story": {
-        "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
-        "description": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
+        "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+        "description": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
         "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
     {
-      "name": "Sudan",
-      "lat": 12.86,
-      "lon": 30.22,
+      "name": "Pakistan",
+      "lat": 30.4,
+      "lon": 69.3,
+      "count": 3,
+      "story": {
+        "title": "Al Jazeera network banned from operating in Pakistan",
+        "description": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+        "link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Gaza",
+      "lat": 31.5,
+      "lon": 34.47,
       "count": 3,
       "story": {
         "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
@@ -276,39 +288,51 @@
       }
     },
     {
-      "name": "Canada",
-      "lat": 56.1,
-      "lon": -106.3,
+      "name": "Beijing",
+      "lat": 39.9,
+      "lon": 116.4,
       "count": 3,
       "story": {
-        "title": "Demand for cash jumps in Canada after cyber-attack warning",
-        "description": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-        "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+        "title": "US and China agree to extend trade truce by six months",
+        "description": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+        "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business"
       }
     },
     {
-      "name": "Israel",
-      "lat": 31.5,
-      "lon": 34.75,
+      "name": "North Korea",
+      "lat": 40.3,
+      "lon": 127.5,
       "count": 3,
       "story": {
-        "title": "Humiliation is a pillar of Zionism",
-        "description": "The rewards for degrading Palestinians help sustain Israel’s colonial system and entrench its racial hierarchies.",
-        "link": "https://www.aljazeera.com/opinions/2026/12/26/humiliation-is-a-pillar-of-zionism?traffic_source=rss",
+        "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
+        "description": "North Korea’s Kim Jong Un unveiled a new ski resort near the Chinese border.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Pakistan",
-      "lat": 30.4,
-      "lon": 69.3,
-      "count": 2,
+      "name": "Ethiopia",
+      "lat": 9.15,
+      "lon": 40.49,
+      "count": 3,
       "story": {
-        "title": "Al Jazeera network banned from operating in Pakistan",
-        "description": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
-        "link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
+        "title": "What’s happening along the Sudan-Ethiopia border?",
+        "description": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
+        "link": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Germany",
+      "lat": 51.2,
+      "lon": 10.4,
+      "count": 3,
+      "story": {
+        "title": "Far right in power: How Europe's parties compare to AfD",
+        "description": "The AfD in Germany is not alone: In many European countries, parties far to the right of the political spectrum are on the rise or even in government. What explains their success and how do they differ from one another?",
+        "link": "https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507?maca=en-rss-en-all-1573-rdf",
+        "source": "DW"
       }
     },
     {
@@ -317,57 +341,33 @@
       "lon": 138.25,
       "count": 2,
       "story": {
-        "title": "Japan's defence minister admits communication failures over soldier's death",
+        "title": "Japan's defence minister admits failures over soldier's death",
         "description": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
         "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
     {
-      "name": "Gaza",
-      "lat": 31.5,
-      "lon": 34.47,
+      "name": "Ecuador",
+      "lat": -1.83,
+      "lon": -78.18,
       "count": 2,
       "story": {
-        "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-        "description": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
-        "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+        "title": "Rescuers search for survivors after deadly Ecuador landslides",
+        "description": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
+        "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
     {
-      "name": "Kinshasa",
-      "lat": -4.32,
-      "lon": 15.31,
+      "name": "Canada",
+      "lat": 56.1,
+      "lon": -106.3,
       "count": 2,
       "story": {
-        "title": "DR Congo floods kill at least 115 in Kinshasa",
-        "description": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
-        "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Congo",
-      "lat": -4.04,
-      "lon": 21.76,
-      "count": 2,
-      "story": {
-        "title": "DR Congo floods kill at least 115 in Kinshasa",
-        "description": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
-        "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Beijing",
-      "lat": 39.9,
-      "lon": 116.4,
-      "count": 2,
-      "story": {
-        "title": "US and China agree to extend trade truce by six months",
-        "description": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-        "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+        "title": "Demand for cash jumps in Canada after cyber-attack warning",
+        "description": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+        "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business"
       }
     },
@@ -384,14 +384,14 @@
       }
     },
     {
-      "name": "Ethiopia",
-      "lat": 9.15,
-      "lon": 40.49,
+      "name": "Israel",
+      "lat": 31.5,
+      "lon": 34.75,
       "count": 2,
       "story": {
-        "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
-        "description": "Addis Ababa says it rejects attempts to attribute the RSF&#039;s recent attacks in Sudan to the Ethiopian state.",
-        "link": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+        "title": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
+        "description": "An Israeli reservist is filmed telling trainees they must be willing to shoot Palestinian children as young as four.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
@@ -401,45 +401,69 @@
       "lon": 35.2,
       "count": 2,
       "story": {
-        "title": "Humiliation is a pillar of Zionism",
-        "description": "The rewards for degrading Palestinians help sustain Israel’s colonial system and entrench its racial hierarchies.",
-        "link": "https://www.aljazeera.com/opinions/2026/12/26/humiliation-is-a-pillar-of-zionism?traffic_source=rss",
+        "title": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
+        "description": "An Israeli reservist is filmed telling trainees they must be willing to shoot Palestinian children as young as four.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "North Korea",
-      "lat": 40.3,
-      "lon": 127.5,
+      "name": "United States",
+      "lat": 39.8,
+      "lon": -98.5,
       "count": 2,
       "story": {
-        "title": "North Korea’s leader attends opening of ski resort with daughter in tow",
-        "description": "Kim Jong Un&#039;s daughter, Kim Ju Ae, widely seen as his heir, has been increasingly seen at his side.",
-        "link": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow?traffic_source=rss",
+        "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
+        "description": "Interior minister orders security units to deploy after Kataib Hezbollah threatened United States embassy.",
+        "link": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Philippines",
-      "lat": 12.9,
-      "lon": 121.8,
+      "name": "Baghdad",
+      "lat": 33.31,
+      "lon": 44.36,
       "count": 2,
       "story": {
-        "title": "Fire engulfs commercial stores in the Philippines as fireworks explode",
-        "description": "A fire engulfed several commercial establishments in Sogod, Southern Leyte, in the Philippines on Christmas Day.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-philippines-sogod-market-fire?traffic_source=rss",
+        "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
+        "description": "Interior minister orders security units to deploy after Kataib Hezbollah threatened United States embassy.",
+        "link": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Finland",
-      "lat": 61.92,
-      "lon": 25.75,
+      "name": "Iraq",
+      "lat": 33.22,
+      "lon": 43.68,
       "count": 2,
       "story": {
-        "title": "Object shot down likely a Russian cruise missile, Finland says",
-        "description": "Shot down in Finland's airspace two days ago, it is the first such reported intercept in the Nordic and Baltic region during the war in Ukraine.",
-        "link": "https://www.abc.net.au/news/2026-12-26/finland-says-object-shot-down-likely-russian-cruise-missile/107537940",
+        "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
+        "description": "Interior minister orders security units to deploy after Kataib Hezbollah threatened United States embassy.",
+        "link": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Melbourne",
+      "lat": -37.81,
+      "lon": 144.96,
+      "count": 2,
+      "story": {
+        "title": "Boxing Day rain saves Australia from another probing batting exam",
+        "description": "Set for a tricky day on a tough pitch against New Zealand's probing pace attack, Australia's batting exam is postponed by some frustrating Melbourne rain.",
+        "link": "https://www.abc.net.au/news/2026-12-26/australia-new-zealand-boxing-day-test-day-one-analysis/107537834",
+        "source": "ABC News AU"
+      }
+    },
+    {
+      "name": "New Zealand",
+      "lat": -41.0,
+      "lon": 174.0,
+      "count": 2,
+      "story": {
+        "title": "Boxing Day rain saves Australia from another probing batting exam",
+        "description": "Set for a tricky day on a tough pitch against New Zealand's probing pace attack, Australia's batting exam is postponed by some frustrating Melbourne rain.",
+        "link": "https://www.abc.net.au/news/2026-12-26/australia-new-zealand-boxing-day-test-day-one-analysis/107537834",
         "source": "ABC News AU"
       }
     },
@@ -468,14 +492,14 @@
       }
     },
     {
-      "name": "Nairobi",
-      "lat": -1.29,
-      "lon": 36.82,
+      "name": "Kinshasa",
+      "lat": -4.32,
+      "lon": 15.31,
       "count": 1,
       "story": {
-        "title": "The Nairobi roundabout home to 50 churches",
-        "description": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
-        "link": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
+        "title": "DR Congo floods kill at least 115 in Kinshasa",
+        "description": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+        "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -492,62 +516,38 @@
       }
     },
     {
-      "name": "Addis Ababa",
-      "lat": 9.03,
-      "lon": 38.74,
+      "name": "Jerusalem",
+      "lat": 31.78,
+      "lon": 35.22,
       "count": 1,
       "story": {
-        "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
-        "description": "Addis Ababa says it rejects attempts to attribute the RSF&#039;s recent attacks in Sudan to the Ethiopian state.",
-        "link": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+        "title": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
+        "description": "An Israeli reservist is filmed telling trainees they must be willing to shoot Palestinian children as young as four.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Beirut",
-      "lat": 33.9,
-      "lon": 35.5,
+      "name": "Kenya",
+      "lat": -0.02,
+      "lon": 37.9,
       "count": 1,
       "story": {
-        "title": "Hezbollah supporters clash with security forces in Beirut after Christmas",
-        "description": "Hezbollah supporters clashed with Lebanese security forces near government headquarters in Beirut.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss",
+        "title": "South Sudanese refugee honoured as ‘Poet of the Year’ in Kenya",
+        "description": "A South Sudanese poet living in one of the world’s largest refugee camps has been recognised as ‘Poet of the Year&#039;.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Lebanon",
-      "lat": 33.85,
-      "lon": 35.86,
+      "name": "Serbia",
+      "lat": 44.02,
+      "lon": 21.01,
       "count": 1,
       "story": {
-        "title": "Government versus Hezbollah: Can Lebanon’s political system change?",
-        "description": "The Lebanese political system could once again be in a period of transition, analysts say.",
-        "link": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Pretoria",
-      "lat": -25.75,
-      "lon": 28.19,
-      "count": 1,
-      "story": {
-        "title": "Clarence Munyai, South Africa’s men’s 200m record holder, dies at 28",
-        "description": "Munyai had set the South African 200m record of 19.69 seconds in Pretoria in March 2018, a mark that remains unbeaten.",
-        "link": "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Ghana",
-      "lat": 7.95,
-      "lon": -1.02,
-      "count": 1,
-      "story": {
-        "title": "MahamaCares: After US aid cuts, Ghana looks within",
-        "description": "President Mahama is urging African countries to take greater responsibility for healthcare funding.",
-        "link": "https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within?traffic_source=rss",
+        "title": "What to expect as Serbia heads to key presidential election?",
+        "description": "A new student-led coalition won a parliament majority in October, ending the dominance of the governing party.",
+        "link": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election?traffic_source=rss",
         "source": "Al Jazeera"
       }
     }
