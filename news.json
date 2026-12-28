@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T22:05:16+00:00",
+  "generated_at": "2026-12-28T02:18:27+00:00",
   "sources_ok": [
     "BBC News",
     "BBC Business",
@@ -24,9 +24,9 @@
       "source": "BBC News"
     },
     {
-      "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
-      "description": "Ethiopia’s Minister Advisor for East African Affairs, denies RSF forces launched attacks from Ethiopian territory.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
+      "title": "Serbia’s Saicic set to win presidential vote",
+      "description": "Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
       "source": "Al Jazeera"
     }
   ],
@@ -64,9 +64,9 @@
       "source": "BBC News"
     },
     {
-      "title": "China warns of global economic chaos over US chip law",
-      "description": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "description": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business"
     }
   ],
@@ -75,23 +75,11 @@
       "name": "Israel",
       "lat": 31.5,
       "lon": 34.75,
-      "count": 14,
+      "count": 11,
       "story": {
         "title": "Funeral held for Hezbollah commander killed in Israeli strike",
         "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
         "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Russia",
-      "lat": 61.5,
-      "lon": 90.0,
-      "count": 11,
-      "story": {
-        "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-        "description": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-        "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -108,10 +96,46 @@
       }
     },
     {
+      "name": "China",
+      "lat": 35.0,
+      "lon": 105.0,
+      "count": 10,
+      "story": {
+        "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+        "description": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+        "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      }
+    },
+    {
+      "name": "Russia",
+      "lat": 61.5,
+      "lon": 90.0,
+      "count": 9,
+      "story": {
+        "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+        "description": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+        "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Beirut",
+      "lat": 33.9,
+      "lon": 35.5,
+      "count": 7,
+      "story": {
+        "title": "Beirut flights to resume after street protests stopped air travel",
+        "description": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+        "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
       "name": "Ukraine",
       "lat": 49.0,
       "lon": 31.0,
-      "count": 10,
+      "count": 7,
       "story": {
         "title": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
         "description": "Estonian Foreign Minister Margus Tsahkna says Europe ‘can’t crack now’ on full support for Ukraine against Russia.",
@@ -144,18 +168,6 @@
       }
     },
     {
-      "name": "China",
-      "lat": 35.0,
-      "lon": 105.0,
-      "count": 6,
-      "story": {
-        "title": "China warns of global economic chaos over US chip law",
-        "description": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-        "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business"
-      }
-    },
-    {
       "name": "Serbia",
       "lat": 44.02,
       "lon": 21.01,
@@ -168,63 +180,27 @@
       }
     },
     {
-      "name": "Beirut",
-      "lat": 33.9,
-      "lon": 35.5,
-      "count": 5,
-      "story": {
-        "title": "Beirut flights to resume after street protests stopped air travel",
-        "description": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-        "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Gaza",
-      "lat": 31.5,
-      "lon": 34.47,
-      "count": 5,
-      "story": {
-        "title": "Gaza’s displaced children share their wishes for 2027",
-        "description": "Displaced Palestinian children in Gaza have written their wishes for 2027, hoping for an end to Israel’s genocidal war.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
       "name": "Sydney",
       "lat": -33.87,
       "lon": 151.21,
       "count": 5,
       "story": {
-        "title": "Sydney Hobart supermaxis make their way down Tasmania's east coast",
+        "title": "Tactical battle ahead as leading Sydney Hobart yachts approach finish",
         "description": "Tribeca Loyal continues to lead the pack, closely followed by InfoTrack as the supermaxis head for Hobart.",
         "link": "https://www.abc.net.au/news/2026-12-28/sydney-hobart-day-three/107538978",
         "source": "ABC News AU"
       }
     },
     {
-      "name": "Tel Aviv",
-      "lat": 32.08,
-      "lon": 34.78,
+      "name": "Nigeria",
+      "lat": 9.1,
+      "lon": 8.7,
       "count": 4,
       "story": {
-        "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-        "description": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-        "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+        "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+        "description": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+        "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
-      }
-    },
-    {
-      "name": "Lebanon",
-      "lat": 33.85,
-      "lon": 35.86,
-      "count": 4,
-      "story": {
-        "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
-        "description": "Israel has killed a Hezbollah commander in Lebanon and a Hamas official in Gaza",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss",
-        "source": "Al Jazeera"
       }
     },
     {
@@ -240,26 +216,26 @@
       }
     },
     {
-      "name": "Nigeria",
-      "lat": 9.1,
-      "lon": 8.7,
+      "name": "Tel Aviv",
+      "lat": 32.08,
+      "lon": 34.78,
       "count": 3,
       "story": {
-        "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-        "description": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-        "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+        "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+        "description": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+        "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
     {
-      "name": "Palestinian",
-      "lat": 31.9,
-      "lon": 35.2,
+      "name": "Bangladesh",
+      "lat": 23.68,
+      "lon": 90.36,
       "count": 3,
       "story": {
-        "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-        "description": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-        "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+        "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+        "description": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+        "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -276,18 +252,6 @@
       }
     },
     {
-      "name": "Singapore",
-      "lat": 1.35,
-      "lon": 103.82,
-      "count": 3,
-      "story": {
-        "title": "Commentary: My father spends hours watching AI dramas. Should I be worried?",
-        "description": "More research involving older Singaporeans on why they watch AI micro-dramas and whether their viewing affects their sleep and relationships would be useful, says Dr Jared Ng.",
-        "link": "https://www.channelnewsasia.com/commentary/seniors-ai-dramas-social-media-addiction-scams-6731081",
-        "source": "CNA"
-      }
-    },
-    {
       "name": "Riyadh",
       "lat": 24.71,
       "lon": 46.68,
@@ -300,14 +264,14 @@
       }
     },
     {
-      "name": "Bangladesh",
-      "lat": 23.68,
-      "lon": 90.36,
+      "name": "Finland",
+      "lat": 61.92,
+      "lon": 25.75,
       "count": 2,
       "story": {
-        "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-        "description": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-        "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+        "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+        "description": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+        "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -348,6 +312,54 @@
       }
     },
     {
+      "name": "Lebanon",
+      "lat": 33.85,
+      "lon": 35.86,
+      "count": 2,
+      "story": {
+        "title": "Three blasts destroy buildings in Lebanon’s Beirut suburbs",
+        "description": "Source of explosions in Hezbollah stronghold unclear as Lebanese and Israeli security sources offer conflicting reports.",
+        "link": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Malaysia",
+      "lat": 4.21,
+      "lon": 101.98,
+      "count": 2,
+      "story": {
+        "title": "Key Malaysian political coalition heeds king, agrees to stay in government",
+        "description": "The king has ordered ministers from the Barisan Nasional coalition to remain in office to ensure stability.",
+        "link": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "France",
+      "lat": 46.6,
+      "lon": 2.2,
+      "count": 2,
+      "story": {
+        "title": "After France, who will shape the Sahel?",
+        "description": "Mali, Burkina Faso and Niger seek greater independence but remain reliant on foreign powers.",
+        "link": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Gaza",
+      "lat": 31.5,
+      "lon": 34.47,
+      "count": 2,
+      "story": {
+        "title": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
+        "description": "Dr Hussam Abu Safia enters his third year in Israeli detention without charge or trial.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
       "name": "Ethiopia",
       "lat": 9.15,
       "lon": 40.49,
@@ -384,15 +396,27 @@
       }
     },
     {
-      "name": "Kyiv",
-      "lat": 50.45,
-      "lon": 30.52,
+      "name": "Singapore",
+      "lat": 1.35,
+      "lon": 103.82,
       "count": 2,
       "story": {
-        "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
-        "description": "The Ukrainian president warned that \"massive\" Russian strikes are possible before New Year's Eve. Overnight missile strikes have cut off the heating supply to more than 3,000 apartment buildings in Kyiv.",
-        "link": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf",
-        "source": "DW"
+        "title": "CNA Now: MAS alerts financial institutions after Maybank cyber breach, plus other news as it happens",
+        "description": "Stay on top of the day's biggest stories with CNA Now, which brings you breaking news and major developments from Singapore and around the world.",
+        "link": "https://www.channelnewsasia.com/singapore/cna-now-dec-28-live-blog-6736331",
+        "source": "CNA"
+      }
+    },
+    {
+      "name": "Japan",
+      "lat": 36.2,
+      "lon": 138.25,
+      "count": 2,
+      "story": {
+        "title": "Bank of Japan debated inflationary impact of weak yen, December summary shows",
+        "description": "",
+        "link": "https://www.channelnewsasia.com/business/bank-japan-debated-inflationary-impact-weak-yen-december-summary-shows-6738791",
+        "source": "CNA"
       }
     },
     {
@@ -408,9 +432,9 @@
       }
     },
     {
-      "name": "Turkey",
-      "lat": 38.96,
-      "lon": 35.24,
+      "name": "Palestinian",
+      "lat": 31.9,
+      "lon": 35.2,
       "count": 1,
       "story": {
         "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
@@ -420,14 +444,14 @@
       }
     },
     {
-      "name": "Finland",
-      "lat": 61.92,
-      "lon": 25.75,
+      "name": "Turkey",
+      "lat": 38.96,
+      "lon": 35.24,
       "count": 1,
       "story": {
-        "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-        "description": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-        "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+        "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+        "description": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+        "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -468,6 +492,18 @@
       }
     },
     {
+      "name": "Ecuador",
+      "lat": -1.83,
+      "lon": -78.18,
+      "count": 1,
+      "story": {
+        "title": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
+        "description": "Three more people, including a teenager, remain missing after a capsizing was reported in the Esmeraldas province.",
+        "link": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
       "name": "Iraq",
       "lat": 33.22,
       "lon": 43.68,
@@ -492,63 +528,27 @@
       }
     },
     {
-      "name": "Brazil",
-      "lat": -14.2,
-      "lon": -51.9,
+      "name": "Melbourne",
+      "lat": -37.81,
+      "lon": 144.96,
       "count": 1,
       "story": {
-        "title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
-        "description": "Families in Paraguay, Brazil and Ecuador have been evacuating their towns due to severe El Nino-linked floods.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Ecuador",
-      "lat": -1.83,
-      "lon": -78.18,
-      "count": 1,
-      "story": {
-        "title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
-        "description": "Families in Paraguay, Brazil and Ecuador have been evacuating their towns due to severe El Nino-linked floods.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Havana",
-      "lat": 23.13,
-      "lon": -82.38,
-      "count": 1,
-      "story": {
-        "title": "‘US pressure on Cuba is causing enormous mental health crisis’",
-        "description": "A correspondent for The Guardian says increasing US pressure is taking a toll on ordinary people in Havana.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Jerusalem",
-      "lat": 31.78,
-      "lon": 35.22,
-      "count": 1,
-      "story": {
-        "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
-        "description": "Israel has killed a Hezbollah commander in Lebanon and a Hamas official in Gaza",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Indonesia",
-      "lat": -2.5,
-      "lon": 118.0,
-      "count": 1,
-      "story": {
-        "title": "Plastic rubbish floats from Indonesia to Victorian coastline",
-        "description": "New modelling estimates the amount of overseas plastic washing up on Australian shores will double by 2050.",
-        "link": "https://www.abc.net.au/news/2026-12-28/coastal-residents-taking-marine-debris-into-own-hands/107479496",
+        "title": "Melbourne man dies after Christmas Day e-scooter crash",
+        "description": "Victoria Police said the 45-year-old man died in hospital after crashing an e-scooter at Craigieburn, in Melbourne's north.",
+        "link": "https://www.abc.net.au/news/2026-12-28/vic-fatal-escooter-crash-craigieburn/107539966",
         "source": "ABC News AU"
+      }
+    },
+    {
+      "name": "Lima",
+      "lat": -12.05,
+      "lon": -77.04,
+      "count": 1,
+      "story": {
+        "title": "Are plastic-free coffee pods better for the planet or just marketing?",
+        "description": "Coffee companies are swapping out plastic pods for biodegradable ones. But research shows that packaging accounts for only about 10% of coffee's climate footprint. The bigger impact comes long before the brew.",
+        "link": "https://www.dw.com/en/are-plastic-free-coffee-pods-better-for-the-planet-or-just-marketing/a-79983624?maca=en-rss-en-all-1573-rdf",
+        "source": "DW"
       }
     }
   ]
