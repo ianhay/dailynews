@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T21:01:17+00:00",
+  "generated_at": "2026-12-29T03:55:44+00:00",
   "sources_ok": [
     "BBC News",
     "BBC Business",
@@ -12,21 +12,21 @@
   "sources_failed": [],
   "political": [
     {
+      "title": "British couple imprisoned in Iran plead for international help",
+      "description": "Craig and Lindsay Foreman, on hunger strike in Evin Prison, urge governments and global bodies to help free them.",
+      "link": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Why did Trump strike Cuba now?",
+      "description": "The Trump administration&#039;s latest move builds on an ongoing US campaign against Havana.",
+      "link": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss",
+      "source": "Al Jazeera"
+    },
+    {
       "title": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
       "description": "Ousted prime minister seeks to return despite facing death sentence at home.",
       "link": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "Experts say US strike on Cuba violates domestic and international law",
-      "description": "Congressional Democrats vow action as international law experts call on the international community to condemn.",
-      "link": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
-      "description": "The Election Commission accused 77 people of colluding to buy and rig votes in the 2024 Senate election.",
-      "link": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
       "source": "Al Jazeera"
     }
   ],
@@ -75,7 +75,7 @@
       "name": "Cuba",
       "lat": 21.52,
       "lon": -77.78,
-      "count": 30,
+      "count": 23,
       "story": {
         "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
         "description": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
@@ -84,46 +84,22 @@
       }
     },
     {
-      "name": "Havana",
-      "lat": 23.13,
-      "lon": -82.38,
-      "count": 11,
-      "story": {
-        "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
-        "description": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
-        "link": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
       "name": "Australia",
       "lat": -25.0,
       "lon": 133.0,
-      "count": 11,
+      "count": 16,
       "story": {
-        "title": "Socceroos door may still be open for Muscat following Popovic exit",
-        "description": "Football Australia may appoint a short-term Socceroos coach to replace Tony Popovic, allowing Kevin Muscat to potentially take up the role when available.",
-        "link": "https://www.abc.net.au/news/2026-12-29/socceroos-coach-tony-popovic-kevin-muscat/107542058",
-        "source": "ABC News AU"
-      }
-    },
-    {
-      "name": "Russia",
-      "lat": 61.5,
-      "lon": 90.0,
-      "count": 10,
-      "story": {
-        "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-        "description": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
-        "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
+        "title": "Southern Australia warned of ‘catastrophic’ bushfire risk",
+        "description": "Total fire bans are in force across parts of Victoria and South Australia as heat and strong winds raise fire risk.",
+        "link": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss",
+        "source": "Al Jazeera"
       }
     },
     {
       "name": "China",
       "lat": 35.0,
       "lon": 105.0,
-      "count": 9,
+      "count": 8,
       "story": {
         "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
         "description": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
@@ -132,10 +108,34 @@
       }
     },
     {
+      "name": "Russia",
+      "lat": 61.5,
+      "lon": 90.0,
+      "count": 8,
+      "story": {
+        "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+        "description": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+        "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Havana",
+      "lat": 23.13,
+      "lon": -82.38,
+      "count": 8,
+      "story": {
+        "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+        "description": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
+        "link": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
       "name": "Ukraine",
       "lat": 49.0,
       "lon": 31.0,
-      "count": 8,
+      "count": 7,
       "story": {
         "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
         "description": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
@@ -149,21 +149,21 @@
       "lon": 78.0,
       "count": 4,
       "story": {
-        "title": "Cockroaches, memes and cricket: What got India talking in 2026",
-        "description": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
-        "link": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
+        "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+        "description": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+        "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
     {
-      "name": "Bangladesh",
-      "lat": 23.68,
-      "lon": 90.36,
-      "count": 3,
+      "name": "Singapore",
+      "lat": 1.35,
+      "lon": 103.82,
+      "count": 4,
       "story": {
-        "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-        "description": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-        "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "description": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+        "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -171,7 +171,7 @@
       "name": "Israel",
       "lat": 31.5,
       "lon": 34.75,
-      "count": 3,
+      "count": 4,
       "story": {
         "title": "Funeral held for Hezbollah commander killed in Israeli strike",
         "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
@@ -183,7 +183,7 @@
       "name": "Iran",
       "lat": 32.0,
       "lon": 53.0,
-      "count": 3,
+      "count": 4,
       "story": {
         "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
         "description": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
@@ -192,39 +192,111 @@
       }
     },
     {
-      "name": "Finland",
-      "lat": 61.92,
-      "lon": 25.75,
-      "count": 3,
-      "story": {
-        "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
-        "description": "Russian president tells Finnish counterpart a cruise missile crossed into Finland last week in &#039;unintentional&#039; incident.",
-        "link": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
       "name": "Germany",
       "lat": 51.2,
       "lon": 10.4,
-      "count": 3,
+      "count": 4,
       "story": {
-        "title": "Germany: 2 dead, several missing after apartment building collapses",
-        "description": "Rescue workers are still searching for survivors after the building collapse in the western German city of Leverkusen that has left at least one person dead.",
-        "link": "https://www.dw.com/en/germany-2-dead-several-missing-after-apartment-building-collapses/a-80303577?maca=en-rss-en-all-1573-rdf",
-        "source": "DW"
+        "title": "At least two dead, several missing in western Germany building collapse",
+        "description": "Leverkusen fire department believes 16 people were in the building when it collapsed early on Monday.",
+        "link": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss",
+        "source": "Al Jazeera"
       }
     },
     {
       "name": "Sydney",
       "lat": -33.87,
       "lon": 151.21,
+      "count": 4,
+      "story": {
+        "title": "Overall prize up in the air as Sydney Hobart yachts trickle over finish line",
+        "description": "Several yachts finished overnight and early this morning, with the majority of the fleet expected to arrive in Hobart over the next two days.",
+        "link": "https://www.abc.net.au/news/2026-12-29/sydney-hobart-yacht-race-day-four/107542188",
+        "source": "ABC News AU"
+      }
+    },
+    {
+      "name": "Bangladesh",
+      "lat": 23.68,
+      "lon": 90.36,
       "count": 3,
       "story": {
-        "title": "'Second chance at life': Sydney woman speaks publicly after surviving shark attack",
-        "description": "Leah Stewart, 34, says she has been grateful for the support she has received while she focuses on her recovery.",
-        "link": "https://www.sbs.com.au/news/article/sydney-woman-leah-stewart-speaks-publicly-after-surviving-shark-attack-at-coogee/jkhc0zbaj",
-        "source": "SBS News"
+        "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+        "description": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+        "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Canada",
+      "lat": 56.1,
+      "lon": -106.3,
+      "count": 3,
+      "story": {
+        "title": "How Canada is turning its cultural hits into a soft power play",
+        "description": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
+        "link": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "South Korea",
+      "lat": 36.5,
+      "lon": 127.9,
+      "count": 3,
+      "story": {
+        "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+        "description": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
+        "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      }
+    },
+    {
+      "name": "Hong Kong",
+      "lat": 22.32,
+      "lon": 114.17,
+      "count": 3,
+      "story": {
+        "title": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
+        "description": "Stocks rise in Japan, South Korea, Taiwan and Hong Kong as investors brush off fallout from the attacks.",
+        "link": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Ethiopia",
+      "lat": 9.15,
+      "lon": 40.49,
+      "count": 3,
+      "story": {
+        "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+        "description": "UN chief warns of &#039;devastating consequences&#039; if Sudan, Ethiopia and regional powers fail to end hostilities.",
+        "link": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Gaza",
+      "lat": 31.5,
+      "lon": 34.47,
+      "count": 3,
+      "story": {
+        "title": "Morocco’s Israel ties face public opposition over Gaza war",
+        "description": "Zineb Bentahila’s appointment as Morocco’s first ambassador to Israel renews opposition to normalisation amid Gaza war.",
+        "link": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Dhaka",
+      "lat": 23.81,
+      "lon": 90.41,
+      "count": 2,
+      "story": {
+        "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+        "description": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+        "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
       }
     },
     {
@@ -240,27 +312,39 @@
       }
     },
     {
-      "name": "Washington",
-      "lat": 38.9,
-      "lon": -77.03,
+      "name": "Japan",
+      "lat": 36.2,
+      "lon": 138.25,
       "count": 2,
       "story": {
-        "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
-        "description": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared.",
-        "link": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
+        "title": "Japan executes man who stabbed 19 people to death in a care home",
+        "description": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
+        "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
     {
-      "name": "Canada",
-      "lat": 56.1,
-      "lon": -106.3,
+      "name": "Paris",
+      "lat": 48.85,
+      "lon": 2.35,
       "count": 2,
       "story": {
-        "title": "Demand for cash jumps in Canada after cyber-attack warning",
-        "description": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-        "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business"
+        "title": "Historic Paris BHV department store closes after 170 years",
+        "description": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+        "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Nigeria",
+      "lat": 9.1,
+      "lon": 8.7,
+      "count": 2,
+      "story": {
+        "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+        "description": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
+        "link": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
       }
     },
     {
@@ -272,18 +356,6 @@
         "title": "Sale of Meta smart glasses banned in Netherlands",
         "description": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
         "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business"
-      }
-    },
-    {
-      "name": "South Korea",
-      "lat": 36.5,
-      "lon": 127.9,
-      "count": 2,
-      "story": {
-        "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-        "description": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
-        "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business"
       }
     },
@@ -305,34 +377,46 @@
       "lon": 30.22,
       "count": 2,
       "story": {
-        "title": "Why is Sudan accusing Ethiopia of supporting the RSF?",
-        "description": "Sudan has declared Ethiopia an aggressor state, accusing it of facilitating cross-border RSF attacks.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
+        "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+        "description": "UN chief warns of &#039;devastating consequences&#039; if Sudan, Ethiopia and regional powers fail to end hostilities.",
+        "link": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Ethiopia",
-      "lat": 9.15,
-      "lon": 40.49,
+      "name": "Adelaide",
+      "lat": -34.93,
+      "lon": 138.6,
       "count": 2,
       "story": {
-        "title": "Why is Sudan accusing Ethiopia of supporting the RSF?",
-        "description": "Sudan has declared Ethiopia an aggressor state, accusing it of facilitating cross-border RSF attacks.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "Dolphin safety blitz extended as 'concerning' behaviour persists on SA waters",
+        "description": "An alarming number of boaties are failing to comply with marine safety rules within the Adelaide Dolphin Sanctuary, prompting South Australian authorities to extend its dolphin safety blitz.",
+        "link": "https://www.abc.net.au/news/2026-12-29/dolphin-safety-blitz-extended-sa-waters/107542804",
+        "source": "ABC News AU"
       }
     },
     {
-      "name": "Gaza",
-      "lat": 31.5,
-      "lon": 34.47,
+      "name": "United States",
+      "lat": 39.8,
+      "lon": -98.5,
       "count": 2,
       "story": {
-        "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
-        "description": "Gaza photographer captures wedding joy, but some of her photographs later become tributes to husbands killed during war.",
-        "link": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "Why has the US attacked Cuba now?",
+        "description": "The United States has attacked Cuba using military F-35 fighter jets to launch \"precision strikes\" on a shipyard in the Cuban capital of Havana.",
+        "link": "https://www.abc.net.au/news/2026-12-29/why-has-trump-attacked-cuba-with-us-military-fighter-jets/107542258",
+        "source": "ABC News AU"
+      }
+    },
+    {
+      "name": "New Zealand",
+      "lat": -41.0,
+      "lon": 174.0,
+      "count": 2,
+      "story": {
+        "title": "Live: Australia rocked by double-strike as Head and Clayton fall after lunch",
+        "description": "New Zealand removes both set batters in the space of two overs with Australia still in a deficit after lunch on day four. Follow live.",
+        "link": "https://www.abc.net.au/news/2026-12-29/australia-vs-new-zealand-boxing-day-test-live-updates-day-four/107542326",
+        "source": "ABC News AU"
       }
     },
     {
@@ -345,66 +429,6 @@
         "description": "The Brisbane Heat record a three-run victory over the Adelaide Strikers, with the match coming down to the final delivery.",
         "link": "https://www.abc.net.au/news/2026-12-29/bbl-brisbane-heat-adelaide-strikers-three-run-win-gabba/107542122",
         "source": "ABC News AU"
-      }
-    },
-    {
-      "name": "Lima",
-      "lat": -12.05,
-      "lon": -77.04,
-      "count": 2,
-      "story": {
-        "title": "Feral animals, climate change spark perfect ecological storm in Arnhem Land",
-        "description": "Arnhem Land rangers say feral animals are \"wrecking our country\" and climate change is making it worse — so they've teamed up with Macquarie University to tackle the problem.",
-        "link": "https://www.abc.net.au/news/2026-12-29/feral-pigs-buffalo-arnhem-land-climate-change-rangers-research/107513482",
-        "source": "ABC News AU"
-      }
-    },
-    {
-      "name": "South Africa",
-      "lat": -30.6,
-      "lon": 22.9,
-      "count": 2,
-      "story": {
-        "title": "South Africa hero Bedingham thought his test career was over",
-        "description": "",
-        "link": "https://www.channelnewsasia.com/sport/south-africa-hero-bedingham-thought-his-test-career-was-over-6740116",
-        "source": "CNA"
-      }
-    },
-    {
-      "name": "Singapore",
-      "lat": 1.35,
-      "lon": 103.82,
-      "count": 1,
-      "story": {
-        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-        "description": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-        "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Japan",
-      "lat": 36.2,
-      "lon": 138.25,
-      "count": 1,
-      "story": {
-        "title": "Japan executes man who stabbed 19 people in a care home",
-        "description": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
-        "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Paris",
-      "lat": 48.85,
-      "lon": 2.35,
-      "count": 1,
-      "story": {
-        "title": "Historic Paris BHV department store closes after 170 years",
-        "description": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
-        "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
       }
     },
     {
@@ -432,26 +456,14 @@
       }
     },
     {
-      "name": "Nigeria",
-      "lat": 9.1,
-      "lon": 8.7,
+      "name": "Washington",
+      "lat": 38.9,
+      "lon": -77.03,
       "count": 1,
       "story": {
-        "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
-        "description": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
-        "link": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Nairobi",
-      "lat": -1.29,
-      "lon": 36.82,
-      "count": 1,
-      "story": {
-        "title": "The Nairobi roundabout home to 50 churches",
-        "description": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
-        "link": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
+        "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+        "description": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared.",
+        "link": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -465,6 +477,54 @@
         "description": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
         "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business"
+      }
+    },
+    {
+      "name": "Taiwan",
+      "lat": 23.7,
+      "lon": 121.0,
+      "count": 1,
+      "story": {
+        "title": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
+        "description": "Stocks rise in Japan, South Korea, Taiwan and Hong Kong as investors brush off fallout from the attacks.",
+        "link": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Libya",
+      "lat": 26.34,
+      "lon": 17.23,
+      "count": 1,
+      "story": {
+        "title": "Eastern Libya’s new military commander Saddam Haftar takes oath",
+        "description": "Eastern Libya’s new military commander Saddam Haftar takes oath",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Morocco",
+      "lat": 31.79,
+      "lon": -7.09,
+      "count": 1,
+      "story": {
+        "title": "Morocco’s Israel ties face public opposition over Gaza war",
+        "description": "Zineb Bentahila’s appointment as Morocco’s first ambassador to Israel renews opposition to normalisation amid Gaza war.",
+        "link": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Palestinian",
+      "lat": 31.9,
+      "lon": 35.2,
+      "count": 1,
+      "story": {
+        "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+        "description": "The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
+        "source": "Al Jazeera"
       }
     },
     {
@@ -489,66 +549,6 @@
         "description": "The Election Commission accused 77 people of colluding to buy and rig votes in the 2024 Senate election.",
         "link": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
         "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Istanbul",
-      "lat": 41.0,
-      "lon": 28.98,
-      "count": 1,
-      "story": {
-        "title": "Building in Istanbul collapses onto highway during demolition",
-        "description": "An 11-storey building collapsed onto a highway in Istanbul while it was undergoing controlled demolition.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/building-in-istanbul-collapses-onto-highway-during-demolition?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Greece",
-      "lat": 39.07,
-      "lon": 21.82,
-      "count": 1,
-      "story": {
-        "title": "Greek Migration Minister makes no apologies for ‘protecting its borders’",
-        "description": "Greece&#039;s migration minister defends his country’s policy to crackdown on asylum seekers and undocumented migrants.",
-        "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/28/greek-migration-minister-makes-no-apologies-for-protecting-its?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "New Delhi",
-      "lat": 28.6,
-      "lon": 77.2,
-      "count": 1,
-      "story": {
-        "title": "Indian students detained during protest against US strike on Cuba",
-        "description": "Indian police detained students in New Delhi as they protested the US attack on Cuba.",
-        "link": "https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Jerusalem",
-      "lat": 31.78,
-      "lon": 35.22,
-      "count": 1,
-      "story": {
-        "title": "Jerusalem Daily: political divisions spill into Israeli classrooms",
-        "description": "A teacher’s remarks about Arabs and anti-government protests have sparked a brawl between students in Israel.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Adelaide",
-      "lat": -34.93,
-      "lon": 138.6,
-      "count": 1,
-      "story": {
-        "title": "Heat beat Strikers in last-ball BBL thriller at Gabba",
-        "description": "The Brisbane Heat record a three-run victory over the Adelaide Strikers, with the match coming down to the final delivery.",
-        "link": "https://www.abc.net.au/news/2026-12-29/bbl-brisbane-heat-adelaide-strikers-three-run-win-gabba/107542122",
-        "source": "ABC News AU"
       }
     }
   ]
