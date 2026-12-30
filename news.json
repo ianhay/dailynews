@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:53:49+00:00",
+  "generated_at": "2026-12-30T22:42:21+00:00",
   "sources_ok": [
     "BBC News",
     "BBC Business",
@@ -12,9 +12,15 @@
   "sources_failed": [],
   "political": [
     {
-      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-      "description": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "description": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "description": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+      "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
@@ -22,12 +28,6 @@
       "description": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
       "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
-    },
-    {
-      "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
-      "description": "Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
-      "source": "Al Jazeera"
     }
   ],
   "australia": [
@@ -38,15 +38,15 @@
       "source": "BBC News"
     },
     {
-      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-      "description": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
-      "link": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "description": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+      "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
-      "title": "Resident investigated after eight killed in German building collapse",
-      "description": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.",
-      "link": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
+      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+      "description": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
+      "link": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ],
@@ -72,22 +72,10 @@
   ],
   "places": [
     {
-      "name": "Australia",
-      "lat": -25.0,
-      "lon": 133.0,
-      "count": 12,
-      "story": {
-        "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
-        "description": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
-        "link": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
       "name": "Cuba",
       "lat": 21.52,
       "lon": -77.78,
-      "count": 11,
+      "count": 19,
       "story": {
         "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
         "description": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
@@ -96,26 +84,38 @@
       }
     },
     {
-      "name": "Russia",
-      "lat": 61.5,
-      "lon": 90.0,
-      "count": 11,
+      "name": "Australia",
+      "lat": -25.0,
+      "lon": 133.0,
+      "count": 16,
       "story": {
-        "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-        "description": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-        "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+        "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+        "description": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
+        "link": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
     {
-      "name": "Ukraine",
-      "lat": 49.0,
-      "lon": 31.0,
-      "count": 7,
+      "name": "Russia",
+      "lat": 61.5,
+      "lon": 90.0,
+      "count": 10,
       "story": {
-        "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-        "description": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-        "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+        "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+        "description": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+        "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Havana",
+      "lat": 23.13,
+      "lon": -82.38,
+      "count": 10,
+      "story": {
+        "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+        "description": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+        "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -123,7 +123,7 @@
       "name": "China",
       "lat": 35.0,
       "lon": 105.0,
-      "count": 7,
+      "count": 9,
       "story": {
         "title": "New Dune film to be released in China despite cancellation of premiere",
         "description": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
@@ -132,27 +132,51 @@
       }
     },
     {
-      "name": "Iran",
-      "lat": 32.0,
-      "lon": 53.0,
+      "name": "Ukraine",
+      "lat": 49.0,
+      "lon": 31.0,
+      "count": 8,
+      "story": {
+        "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+        "description": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+        "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Israel",
+      "lat": 31.5,
+      "lon": 34.75,
       "count": 7,
       "story": {
-        "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
-        "description": "Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.",
-        "link": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
+        "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
+        "description": "The Democrat&#039;s appointment to the Foreign Relations Committee highlights party divisions over Israel and Gaza.",
+        "link": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "India",
-      "lat": 21.0,
-      "lon": 78.0,
+      "name": "Sydney",
+      "lat": -33.87,
+      "lon": 151.21,
+      "count": 7,
+      "story": {
+        "title": "Black Caps claim they have 'a lot of gas' as they chase rare series win",
+        "description": "New Zealand captain Tom Latham says he is confident his side can secure a Test series victory over Australia in Sydney.",
+        "link": "https://www.abc.net.au/news/2026-12-31/cricket-black-caps-new-zealand-australia-test-series/107546752",
+        "source": "ABC News AU"
+      }
+    },
+    {
+      "name": "Iran",
+      "lat": 32.0,
+      "lon": 53.0,
       "count": 6,
       "story": {
-        "title": "India's biggest corporate feuds that went public in 2026",
-        "description": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
-        "link": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business"
+        "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
+        "description": "A report says Israel shared intelligence with Trump in June 2025, indicating that Iran had provided drones to Cuba.",
+        "link": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss",
+        "source": "Al Jazeera"
       }
     },
     {
@@ -168,46 +192,46 @@
       }
     },
     {
-      "name": "Kyiv",
-      "lat": 50.45,
-      "lon": 30.52,
+      "name": "India",
+      "lat": 21.0,
+      "lon": 78.0,
       "count": 5,
       "story": {
-        "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-        "description": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-        "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
+        "title": "India's biggest corporate feuds that went public in 2026",
+        "description": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+        "link": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
       }
     },
     {
-      "name": "Sydney",
-      "lat": -33.87,
-      "lon": 151.21,
-      "count": 5,
-      "story": {
-        "title": "Denied the epic finish, Australia and NZ leave MCG with contrasting emotions",
-        "description": "Ill-timed rain ruined what could have been a classic finish at the MCG but, despite the stalemate, Australia and New Zealand will head to Sydney with very different emotions.",
-        "link": "https://www.abc.net.au/news/2026-12-30/australia-new-zealand-boxing-day-test-day-five-analysis/107545452",
-        "source": "ABC News AU"
-      }
-    },
-    {
-      "name": "Havana",
-      "lat": 23.13,
-      "lon": -82.38,
+      "name": "Lebanon",
+      "lat": 33.85,
+      "lon": 35.86,
       "count": 4,
       "story": {
-        "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-        "description": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-        "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
+        "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+        "description": "The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found.",
+        "link": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Washington",
+      "lat": 38.9,
+      "lon": -77.03,
+      "count": 4,
+      "story": {
+        "title": "Cuban president says US claims of drone threat ‘completely ridiculous’",
+        "description": "Experts say images shared by Washington of drones it targeted do not have major offensive capabilities.",
+        "link": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss",
+        "source": "Al Jazeera"
       }
     },
     {
       "name": "South Korea",
       "lat": 36.5,
       "lon": 127.9,
-      "count": 4,
+      "count": 3,
       "story": {
         "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
         "description": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
@@ -216,38 +240,38 @@
       }
     },
     {
-      "name": "Singapore",
-      "lat": 1.35,
-      "lon": 103.82,
-      "count": 4,
+      "name": "Kyiv",
+      "lat": 50.45,
+      "lon": 30.52,
+      "count": 3,
       "story": {
-        "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
-        "description": "A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner.",
-        "link": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss",
+        "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+        "description": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.",
+        "link": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
     {
-      "name": "Moscow",
-      "lat": 55.75,
-      "lon": 37.6,
+      "name": "Gaza",
+      "lat": 31.5,
+      "lon": 34.47,
       "count": 3,
       "story": {
-        "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-        "description": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-        "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
+        "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
+        "description": "The Democrat&#039;s appointment to the Foreign Relations Committee highlights party divisions over Israel and Gaza.",
+        "link": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
+        "source": "Al Jazeera"
       }
     },
     {
-      "name": "Melbourne",
-      "lat": -37.81,
-      "lon": 144.96,
+      "name": "Perth",
+      "lat": -31.95,
+      "lon": 115.86,
       "count": 3,
       "story": {
-        "title": "Cadibarra wins Line Honours in revised Melbourne to Hobart yacht race",
-        "description": "Cadibarra, skippered by Paul Roberts, has secured Line Honours at the Melbourne to Hobart Yacht Race.",
-        "link": "https://www.abc.net.au/news/2026-12-30/cadibarra-wins-line-honours-in-revised-melbourne-to-hobart/107545906",
+        "title": "Fast-finishing Lynx ends WNBL losing run against Venom",
+        "description": "Chinese star Han Xu's return to Western Australia ends in heartache after the Perth Lynx digs deep to beat Geelong Venom in a back-and-forth encounter.",
+        "link": "https://www.abc.net.au/news/2026-12-31/perth-lynx-beats-geelong-venom-wnbl/107546860",
         "source": "ABC News AU"
       }
     },
@@ -261,6 +285,18 @@
         "description": "All five crew members are now dead - investigators are trying to determine the cause of the crash.",
         "link": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
+      }
+    },
+    {
+      "name": "Singapore",
+      "lat": 1.35,
+      "lon": 103.82,
+      "count": 2,
+      "story": {
+        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "description": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+        "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
       }
     },
     {
@@ -288,62 +324,50 @@
       }
     },
     {
-      "name": "Baghdad",
-      "lat": 33.31,
-      "lon": 44.36,
+      "name": "Beijing",
+      "lat": 39.9,
+      "lon": 116.4,
       "count": 2,
       "story": {
-        "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
-        "description": "Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.",
-        "link": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
+        "title": "US and China agree to extend trade truce by six months",
+        "description": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+        "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      }
+    },
+    {
+      "name": "Sudan",
+      "lat": 12.86,
+      "lon": 30.22,
+      "count": 2,
+      "story": {
+        "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
+        "description": "Sudan&#039;s foreign minister has accused Ethiopia of allowing its territory to be used for attacks.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Iraq",
-      "lat": 33.22,
-      "lon": 43.68,
+      "name": "Ethiopia",
+      "lat": 9.15,
+      "lon": 40.49,
       "count": 2,
       "story": {
-        "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
-        "description": "Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.",
-        "link": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
+        "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
+        "description": "Sudan&#039;s foreign minister has accused Ethiopia of allowing its territory to be used for attacks.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Israel",
-      "lat": 31.5,
-      "lon": 34.75,
+      "name": "Palestinian",
+      "lat": 31.9,
+      "lon": 35.2,
       "count": 2,
       "story": {
-        "title": "Israel joining UNICEF board despite killing more than 20,000 children",
-        "description": "Israel will join UNICEF’s executive board from January 1st, despite killing nearly 22,000 Palestinian children.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/israel-joining-unicef-board-despite-killing-more-than-20000-children?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Gaza",
-      "lat": 31.5,
-      "lon": 34.47,
-      "count": 2,
-      "story": {
-        "title": "Why is Israel joining UNICEF’s board despite killing 21,000 children?",
-        "description": "Israel joins executive board of UN children&#039;s division, sparking outrage over grave violations against children in Gaza.",
-        "link": "https://www.aljazeera.com/news/2026/12/30/why-is-israel-joining-unicefs-board-despite-killing-21000-children?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Bangladesh",
-      "lat": 23.68,
-      "lon": 90.36,
-      "count": 2,
-      "story": {
-        "title": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
-        "description": "Authorities say the operation is aimed at eliminating &#039;terrorism&#039; after former PM&#039;s attempted return triggered violence.",
-        "link": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
+        "title": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
+        "description": "Democratic representatives say that Israel must release US citizen detained without charge while visiting family.",
+        "link": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
@@ -353,10 +377,70 @@
       "lon": 12.5,
       "count": 2,
       "story": {
-        "title": "Italy reports surge in cyberattacks on banks, energy and IT firms",
-        "description": "",
-        "link": "https://www.channelnewsasia.com/business/italy-reports-surge-in-cyberattacks-banks-energy-and-it-firms-6743481",
-        "source": "CNA"
+        "title": "Greece to enforce social media ban for under-15s from January 1",
+        "description": "Countries including Australia, the UK, Italy, France and Norway have already adopted or announced bans on social media.",
+        "link": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Norway",
+      "lat": 60.47,
+      "lon": 8.47,
+      "count": 2,
+      "story": {
+        "title": "Greece to enforce social media ban for under-15s from January 1",
+        "description": "Countries including Australia, the UK, Italy, France and Norway have already adopted or announced bans on social media.",
+        "link": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Kremlin",
+      "lat": 55.75,
+      "lon": 37.62,
+      "count": 2,
+      "story": {
+        "title": "New Ukraine peace talks possible in January, Kremlin says",
+        "description": "President Vladimir Putin called President Trump to tell him he wants a &#039;comprehensive&#039; settlement, not just a pause.",
+        "link": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Venezuela",
+      "lat": 6.4,
+      "lon": -66.6,
+      "count": 2,
+      "story": {
+        "title": "Trump says the US made billions in Venezuela. Is Cuba next?",
+        "description": "Havana&#039;s state-owned cobalt and nickel reserves are among the resources Trump could target for investment.",
+        "link": "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Spain",
+      "lat": 40.46,
+      "lon": -3.7,
+      "count": 2,
+      "story": {
+        "title": "Spain’s king nominates right-wing leader to face parliamentary PM vote",
+        "description": "The leader of the far-right Vox party has pledged its full support for the right-wing People’s Party&#039;s candidate.",
+        "link": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Moscow",
+      "lat": 55.75,
+      "lon": 37.6,
+      "count": 2,
+      "story": {
+        "title": "Germany: Federal prosecutors take over Russia-linked arson plot probe",
+        "description": "Two Latvian men are accused of planning an arson attack on a defense plant at the behest of Moscow.",
+        "link": "https://www.dw.com/en/germany-federal-prosecutors-take-over-russia-linked-arson-plot-probe/a-80319659?maca=en-rss-en-all-1573-rdf",
+        "source": "DW"
       }
     },
     {
@@ -396,147 +480,15 @@
       }
     },
     {
-      "name": "Beijing",
-      "lat": 39.9,
-      "lon": 116.4,
+      "name": "Taiwan",
+      "lat": 23.7,
+      "lon": 121.0,
       "count": 1,
       "story": {
-        "title": "US and China agree to extend trade truce by six months",
-        "description": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-        "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business"
-      }
-    },
-    {
-      "name": "Sudan",
-      "lat": 12.86,
-      "lon": 30.22,
-      "count": 1,
-      "story": {
-        "title": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
-        "description": "Sudan&#039;s foreign minister told Al Jazeera that they have &#039;neutralised&#039; the group that attacked its border with Ethiopia.",
-        "link": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
+        "title": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
+        "description": "Trump seems to have thrown his weight behind Beijing on the issue.",
+        "link": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
         "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Ethiopia",
-      "lat": 9.15,
-      "lon": 40.49,
-      "count": 1,
-      "story": {
-        "title": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
-        "description": "Sudan&#039;s foreign minister told Al Jazeera that they have &#039;neutralised&#039; the group that attacked its border with Ethiopia.",
-        "link": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Palestinian",
-      "lat": 31.9,
-      "lon": 35.2,
-      "count": 1,
-      "story": {
-        "title": "Israel joining UNICEF board despite killing more than 20,000 children",
-        "description": "Israel will join UNICEF’s executive board from January 1st, despite killing nearly 22,000 Palestinian children.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/israel-joining-unicef-board-despite-killing-more-than-20000-children?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Brazil",
-      "lat": -14.2,
-      "lon": -51.9,
-      "count": 1,
-      "story": {
-        "title": "Santos goalkeeper Diogenes dies aged 25 after speedboat accident in Brazil",
-        "description": "Diogenes became a regular starter in 2026, making 14 ‌league appearances during the season.",
-        "link": "https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Beirut",
-      "lat": 33.9,
-      "lon": 35.5,
-      "count": 1,
-      "story": {
-        "title": "Tensions flare in Beirut as Hezbollah supporters block major roads",
-        "description": "Major roads in Beirut have reopened following renewed protests by Hezbollah supporters.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tensions-flare-in-beirut-as-hezbollah-supporters-block-major-roads?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Argentina",
-      "lat": -38.4,
-      "lon": -63.6,
-      "count": 1,
-      "story": {
-        "title": "Giant hailstones pelt Argentina during severe storm",
-        "description": "Giant hailstones battered the city of Cordoba during a powerful storm, as torrential rain dumped 43mm in 35 minutes.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/giant-hailstones-pelt-argentina-during-severe-storm?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Dubai",
-      "lat": 25.2,
-      "lon": 55.27,
-      "count": 1,
-      "story": {
-        "title": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking",
-        "description": "Prosecutors say they discovered video material produced by the man intended to promote al-Qaeda.",
-        "link": "https://www.aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Thailand",
-      "lat": 15.87,
-      "lon": 100.99,
-      "count": 1,
-      "story": {
-        "title": "US says it grounded flight of holidaying Iranian soldiers in Thailand",
-        "description": "The US says it has helped Thailand prevent members of Iran's Islamic Revolutionary Guard Corp return home from a holiday in Phuket by grounding their flight.",
-        "link": "https://www.abc.net.au/news/2026-12-30/iran-linked-flights-grounded-in-phuket-us-says/107545732",
-        "source": "ABC News AU"
-      }
-    },
-    {
-      "name": "Adelaide",
-      "lat": -34.93,
-      "lon": 138.6,
-      "count": 1,
-      "story": {
-        "title": "Adelaide man charged with explosive and attempted arson offences",
-        "description": "An Adelaide vet has been refused bail after he was charged with offences including possessing supplies or taking steps to manufacture an explosive and being unlawfully on premises at the edge of the city's CBD.",
-        "link": "https://www.abc.net.au/news/2026-12-30/sa-man-charged-with-possessing-explosive-device-attempt-arson/107545652",
-        "source": "ABC News AU"
-      }
-    },
-    {
-      "name": "New Zealand",
-      "lat": -41.0,
-      "lon": 174.0,
-      "count": 1,
-      "story": {
-        "title": "Denied the epic finish, Australia and NZ leave MCG with contrasting emotions",
-        "description": "Ill-timed rain ruined what could have been a classic finish at the MCG but, despite the stalemate, Australia and New Zealand will head to Sydney with very different emotions.",
-        "link": "https://www.abc.net.au/news/2026-12-30/australia-new-zealand-boxing-day-test-day-five-analysis/107545452",
-        "source": "ABC News AU"
-      }
-    },
-    {
-      "name": "Perth",
-      "lat": -31.95,
-      "lon": 115.86,
-      "count": 1,
-      "story": {
-        "title": "Andrew Forrest-backed $400m shopping centre refurb continues to lag",
-        "description": "The Lord Mayor says he is optimistic about the business outlook for Perth's CBD amid a wave of retailer closures, as he insists his council is functioning.",
-        "link": "https://www.abc.net.au/news/2026-12-30/bruce-reynolds-optimistic-about-perth-cbd-future-david-jones/107545646",
-        "source": "ABC News AU"
       }
     },
     {
@@ -545,10 +497,58 @@
       "lon": -74.3,
       "count": 1,
       "story": {
-        "title": "Christmas Eve cocaine haul worth $60 million, police say",
-        "description": "Authorities found 200kg of drugs inside five duffel bags sent to Melbourne from a Colombian crime syndicate.",
-        "link": "https://www.abc.net.au/news/2026-12-30/200-kilogram-colombian-cocaine-haul-in-melbourne/107545720",
-        "source": "ABC News AU"
+        "title": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
+        "description": "President Abelardo de la Espriella has blamed Cuba for supporting groups allegedly behind a series of attacks.",
+        "link": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Tripoli",
+      "lat": 32.89,
+      "lon": 13.19,
+      "count": 1,
+      "story": {
+        "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+        "description": "The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found.",
+        "link": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "France",
+      "lat": 46.6,
+      "lon": 2.2,
+      "count": 1,
+      "story": {
+        "title": "Greece to enforce social media ban for under-15s from January 1",
+        "description": "Countries including Australia, the UK, Italy, France and Norway have already adopted or announced bans on social media.",
+        "link": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Greece",
+      "lat": 39.07,
+      "lon": 21.82,
+      "count": 1,
+      "story": {
+        "title": "Greece to enforce social media ban for under-15s from January 1",
+        "description": "Countries including Australia, the UK, Italy, France and Norway have already adopted or announced bans on social media.",
+        "link": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Jerusalem",
+      "lat": 31.78,
+      "lon": 35.22,
+      "count": 1,
+      "story": {
+        "title": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
+        "description": "Israel is set to join UNICEF’s Executive Board despite its military killing more than 20,000 Palestinian children in Gaz",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss",
+        "source": "Al Jazeera"
       }
     }
   ]
