@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T12:02:35+00:00",
+  "generated_at": "2026-12-31T20:05:45+00:00",
   "sources_ok": [
     "BBC News",
     "BBC Business",
@@ -12,8 +12,8 @@
   "sources_failed": [],
   "political": [
     {
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
-      "description": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "description": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
       "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
@@ -24,13 +24,19 @@
       "source": "BBC News"
     },
     {
-      "title": "Turkiye expects return to F-35 programme after removal of S-400s",
-      "description": "Ankara says it expects US to lift sanctions, restrictions on Turkiye after Russia&#039;s S-400 systems left the country.",
-      "link": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
+      "title": "2026 in review: Wars, elections and the year’s biggest stories",
+      "description": "From the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
       "source": "Al Jazeera"
     }
   ],
   "australia": [
+    {
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "description": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
     {
       "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
       "description": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
@@ -41,12 +47,6 @@
       "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
       "description": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
       "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-      "description": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-      "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ],
@@ -64,10 +64,10 @@
       "source": "BBC Business"
     },
     {
-      "title": "US and China agree to extend trade truce by six months",
-      "description": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business"
+      "title": "What’s next for the global economy in 2027?",
+      "description": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
+      "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
+      "source": "Al Jazeera"
     }
   ],
   "places": [
@@ -75,7 +75,7 @@
       "name": "Australia",
       "lat": -25.0,
       "lon": 133.0,
-      "count": 14,
+      "count": 18,
       "story": {
         "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
         "description": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
@@ -84,10 +84,46 @@
       }
     },
     {
+      "name": "Cuba",
+      "lat": 21.52,
+      "lon": -77.78,
+      "count": 9,
+      "story": {
+        "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+        "description": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+        "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Ukraine",
+      "lat": 49.0,
+      "lon": 31.0,
+      "count": 8,
+      "story": {
+        "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+        "description": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+        "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Iran",
+      "lat": 32.0,
+      "lon": 53.0,
+      "count": 6,
+      "story": {
+        "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+        "description": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+        "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
       "name": "India",
       "lat": 21.0,
       "lon": 78.0,
-      "count": 7,
+      "count": 6,
       "story": {
         "title": "India's biggest corporate feuds that went public in 2026",
         "description": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
@@ -96,39 +132,15 @@
       }
     },
     {
-      "name": "Cuba",
-      "lat": 21.52,
-      "lon": -77.78,
+      "name": "Israel",
+      "lat": 31.5,
+      "lon": 34.75,
       "count": 6,
       "story": {
-        "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-        "description": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-        "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "China",
-      "lat": 35.0,
-      "lon": 105.0,
-      "count": 6,
-      "story": {
-        "title": "New Dune film to be released in China despite cancellation of premiere",
-        "description": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
-        "link": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Sydney",
-      "lat": -33.87,
-      "lon": 151.21,
-      "count": 6,
-      "story": {
-        "title": "BCI Origami crew presented with Sydney Hobart trophy after 'race for everyone'",
-        "description": "The crew of New Caledonian yacht BCI Origami has been presented with the trophy for Overall Honours. Meanwhile in the Melbourne to Hobart Yacht Race, Line Honours winner Cadibarra has also been named Overall winner.",
-        "link": "https://www.abc.net.au/news/2026-12-31/sydney-hobart-2026-bci-origami-overall-winners-trophy/107546930",
-        "source": "ABC News AU"
+        "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
+        "description": "Rights office says killings, displacement and annexation of Palestinian land persisted through December with impunity.",
+        "link": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
+        "source": "Al Jazeera"
       }
     },
     {
@@ -137,32 +149,20 @@
       "lon": 10.4,
       "count": 6,
       "story": {
-        "title": "Germany news: Revelers and police prep for NYE celebrations",
-        "description": "As millions are expected to party into the new year, German police are wary of potential sporadic violence and are increasing their presence in cities. In Essen, a rare set of triplets was born. Follow DW for more.",
-        "link": "https://www.dw.com/en/germany-news-revelers-and-police-prep-for-nye-celebrations/live-80324353?maca=en-rss-en-all-1573-rdf",
+        "title": "Why the synthesizer is the 2027 Instrument of the Year",
+        "description": "The synthesizer is a pop music mainstay that is being celebrated in Germany throughout 2027 for bringing people and cultures together. And anyone can play.",
+        "link": "https://www.dw.com/en/why-the-synthesizer-is-the-2027-instrument-of-the-year/a-80273830?maca=en-rss-en-all-1573-rdf",
         "source": "DW"
-      }
-    },
-    {
-      "name": "Iran",
-      "lat": 32.0,
-      "lon": 53.0,
-      "count": 5,
-      "story": {
-        "title": "Oil prices spike after reports Trump considering new strikes on Iran",
-        "description": "Brent crude rises more than 4 percent following reports the Trump administration could resume major combat operations.",
-        "link": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
-        "source": "Al Jazeera"
       }
     },
     {
       "name": "Russia",
       "lat": 61.5,
       "lon": 90.0,
-      "count": 4,
+      "count": 5,
       "story": {
-        "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
-        "description": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+        "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+        "description": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
         "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
@@ -171,12 +171,24 @@
       "name": "Havana",
       "lat": 23.13,
       "lon": -82.38,
-      "count": 4,
+      "count": 5,
       "story": {
         "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
         "description": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
         "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
+      }
+    },
+    {
+      "name": "Sydney",
+      "lat": -33.87,
+      "lon": 151.21,
+      "count": 5,
+      "story": {
+        "title": "World welcomes 2027 with fireworks, music and traditional ceremonies",
+        "description": "Kiribati leads the way as celebrations move across time zones, from Sydney Harbour to New York’s Times Square.",
+        "link": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss",
+        "source": "Al Jazeera"
       }
     },
     {
@@ -192,38 +204,62 @@
       }
     },
     {
-      "name": "Singapore",
-      "lat": 1.35,
-      "lon": 103.82,
+      "name": "China",
+      "lat": 35.0,
+      "lon": 105.0,
       "count": 4,
       "story": {
-        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-        "description": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-        "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business"
-      }
-    },
-    {
-      "name": "Ukraine",
-      "lat": 49.0,
-      "lon": 31.0,
-      "count": 3,
-      "story": {
-        "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
-        "description": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-        "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+        "title": "New Dune film to be released in China despite cancellation of premiere",
+        "description": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
+        "link": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
     {
-      "name": "Mexico",
-      "lat": 23.6,
-      "lon": -102.5,
+      "name": "South Korea",
+      "lat": 36.5,
+      "lon": 127.9,
+      "count": 3,
+      "story": {
+        "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+        "description": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
+        "link": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Gaza",
+      "lat": 31.5,
+      "lon": 34.47,
+      "count": 3,
+      "story": {
+        "title": "2026 in review: Wars, elections and the year’s biggest stories",
+        "description": "From the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Madrid",
+      "lat": 40.42,
+      "lon": -3.7,
+      "count": 3,
+      "story": {
+        "title": "Real Madrid's Endrick to undergo foot surgery, club says",
+        "description": "",
+        "link": "https://www.channelnewsasia.com/sport/real-madrids-endrick-undergo-foot-surgery-club-says-6745176",
+        "source": "CNA"
+      }
+    },
+    {
+      "name": "Washington",
+      "lat": 38.9,
+      "lon": -77.03,
       "count": 2,
       "story": {
-        "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-        "description": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
-        "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+        "title": "Trump signs legislation to ban Chinese cars from US market",
+        "description": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+        "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -252,15 +288,15 @@
       }
     },
     {
-      "name": "South Korea",
-      "lat": 36.5,
-      "lon": 127.9,
+      "name": "Singapore",
+      "lat": 1.35,
+      "lon": 103.82,
       "count": 2,
       "story": {
-        "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-        "description": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
-        "link": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
+        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "description": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+        "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
       }
     },
     {
@@ -288,74 +324,50 @@
       }
     },
     {
-      "name": "Gaza",
-      "lat": 31.5,
-      "lon": 34.47,
+      "name": "Palestinian",
+      "lat": 31.9,
+      "lon": 35.2,
       "count": 2,
       "story": {
-        "title": "Palestinians hope 2027 finally brings peace after years of Israel’s war",
-        "description": "After more than three years of Israel’s genocidal war on Gaza, Palestinians are hoping 2027 brings peace and security.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/palestinians-hope-2027-finally-brings-peace-after-years-of-israels-war?traffic_source=rss",
+        "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
+        "description": "Rights office says killings, displacement and annexation of Palestinian land persisted through December with impunity.",
+        "link": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Israel",
-      "lat": 31.5,
-      "lon": 34.75,
+      "name": "France",
+      "lat": 46.6,
+      "lon": 2.2,
       "count": 2,
       "story": {
-        "title": "Palestinians hope 2027 finally brings peace after years of Israel’s war",
-        "description": "After more than three years of Israel’s genocidal war on Gaza, Palestinians are hoping 2027 brings peace and security.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/palestinians-hope-2027-finally-brings-peace-after-years-of-israels-war?traffic_source=rss",
+        "title": "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’",
+        "description": "Isabelle Defourny says the appointment contradicts the UN&#039;s mission, as Israel prepares to begin yearlong term.",
+        "link": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Lebanon",
-      "lat": 33.85,
-      "lon": 35.86,
+      "name": "Adelaide",
+      "lat": -34.93,
+      "lon": 138.6,
       "count": 2,
       "story": {
-        "title": "Hezbollah protesters block roads near Lebanon’s central bank",
-        "description": "The Central Bank of Lebanon has been at the heart of the ongoing dispute between Hezbollah and government.",
-        "link": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Melbourne",
-      "lat": -37.81,
-      "lon": 144.96,
-      "count": 2,
-      "story": {
-        "title": "Melbourne to Hobart yacht race decided by just 59 seconds",
-        "description": "Godzilla's giant effort has fallen just short in the Melbourne to Hobart yacht race.",
-        "link": "https://www.abc.net.au/news/2026-12-31/melbourne-to-hobart-yacht-race-decided-by-just-59-seconds/107547844",
+        "title": "Stokes shines as Strikers smash Stars to claim BBL's top spot",
+        "description": "Ben Stokes's all-round genius lifts the Strikers to a 64-run trouncing of the Stars in front of a bumper crowd in Adelaide.",
+        "link": "https://www.abc.net.au/news/2027-01-01/bbl-adelaide-strikers-melbourne-stars-ben-stokes-new-years-eve/107549078",
         "source": "ABC News AU"
       }
     },
     {
-      "name": "New Zealand",
-      "lat": -41.0,
-      "lon": 174.0,
-      "count": 2,
-      "story": {
-        "title": "Injured Aussie pair 'touch and go' to face Black Caps in series finale",
-        "description": "Australia may make two changes for the fourth and final Test against New Zealand, with Mitchell Starc and Matt Renshaw needing to prove their fitness if they are to return.",
-        "link": "https://www.abc.net.au/news/2026-12-31/australia-new-zealand-black-caps-scg-test-starc-renshaw/107547478",
-        "source": "ABC News AU"
-      }
-    },
-    {
-      "name": "Washington",
-      "lat": 38.9,
-      "lon": -77.03,
+      "name": "Mexico",
+      "lat": 23.6,
+      "lon": -102.5,
       "count": 1,
       "story": {
-        "title": "Trump signs legislation to ban Chinese cars from US market",
-        "description": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-        "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+        "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+        "description": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
+        "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -368,18 +380,6 @@
         "title": "Corsican crime figure shot dead in French Riviera",
         "description": "Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes.",
         "link": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Kyiv",
-      "lat": 50.45,
-      "lon": 30.52,
-      "count": 1,
-      "story": {
-        "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
-        "description": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.",
-        "link": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -408,110 +408,110 @@
       }
     },
     {
+      "name": "Khartoum",
+      "lat": 15.5,
+      "lon": 32.55,
+      "count": 1,
+      "story": {
+        "title": "Could the war in Sudan spread beyond its borders?",
+        "description": "Tensions between Khartoum and Addis Ababa are surging.",
+        "link": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Addis Ababa",
+      "lat": 9.03,
+      "lon": 38.74,
+      "count": 1,
+      "story": {
+        "title": "Could the war in Sudan spread beyond its borders?",
+        "description": "Tensions between Khartoum and Addis Ababa are surging.",
+        "link": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
       "name": "Beijing",
       "lat": 39.9,
       "lon": 116.4,
       "count": 1,
       "story": {
-        "title": "US and China agree to extend trade truce by six months",
-        "description": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-        "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business"
-      }
-    },
-    {
-      "name": "Egypt",
-      "lat": 26.8,
-      "lon": 30.8,
-      "count": 1,
-      "story": {
-        "title": "Mohamed Salah Avenue: Mayor defends call to rename street after footballer",
-        "description": "Egyptian striker has helped Turkish Super League team Trabzonspor in their title challenge.",
-        "link": "https://www.aljazeera.com/sports/2026/12/31/mohamed-salah-street-trabzon-turkiye-football-super-lig?traffic_source=rss",
+        "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
+        "description": "The new legislation expands restrictions on foreign involvement in the US auto industry, drawing criticism from Beijing.",
+        "link": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Ankara",
-      "lat": 39.93,
-      "lon": 32.86,
+      "name": "Lebanon",
+      "lat": 33.85,
+      "lon": 35.86,
       "count": 1,
       "story": {
-        "title": "Turkiye expects return to F-35 programme after removal of S-400s",
-        "description": "Ankara says it expects US to lift sanctions, restrictions on Turkiye after Russia&#039;s S-400 systems left the country.",
-        "link": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
+        "title": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
+        "description": "US and Israeli pressure, as well as calls from inside Lebanon, are increasing for the LAF to confront Hezbollah.",
+        "link": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Hungary",
-      "lat": 47.16,
-      "lon": 19.5,
+      "name": "Venezuela",
+      "lat": 6.4,
+      "lon": -66.6,
       "count": 1,
       "story": {
-        "title": "Man kills 9-year-old Roma girl in Hungary after alleged racist threats",
-        "description": "Prime Minister Peter Magyar says man suspected of shooting dead a nine-year-old Roma girl posted racist threats online.",
-        "link": "https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats?traffic_source=rss",
+        "title": "2026 in review: Wars, elections and the year’s biggest stories",
+        "description": "From the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Istanbul",
-      "lat": 41.0,
-      "lon": 28.98,
+      "name": "Brazil",
+      "lat": -14.2,
+      "lon": -51.9,
       "count": 1,
       "story": {
-        "title": "Handala rises over Istanbul ahead of New Year’s Day Palestine march",
-        "description": "An 18-metre Handala balloon has been erected in Istanbul ahead of a New Year’s Day march for Palestine.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/handala-rises-over-istanbul-ahead-of-new-years-day-palestine-march?traffic_source=rss",
+        "title": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
+        "description": "Former leader sentenced for taking bribes from Brazilian construction giant Odebrecht during tenure from 2009 to 2014.",
+        "link": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Palestinian",
-      "lat": 31.9,
-      "lon": 35.2,
+      "name": "Iraq",
+      "lat": 33.22,
+      "lon": 43.68,
       "count": 1,
       "story": {
-        "title": "Palestinians hope 2027 finally brings peace after years of Israel’s war",
-        "description": "After more than three years of Israel’s genocidal war on Gaza, Palestinians are hoping 2027 brings peace and security.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/palestinians-hope-2027-finally-brings-peace-after-years-of-israels-war?traffic_source=rss",
+        "title": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
+        "description": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "United States",
-      "lat": 39.8,
-      "lon": -98.5,
+      "name": "Brisbane",
+      "lat": -27.47,
+      "lon": 153.03,
       "count": 1,
       "story": {
-        "title": "Shamans in Peru urge peace, warn of natural disasters in 2027",
-        "description": "A group of Shamans in Peru called for peace particularly between the United States and Cuba.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/shamans-in-peru-urge-peace-warn-of-natural-disasters-in-2027?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "Former number one starting quest for career grand slam in Brisbane",
+        "description": "Former world number one Iga Świątek will play the Brisbane International for the first time as she aims to add one elusive major title to her collection.",
+        "link": "https://www.abc.net.au/news/2027-01-01/iga-%C5%9Bwi%C4%85tek-begins-australian-open-preparation-brisbane/107548596",
+        "source": "ABC News AU"
       }
     },
     {
-      "name": "Peru",
-      "lat": -9.19,
-      "lon": -75.02,
+      "name": "Melbourne",
+      "lat": -37.81,
+      "lon": 144.96,
       "count": 1,
       "story": {
-        "title": "Shamans in Peru urge peace, warn of natural disasters in 2027",
-        "description": "A group of Shamans in Peru called for peace particularly between the United States and Cuba.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/shamans-in-peru-urge-peace-warn-of-natural-disasters-in-2027?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Adelaide",
-      "lat": -34.93,
-      "lon": 138.6,
-      "count": 1,
-      "story": {
-        "title": "Tributes for revered restaurateur who gave SA a taste of Vietnam",
-        "description": "A restaurateur who arrived in Australia as a refugee \"with nothing but the clothes on his back\" is being remembered for helping introduce Vietnamese culture and cuisine to Adelaide, following his death at the age of 82.",
-        "link": "https://www.abc.net.au/news/2026-12-31/vietnamese-restaurant-founder-phan-quang-dinh-remembered/107547462",
+        "title": "Murder file of Melbourne gangland figure released",
+        "description": "Michele Scriva was a key figure in the early days of Melbourne's mafia, but the murder that saw him sentenced to death had no links to the criminal underworld.",
+        "link": "https://www.abc.net.au/news/2027-01-01/vic-capital-file-released-michele-scriva/107527032",
         "source": "ABC News AU"
       }
     },
@@ -528,14 +528,14 @@
       }
     },
     {
-      "name": "France",
-      "lat": 46.6,
-      "lon": 2.2,
+      "name": "Hungary",
+      "lat": 47.16,
+      "lon": 19.5,
       "count": 1,
       "story": {
-        "title": "France under 'unprecedented' wave of AI-powered cyberattacks — PM",
-        "description": "AI was enabling cyberattacks on an \"industrial scale,\" according to French Prime Minister Sebastien Lecornu. The latest targets were the websites of the French National Assembly and a page on parliamentary elections.",
-        "link": "https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519?maca=en-rss-en-all-1573-rdf",
+        "title": "Hungary: Man shoots dead 9-year-old Roma girl",
+        "description": "A man suspected of posting racist threats on social media shot and killed a 9-year-old Roma girl in western Hungary. Prime Minister Peter Magyar has described the ‌attack as \"incomprehensible.\"",
+        "link": "https://www.dw.com/en/hungary-man-shoots-dead-9-year-old-roma-girl/a-80326055?maca=en-rss-en-all-1573-rdf",
         "source": "DW"
       }
     },
