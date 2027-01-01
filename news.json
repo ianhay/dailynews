@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:31:45+00:00",
+  "generated_at": "2027-01-01T18:00:18+00:00",
   "sources_ok": [
     "BBC News",
     "BBC Business",
@@ -12,25 +12,31 @@
   "sources_failed": [],
   "political": [
     {
+      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "description": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
       "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
       "description": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
       "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     },
     {
-      "title": "Latin America’s failure to stand together on Cuba emboldens Trump",
-      "description": "By acquiescing to US military interventionism, Latin American governments are putting their own sovereignty at risk.",
-      "link": "https://www.aljazeera.com/opinions/2027/1/1/latin-americas-failure-to-stand-together-on-cuba-emboldens-trump?traffic_source=rss",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
-      "description": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.",
-      "link": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+      "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
+      "description": "Many people remain missing after avalanches left Gund Gul Sheikh and Abdulahan villages cut off.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
       "source": "Al Jazeera"
     }
   ],
   "australia": [
+    {
+      "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+      "description": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
     {
       "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
       "description": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
@@ -38,15 +44,9 @@
       "source": "BBC News"
     },
     {
-      "title": "'The toughest year for Cubans' - BBC reports from Havana",
-      "description": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-      "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News"
-    },
-    {
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "description": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "description": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
       "source": "BBC News"
     }
   ],
@@ -75,7 +75,7 @@
       "name": "Australia",
       "lat": -25.0,
       "lon": 133.0,
-      "count": 16,
+      "count": 13,
       "story": {
         "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
         "description": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
@@ -84,14 +84,38 @@
       }
     },
     {
-      "name": "Cuba",
-      "lat": 21.52,
-      "lon": -77.78,
-      "count": 11,
+      "name": "Israel",
+      "lat": 31.5,
+      "lon": 34.75,
+      "count": 9,
       "story": {
-        "title": "'The toughest year for Cubans' - BBC reports from Havana",
-        "description": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-        "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+        "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+        "description": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+        "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "India",
+      "lat": 21.0,
+      "lon": 78.0,
+      "count": 8,
+      "story": {
+        "title": "India's biggest corporate feuds that went public in 2026",
+        "description": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+        "link": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      }
+    },
+    {
+      "name": "Gaza",
+      "lat": 31.5,
+      "lon": 34.47,
+      "count": 7,
+      "story": {
+        "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+        "description": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+        "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -99,7 +123,7 @@
       "name": "Iran",
       "lat": 32.0,
       "lon": 53.0,
-      "count": 8,
+      "count": 7,
       "story": {
         "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
         "description": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
@@ -108,10 +132,46 @@
       }
     },
     {
+      "name": "China",
+      "lat": 35.0,
+      "lon": 105.0,
+      "count": 7,
+      "story": {
+        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+        "description": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+        "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Cuba",
+      "lat": 21.52,
+      "lon": -77.78,
+      "count": 6,
+      "story": {
+        "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+        "description": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+        "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Canada",
+      "lat": 56.1,
+      "lon": -106.3,
+      "count": 6,
+      "story": {
+        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+        "description": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+        "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
       "name": "Ukraine",
       "lat": 49.0,
       "lon": 31.0,
-      "count": 8,
+      "count": 6,
       "story": {
         "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
         "description": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
@@ -132,70 +192,10 @@
       }
     },
     {
-      "name": "Havana",
-      "lat": 23.13,
-      "lon": -82.38,
-      "count": 5,
-      "story": {
-        "title": "'The toughest year for Cubans' - BBC reports from Havana",
-        "description": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-        "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Russia",
-      "lat": 61.5,
-      "lon": 90.0,
-      "count": 5,
-      "story": {
-        "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-        "description": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
-        "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "India",
-      "lat": 21.0,
-      "lon": 78.0,
-      "count": 5,
-      "story": {
-        "title": "India's biggest corporate feuds that went public in 2026",
-        "description": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
-        "link": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business"
-      }
-    },
-    {
-      "name": "China",
-      "lat": 35.0,
-      "lon": 105.0,
-      "count": 4,
-      "story": {
-        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-        "description": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-        "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Canada",
-      "lat": 56.1,
-      "lon": -106.3,
-      "count": 4,
-      "story": {
-        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-        "description": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-        "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
       "name": "Singapore",
       "lat": 1.35,
       "lon": 103.82,
-      "count": 4,
+      "count": 5,
       "story": {
         "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
         "description": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
@@ -204,26 +204,14 @@
       }
     },
     {
-      "name": "Sydney",
-      "lat": -33.87,
-      "lon": 151.21,
+      "name": "Russia",
+      "lat": 61.5,
+      "lon": 90.0,
       "count": 4,
       "story": {
-        "title": "Photos: World welcomes 2027 with fireworks, music and tradition",
-        "description": "From Auckland and Sydney to Hong Kong, Istanbul, Berlin, London and New York, a spectacular start to the new year.",
-        "link": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Israel",
-      "lat": 31.5,
-      "lon": 34.75,
-      "count": 3,
-      "story": {
-        "title": "Trump says US working to get stranded Americans out of Cuba",
-        "description": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-        "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+        "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+        "description": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+        "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -240,10 +228,58 @@
       }
     },
     {
+      "name": "Havana",
+      "lat": 23.13,
+      "lon": -82.38,
+      "count": 3,
+      "story": {
+        "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+        "description": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+        "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Istanbul",
+      "lat": 41.0,
+      "lon": 28.98,
+      "count": 3,
+      "story": {
+        "title": "Tens of thousands rally in Istanbul in support of Palestine",
+        "description": "Fourth New Year&#039;s Day rally in Turkiye calls for end to Israel&#039;s genocidal war in Gaza.",
+        "link": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Sydney",
+      "lat": -33.87,
+      "lon": 151.21,
+      "count": 3,
+      "story": {
+        "title": "'Second chance at life': Sydney woman speaks publicly after surviving shark attack",
+        "description": "Leah Stewart, 34, says she has been grateful for the support she has received while she focuses on her recovery.",
+        "link": "https://www.sbs.com.au/news/article/sydney-woman-leah-stewart-speaks-publicly-after-surviving-shark-attack-at-coogee/jkhc0zbaj",
+        "source": "SBS News"
+      }
+    },
+    {
+      "name": "Palestinian",
+      "lat": 31.9,
+      "lon": 35.2,
+      "count": 2,
+      "story": {
+        "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+        "description": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+        "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
       "name": "Turkey",
       "lat": 38.96,
       "lon": 35.24,
-      "count": 3,
+      "count": 2,
       "story": {
         "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
         "description": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
@@ -252,46 +288,58 @@
       }
     },
     {
-      "name": "Nigeria",
-      "lat": 9.1,
-      "lon": 8.7,
-      "count": 3,
+      "name": "Beijing",
+      "lat": 39.9,
+      "lon": 116.4,
+      "count": 2,
       "story": {
-        "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
-        "description": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
-        "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Gaza",
-      "lat": 31.5,
-      "lon": 34.47,
-      "count": 3,
-      "story": {
-        "title": "Israeli attacks in Gaza kill 14, including two children",
-        "description": "The dead include seven members of the same family, who were cousins of a Gaza-based Al Jazeera correspondent.",
-        "link": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
+        "title": "Cuba relying on China to develop drones, US intel assessment claims: Report",
+        "description": "The new report reveals Havana&#039;s growing military ties with Beijing amid growing questions over the US attack.",
+        "link": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Perth",
-      "lat": -31.95,
-      "lon": 115.86,
-      "count": 3,
+      "name": "Indonesia",
+      "lat": -2.5,
+      "lon": 118.0,
+      "count": 2,
       "story": {
-        "title": "Manhunt underway after woman killed, another injured in random attack",
-        "description": "Significant police resources are being sent to a \"serious incident\" in the Western Australian towns of Wagin and Dumbleyung, 230 kilometres south-east of Perth.",
-        "link": "https://www.abc.net.au/news/2027-01-01/police-respond-to-serious-incident-wagin-dumbleyung-/107550250",
-        "source": "ABC News AU"
+        "title": "New Year floods and landslides hit Indonesia",
+        "description": "Floods and landslides have affected at least six provinces in Indonesia, with at least five people killed",
+        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Netherlands",
+      "lat": 52.13,
+      "lon": 5.29,
+      "count": 2,
+      "story": {
+        "title": "Chaos erupts during Netherlands’ first NYE under fireworks ban",
+        "description": "Dozens were arrested in Rotterdam on NYE as people attacked police with fireworks.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chaos-erupts-during-netherlands-first-nye-under-fireworks-ban?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Brazil",
+      "lat": -14.2,
+      "lon": -51.9,
+      "count": 2,
+      "story": {
+        "title": "BYD ends 2026 as Brazil's fourth-largest automaker, nearly doubling market share",
+        "description": "",
+        "link": "https://www.channelnewsasia.com/business/byd-ends-2026-brazils-fourth-largest-automaker-nearly-doubling-market-share-6746021",
+        "source": "CNA"
       }
     },
     {
       "name": "Tehran",
       "lat": 35.7,
       "lon": 51.4,
-      "count": 2,
+      "count": 1,
       "story": {
         "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
         "description": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
@@ -303,36 +351,12 @@
       "name": "Sudan",
       "lat": 12.86,
       "lon": 30.22,
-      "count": 2,
+      "count": 1,
       "story": {
         "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
         "description": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
         "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
-      }
-    },
-    {
-      "name": "South Korea",
-      "lat": 36.5,
-      "lon": 127.9,
-      "count": 2,
-      "story": {
-        "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-        "description": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
-        "link": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Palestinian",
-      "lat": 31.9,
-      "lon": 35.2,
-      "count": 2,
-      "story": {
-        "title": "Eisenkot is carrying on Netanyahu’s settlement project",
-        "description": "Israel’s allies are rewarding a change in leadership without demanding a change in policy towards Palestinians.",
-        "link": "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss",
-        "source": "Al Jazeera"
       }
     },
     {
@@ -344,6 +368,18 @@
         "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
         "description": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
         "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Nigeria",
+      "lat": 9.1,
+      "lon": 8.7,
+      "count": 1,
+      "story": {
+        "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
+        "description": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+        "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -372,26 +408,14 @@
       }
     },
     {
-      "name": "Ethiopia",
-      "lat": 9.15,
-      "lon": 40.49,
+      "name": "Syria",
+      "lat": 34.8,
+      "lon": 38.9,
       "count": 1,
       "story": {
-        "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
-        "description": "Sudan said it has evidence of the RSF launching drone attacks from Ethiopia, raising fears of a larger conflict.",
-        "link": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Iraq",
-      "lat": 33.22,
-      "lon": 43.68,
-      "count": 1,
-      "story": {
-        "title": "Iraqi PM’s rift with key Shia alliance deepens amid disarmament push",
-        "description": "Ali al-Zaidi&#039;s efforts to curb Iranian influence are straining relations with the parties that backed his appointment.",
-        "link": "https://www.aljazeera.com/news/2027/1/1/disarmament-drive-deepens-rift-between-iraqi-pm-and-dominant-shia-alliance?traffic_source=rss",
+        "title": "Israeli tanks advance in southern Syria on first day of 2027",
+        "description": "Israeli tanks advanced into the Wadi al-Raqad area of Daraa on the first day of 2027",
+        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
@@ -401,118 +425,58 @@
       "lon": 35.5,
       "count": 1,
       "story": {
-        "title": "Hezbollah supporters protest disarmament on New Year’s Eve in Beirut",
-        "description": "Hezbollah supporters blocked major roads across Beirut and its southern suburbs.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hezbollah-supporters-protest-disarmament-on-new-years-eve-in-beirut?traffic_source=rss",
+        "title": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
+        "description": "Lebanese army says two people were arrested in connection with Thursday&#039;s Hezbollah protests in Beirut.",
+        "link": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Madrid",
-      "lat": 40.42,
-      "lon": -3.7,
+      "name": "Lebanon",
+      "lat": 33.85,
+      "lon": 35.86,
       "count": 1,
       "story": {
-        "title": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
-        "description": "Gabriel, tipped a future superstar, is expected to join Real Madrid&#039;s reserve team, which plays in the third division.",
-        "link": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
+        "title": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
+        "description": "Lebanese army says two people were arrested in connection with Thursday&#039;s Hezbollah protests in Beirut.",
+        "link": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "London",
-      "lat": 51.5,
-      "lon": -0.12,
+      "name": "Peru",
+      "lat": -9.19,
+      "lon": -75.02,
       "count": 1,
       "story": {
-        "title": "Photos: World welcomes 2027 with fireworks, music and tradition",
-        "description": "From Auckland and Sydney to Hong Kong, Istanbul, Berlin, London and New York, a spectacular start to the new year.",
-        "link": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss",
+        "title": "Family rush to rescue coffin as floods sweep away funeral vehicle in Peru",
+        "description": "Relatives and neighbours waded through waist-deep floodwaters in Tambogrande, northern Peru, to retrieve a coffin",
+        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/family-rush-to-rescue-coffin-as-floods-sweep-away-funeral-vehicle-in-peru?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Berlin",
-      "lat": 52.52,
-      "lon": 13.4,
+      "name": "Qatar",
+      "lat": 25.35,
+      "lon": 51.18,
       "count": 1,
       "story": {
-        "title": "Photos: World welcomes 2027 with fireworks, music and tradition",
-        "description": "From Auckland and Sydney to Hong Kong, Istanbul, Berlin, London and New York, a spectacular start to the new year.",
-        "link": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss",
+        "title": "Iran to host meeting with five regional countries: Why it matters",
+        "description": "Qatar’s Emir spoke with Trump on Thursday as Washington sent mixed messages about renewed strikes on Iran.",
+        "link": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Istanbul",
-      "lat": 41.0,
-      "lon": 28.98,
+      "name": "Taiwan",
+      "lat": 23.7,
+      "lon": 121.0,
       "count": 1,
       "story": {
-        "title": "Photos: World welcomes 2027 with fireworks, music and tradition",
-        "description": "From Auckland and Sydney to Hong Kong, Istanbul, Berlin, London and New York, a spectacular start to the new year.",
-        "link": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Hong Kong",
-      "lat": 22.32,
-      "lon": 114.17,
-      "count": 1,
-      "story": {
-        "title": "Photos: World welcomes 2027 with fireworks, music and tradition",
-        "description": "From Auckland and Sydney to Hong Kong, Istanbul, Berlin, London and New York, a spectacular start to the new year.",
-        "link": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Pyongyang",
-      "lat": 39.03,
-      "lon": 125.75,
-      "count": 1,
-      "story": {
-        "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
-        "description": "North Korean leader backs Havana after US attack and praises advances in Pyongyang’s missile defence capabilities.",
-        "link": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "North Korea",
-      "lat": 40.3,
-      "lon": 127.5,
-      "count": 1,
-      "story": {
-        "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
-        "description": "North Korean leader backs Havana after US attack and praises advances in Pyongyang’s missile defence capabilities.",
-        "link": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "White House",
-      "lat": 38.9,
-      "lon": -77.03,
-      "count": 1,
-      "story": {
-        "title": "Trump announces 15 percent tariff on copper imports to US",
-        "description": "White House says tariff will take effect from Friday and double to 30 percent in January 2028.",
-        "link": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Italy",
-      "lat": 42.5,
-      "lon": 12.5,
-      "count": 1,
-      "story": {
-        "title": "European leaders address war, economic challenges in New Year messages",
-        "description": "From Ukraine to Italy, leaders call for greater security and reflect on the financial pressures facing households.",
-        "link": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "Taiwan urges peace as Xi pushes reunification in New Year address",
+        "description": "Taiwan president's plea to maintain the status quo comes after Chinese President Xi Jinping called for peaceful reunification and for Taiwanese people to join the cause.",
+        "link": "https://www.abc.net.au/news/2027-01-02/taiwan-president-calls-for-peace-as-china-urges-reunification/107550894",
+        "source": "ABC News AU"
       }
     },
     {
@@ -540,6 +504,18 @@
       }
     },
     {
+      "name": "Perth",
+      "lat": -31.95,
+      "lon": 115.86,
+      "count": 1,
+      "story": {
+        "title": "Perth set to swelter through 42C on hottest summer day",
+        "description": "Perth is in for its hottest day of this summer so far with a scorching 42 degrees Celsius forecast tomorrow, as a heatwave continues to sweep over the north of the state.",
+        "link": "https://www.abc.net.au/news/2027-01-01/perth-weather-wa-faces-hot-start-to-the-new-year/107549594",
+        "source": "ABC News AU"
+      }
+    },
+    {
       "name": "Adelaide",
       "lat": -34.93,
       "lon": 138.6,
@@ -549,6 +525,30 @@
         "description": "Footage of an arrest in Adelaide's west in which an Aboriginal man died in custody on Saturday has been described by the SA premier as \"confronting\", with Peter Malinauskas saying the incident has to be the subject of a ",
         "link": "https://www.abc.net.au/news/2027-01-01/sa-premier-says-mile-end-death-in-custody-footage-confronting/107549548",
         "source": "ABC News AU"
+      }
+    },
+    {
+      "name": "Canberra",
+      "lat": -35.28,
+      "lon": 149.13,
+      "count": 1,
+      "story": {
+        "title": "Nazareth is Canberra's first baby of 2027",
+        "description": "Canberra's first baby of 2027 was born just after midnight and was named after the biblical city of Nazareth.",
+        "link": "https://www.abc.net.au/news/2027-01-01/first-baby-of-new-year-canberra-born-just-after-midnight-2027/107549344",
+        "source": "ABC News AU"
+      }
+    },
+    {
+      "name": "Tokyo",
+      "lat": 35.68,
+      "lon": 139.77,
+      "count": 1,
+      "story": {
+        "title": "Can Japan break China's grip on rare earths?",
+        "description": "With Beijing taking a hard line on Tokyo over territorial and security issues, Japan is taking steps to develop its own rare earths supply chain for domestic industry.",
+        "link": "https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758?maca=en-rss-en-all-1573-rdf",
+        "source": "DW"
       }
     }
   ]
