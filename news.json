@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:58:57+00:00",
+  "generated_at": "2027-01-02T05:52:50+00:00",
   "sources_ok": [
     "BBC News",
     "BBC Business",
@@ -72,22 +72,10 @@
   ],
   "places": [
     {
-      "name": "Israel",
-      "lat": 31.5,
-      "lon": 34.75,
-      "count": 15,
-      "story": {
-        "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-        "description": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-        "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
       "name": "Iran",
       "lat": 32.0,
       "lon": 53.0,
-      "count": 12,
+      "count": 22,
       "story": {
         "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
         "description": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
@@ -96,38 +84,26 @@
       }
     },
     {
+      "name": "Israel",
+      "lat": 31.5,
+      "lon": 34.75,
+      "count": 19,
+      "story": {
+        "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+        "description": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+        "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
       "name": "Australia",
       "lat": -25.0,
       "lon": 133.0,
-      "count": 12,
+      "count": 13,
       "story": {
         "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
         "description": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
         "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "Cuba",
-      "lat": 21.52,
-      "lon": -77.78,
-      "count": 7,
-      "story": {
-        "title": "Inside Havana shipyard targeted by US strikes",
-        "description": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
-        "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
-      }
-    },
-    {
-      "name": "China",
-      "lat": 35.0,
-      "lon": 105.0,
-      "count": 7,
-      "story": {
-        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-        "description": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-        "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News"
       }
     },
@@ -144,9 +120,21 @@
       }
     },
     {
-      "name": "Canada",
-      "lat": 56.1,
-      "lon": -106.3,
+      "name": "Cuba",
+      "lat": 21.52,
+      "lon": -77.78,
+      "count": 5,
+      "story": {
+        "title": "Inside Havana shipyard targeted by US strikes",
+        "description": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+        "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "China",
+      "lat": 35.0,
+      "lon": 105.0,
       "count": 5,
       "story": {
         "title": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -168,30 +156,6 @@
       }
     },
     {
-      "name": "India",
-      "lat": 21.0,
-      "lon": 78.0,
-      "count": 5,
-      "story": {
-        "title": "India's biggest corporate feuds that went public in 2026",
-        "description": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
-        "link": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business"
-      }
-    },
-    {
-      "name": "Sydney",
-      "lat": -33.87,
-      "lon": 151.21,
-      "count": 5,
-      "story": {
-        "title": "Army beats navy in lesser-known Sydney Hobart competition",
-        "description": "The Oggin Cup is a race within a race — it's the army versus the navy. And this year, the army came out on top.",
-        "link": "https://www.abc.net.au/news/2027-01-02/army-beats-navy-sydney-hobart-yacht-race/107550094",
-        "source": "ABC News AU"
-      }
-    },
-    {
       "name": "Gaza",
       "lat": 31.5,
       "lon": 34.47,
@@ -204,27 +168,75 @@
       }
     },
     {
+      "name": "Canada",
+      "lat": 56.1,
+      "lon": -106.3,
+      "count": 4,
+      "story": {
+        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+        "description": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+        "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "India",
+      "lat": 21.0,
+      "lon": 78.0,
+      "count": 4,
+      "story": {
+        "title": "India's biggest corporate feuds that went public in 2026",
+        "description": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+        "link": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      }
+    },
+    {
       "name": "Tehran",
       "lat": 35.7,
       "lon": 51.4,
       "count": 4,
       "story": {
-        "title": "Blasts heard in Tehran, Mashhad and other Iranian cities",
-        "description": "Dozens of Israeli warplanes have taken off from their bases in northern Israel, Al Jazeera correspondents say.",
-        "link": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+        "title": "US and Israel attack Iran again: What we know so far",
+        "description": "Israel reportedly tried to kill Iran&#039;s supreme leader as Tehran fires missiles and Gulf states brace for attacks.",
+        "link": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
     {
-      "name": "Palestinian",
-      "lat": 31.9,
-      "lon": 35.2,
+      "name": "Sydney",
+      "lat": -33.87,
+      "lon": 151.21,
+      "count": 4,
+      "story": {
+        "title": "Army beats navy in lesser-known Sydney Hobart competition",
+        "description": "The Oggin Cup is a race within a race — it's the army versus the navy. And this year, the army came out on top.",
+        "link": "https://www.abc.net.au/news/2027-01-02/army-beats-navy-sydney-hobart-yacht-race/107550094",
+        "source": "ABC News AU"
+      }
+    },
+    {
+      "name": "France",
+      "lat": 46.6,
+      "lon": 2.2,
       "count": 3,
       "story": {
-        "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-        "description": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-        "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
+        "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+        "description": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country.",
+        "link": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Adelaide",
+      "lat": -34.93,
+      "lon": 138.6,
+      "count": 3,
+      "story": {
+        "title": "Man charged with murdering woman at Adelaide unit",
+        "description": "Police say a man has been arrested and charged with murder after a domestic incident in the early hours of Saturday morning.",
+        "link": "https://www.abc.net.au/news/2027-01-02/emergency-services-called-to-hope-valley-incident/107551154",
+        "source": "ABC News AU"
       }
     },
     {
@@ -237,18 +249,6 @@
         "description": "Despite a few glimmers of hope, the German government continues to face major foreign policy challenges. Meanwhile, Germans are growing weary of war and crises.",
         "link": "https://www.dw.com/en/germany-s-foreign-policy-bets-on-ukraine-and-new-alliances/a-80314125?maca=en-rss-en-all-1573-rdf",
         "source": "DW"
-      }
-    },
-    {
-      "name": "Havana",
-      "lat": 23.13,
-      "lon": -82.38,
-      "count": 2,
-      "story": {
-        "title": "Inside Havana shipyard targeted by US strikes",
-        "description": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
-        "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News"
       }
     },
     {
@@ -288,14 +288,26 @@
       }
     },
     {
-      "name": "France",
-      "lat": 46.6,
-      "lon": 2.2,
+      "name": "Jerusalem",
+      "lat": 31.78,
+      "lon": 35.22,
       "count": 2,
       "story": {
-        "title": "French police investigate new year explosion that injured dozens",
-        "description": "French police are examining the wreckage after a New Year’s Eve explosion in northern France left 36 people injured",
-        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
+        "title": "Explosions reported in Tel Aviv and Jerusalem",
+        "description": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Tel Aviv",
+      "lat": 32.08,
+      "lon": 34.78,
+      "count": 2,
+      "story": {
+        "title": "Explosions reported in Tel Aviv and Jerusalem",
+        "description": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
         "source": "Al Jazeera"
       }
     },
@@ -312,38 +324,14 @@
       }
     },
     {
-      "name": "Beijing",
-      "lat": 39.9,
-      "lon": 116.4,
-      "count": 2,
-      "story": {
-        "title": "Cuba relying on China to develop drones, US intel assessment claims",
-        "description": "The new report reveals Havana&#039;s growing military ties with Beijing amid growing questions over the US attack.",
-        "link": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Adelaide",
-      "lat": -34.93,
-      "lon": 138.6,
-      "count": 2,
-      "story": {
-        "title": "Why Adelaide 36ers' shock coaching call is paying dividends",
-        "description": "Adelaide has managed four wins from four under new coach Marko Marinović. With 11 games left, the 36ers are in a race against the clock to prove sacking Trevor Gleeson was the right call.",
-        "link": "https://www.abc.net.au/news/2027-01-02/adelaide-36ers-under-new-coach-marko-marinovic/107547916",
-        "source": "ABC News AU"
-      }
-    },
-    {
       "name": "Brisbane",
       "lat": -27.47,
       "lon": 153.03,
       "count": 2,
       "story": {
-        "title": "Brisbane International 'knocking on the door' to level up",
-        "description": "The Queensland Tennis Centre is set for a significant transformation ahead of Brisbane 2032, including a new 3,000-seat show court arena and another 12 match courts.",
-        "link": "https://www.abc.net.au/news/2027-01-02/brisbane-international-olympic-redevelopments/107523946",
+        "title": "Sport steeped in tradition makes bid to feature at Brisbane Olympics",
+        "description": "Western Australian Adriana Della Franca has competed in horseback archery around the world. Now the four-time national champion wants to be an Olympian — and it could become a reality.",
+        "link": "https://www.abc.net.au/news/2027-01-02/horseback-archery-makes-bid-to-be-at-2032-brisbane-olympics/107464252",
         "source": "ABC News AU"
       }
     },
@@ -357,6 +345,30 @@
         "description": "",
         "link": "https://www.channelnewsasia.com/business/byd-ends-2026-brazils-fourth-largest-automaker-nearly-doubling-market-share-6746021",
         "source": "CNA"
+      }
+    },
+    {
+      "name": "Havana",
+      "lat": 23.13,
+      "lon": -82.38,
+      "count": 1,
+      "story": {
+        "title": "Inside Havana shipyard targeted by US strikes",
+        "description": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+        "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
+      }
+    },
+    {
+      "name": "Palestinian",
+      "lat": 31.9,
+      "lon": 35.2,
+      "count": 1,
+      "story": {
+        "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+        "description": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+        "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News"
       }
     },
     {
@@ -420,6 +432,30 @@
       }
     },
     {
+      "name": "Baghdad",
+      "lat": 33.31,
+      "lon": 44.36,
+      "count": 1,
+      "story": {
+        "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+        "description": "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone",
+        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
+      "name": "Iraq",
+      "lat": 33.22,
+      "lon": 43.68,
+      "count": 1,
+      "story": {
+        "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+        "description": "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone",
+        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+        "source": "Al Jazeera"
+      }
+    },
+    {
       "name": "Khartoum",
       "lat": 15.5,
       "lon": 32.55,
@@ -456,54 +492,6 @@
       }
     },
     {
-      "name": "Jerusalem",
-      "lat": 31.78,
-      "lon": 35.22,
-      "count": 1,
-      "story": {
-        "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-        "description": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Venezuela",
-      "lat": 6.4,
-      "lon": -66.6,
-      "count": 1,
-      "story": {
-        "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
-        "description": "Maria Corina Machado is seeking to pressure the country&#039;s interim government to commit to a presidential vote.",
-        "link": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Indonesia",
-      "lat": -2.5,
-      "lon": 118.0,
-      "count": 1,
-      "story": {
-        "title": "New Year floods and landslides hit Indonesia",
-        "description": "Floods and landslides have affected at least six provinces in Indonesia, with at least five people killed",
-        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
-      "name": "Syria",
-      "lat": 34.8,
-      "lon": 38.9,
-      "count": 1,
-      "story": {
-        "title": "Israeli tanks advance in southern Syria on first day of 2027",
-        "description": "Israeli tanks advanced into the Wadi al-Raqad area of Daraa on the first day of 2027",
-        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss",
-        "source": "Al Jazeera"
-      }
-    },
-    {
       "name": "Canberra",
       "lat": -35.28,
       "lon": 149.13,
@@ -516,30 +504,6 @@
       }
     },
     {
-      "name": "Melbourne",
-      "lat": -37.81,
-      "lon": 144.96,
-      "count": 1,
-      "story": {
-        "title": "At a gritty Melbourne pub, Georgian folk music has found an unlikely home",
-        "description": "The sounds of Europe emanate from a working class Australian pub every Tuesday, as locals use foreign rhythms and harmony to escape the chaos of daily life.",
-        "link": "https://www.abc.net.au/news/2027-01-02/georgian-folk-musics-unlikely-home-at-footscray-hotel/107497052",
-        "source": "ABC News AU"
-      }
-    },
-    {
-      "name": "Quito",
-      "lat": -0.18,
-      "lon": -78.47,
-      "count": 1,
-      "story": {
-        "title": "How Australian Milo became a household name in South-East Asia",
-        "description": "It is a source of national pride in Australia, but Milo is ubiquitous in parts South-East Asia.",
-        "link": "https://www.abc.net.au/news/2027-01-02/australian-milo-popularity-in-south-east-asia/107453832",
-        "source": "ABC News AU"
-      }
-    },
-    {
       "name": "Hungary",
       "lat": 47.16,
       "lon": 19.5,
@@ -548,6 +512,42 @@
         "title": "Murder of 9-year-old Roma girl shocks Hungary",
         "description": "The murder of a Roma girl in Hungary has brought back memories of a previous series of murders committed by right-wing terrorists. Prime Minister Peter Magyar is now addressing the issue of antiziganism.",
         "link": "https://www.dw.com/en/murder-of-9-year-old-roma-girl-shocks-hungary/a-80332706?maca=en-rss-en-all-1573-rdf",
+        "source": "DW"
+      }
+    },
+    {
+      "name": "Istanbul",
+      "lat": 41.0,
+      "lon": 28.98,
+      "count": 1,
+      "story": {
+        "title": "Family killed as Israeli strikes on Gaza continue",
+        "description": "Israeli strikes killed at least 14 people in Gaza, including seven from one family and a 4-year-old, health officials have said. A protest for Gaza took place in Istanbul with tens of thousands in attendance.",
+        "link": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-rdf",
+        "source": "DW"
+      }
+    },
+    {
+      "name": "Beijing",
+      "lat": 39.9,
+      "lon": 116.4,
+      "count": 1,
+      "story": {
+        "title": "Can Japan break China's grip on rare earths?",
+        "description": "With Beijing taking a hard line on Tokyo over territorial and security issues, Japan is taking steps to develop its own rare earths supply chain for domestic industry.",
+        "link": "https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758?maca=en-rss-en-all-1573-rdf",
+        "source": "DW"
+      }
+    },
+    {
+      "name": "Tokyo",
+      "lat": 35.68,
+      "lon": 139.77,
+      "count": 1,
+      "story": {
+        "title": "Can Japan break China's grip on rare earths?",
+        "description": "With Beijing taking a hard line on Tokyo over territorial and security issues, Japan is taking steps to develop its own rare earths supply chain for domestic industry.",
+        "link": "https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758?maca=en-rss-en-all-1573-rdf",
         "source": "DW"
       }
     }
